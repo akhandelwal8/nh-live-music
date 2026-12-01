@@ -13,34 +13,35 @@ It needs only Python 3.9 or newer, with nothing extra to install. Macs already h
 
 The sources are set in `nhmusic/venues.py`:
 
-- **Ticketmaster.** The free Discovery API, searched within 20 miles of the New Haven Green. This covers Toad's Place, College Street Music Hall, Westville Music Bowl, the Shubert, Oakdale, and the Bridgeport and Waterbury rooms.
-- **Venue websites.** Cafe Nine, Space Ballroom, Firehouse 12, the Yale School of Music and the New England Guitar Society (guest concerts at the Milford Arts Council). For each page, the updater first looks for event data the site already publishes (schema.org markup, a Squarespace or WordPress events feed). If there is none, it sends the page text to Claude (Haiku) and asks for the listings back as structured data. A page that hasn't changed since the last run is not sent again, so the cost stays at pennies.
+- **Venue websites.** Toad's Place, College Street Music Hall, Westville Music Bowl, the Shubert, Cafe Nine, Space Ballroom, Firehouse 12, the Yale School of Music and the New England Guitar Society (guest concerts at the Milford Arts Council). For each page, the updater first looks for event data the site already publishes (schema.org markup, a Squarespace or WordPress events feed). If there is none, it sends the page text to Claude (Haiku) and asks for the listings back as structured data. A page that hasn't changed since the last run is not sent again, so the cost stays at pennies.
 - **Community calendars.** The Jazz Haven and Hartford Jazz Society iCal feeds pick up jazz at Three Sheets, the Owl Shop, the Institute Library and elsewhere. Events outside the towns listed in `config.py` are dropped.
+- **Ticketmaster (optional, off).** If you ever get a key from developer.ticketmaster.com (sign-up asks for a business address), add it as `TICKETMASTER_API_KEY`. It switches on automatically and adds Oakdale and the Bridgeport and Waterbury rooms within 20 miles.
+
+**Why a Claude API key, if you already pay for Claude?** A Claude subscription covers the Claude apps you sign into. This job runs unattended on GitHub's computers every morning, so it goes through the API, which is billed separately as pay-as-you-go. With Claude Haiku 5.5 at about $0.10 per million input tokens, reading these ten or so pages costs well under $1 a month, and pages that haven't changed are not re-read.
 
 When the same show shows up in several places, the venue's own listing wins, and missing details such as the ticket link or price are filled in from the others. If a site is down on a given morning, the page keeps showing what that site listed in the last 3 days, so its shows don't vanish for a day.
 
 Each show also gets a small **Listen on Spotify** link for the headliner. When the exact artist is known, it gets a **▶ Play** button that opens a Spotify player right in the listing. The artist is known when Ticketmaster supplies it, or when optional Spotify keys are set (below). Otherwise the link opens a Spotify search for the act's name. Generic events like jams, open mics and brunches get no link.
 
-## Try it on your Mac
+## Try it on your Mac (optional)
 
-1. Get a free Ticketmaster key: sign up at developer.ticketmaster.com and copy the **Consumer Key**.
-2. Get a Claude API key at console.anthropic.com (this needs a small prepaid credit).
-3. In Terminal:
+You don't need to run anything locally; GitHub does the daily run. To try it yourself:
+
+1. Get a Claude API key at console.anthropic.com (this needs a small prepaid credit).
+2. In Terminal:
 
 ```bash
 cd nh-live-music
-export TICKETMASTER_API_KEY=your-ticketmaster-key
 export ANTHROPIC_API_KEY=your-claude-key
 
-python3 -m nhmusic --only "Cafe Nine"   # test one source and print what it finds
-python3 -m nhmusic --only "NEGS guest artists"
-python3 -m nhmusic                       # run everything
+python3 -m nhmusic --only "Toad's Place"   # test one source and print what it finds
+python3 -m nhmusic                          # run everything
 open docs/index.html
 ```
 
 Each run prints one line per source, for example `Cafe Nine: 14 events via Claude reading the page`, or the reason it was skipped. The same report appears at the bottom of the page under "Where these listings come from."
 
-You can leave out either key. The run then skips Ticketmaster, or skips pages that need Claude, and still writes everything else.
+Without the Claude key, the run still works but only gets the sources that publish structured data (Firehouse 12 and the two jazz calendars).
 
 `python3 -m nhmusic --demo` renders sample data with no keys and no internet, if you just want to see the page.
 
@@ -57,7 +58,7 @@ Your personal site is a GitHub Pages *user* site, so any other public repo of yo
    git push -u origin main
    ```
 
-2. In the repo, open **Settings > Secrets and variables > Actions > Secrets** and add `TICKETMASTER_API_KEY` and `ANTHROPIC_API_KEY`, plus `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` if you want them (see below).
+2. In the repo, open **Settings > Secrets and variables > Actions > Secrets** and add `ANTHROPIC_API_KEY`, plus `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` if you want them (see below).
 3. Open **Settings > Pages**. Set the source to "Deploy from a branch," choose branch `main` and folder `/docs`.
 4. Open **Actions > Update listings > Run workflow** to do the first run now. After that it runs every morning around 5–6 am on its own, and saves both the page and `data/listings.sqlite`, which is how it knows which shows are newly announced.
 

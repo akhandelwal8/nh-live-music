@@ -99,7 +99,8 @@ def main(argv=None) -> int:
         print(f"Wrote sample page to {args.out / 'index.html'}")
         return 0
 
-    sources = [s for s in SOURCES if s.get("enabled", True)]
+    sources = [s for s in SOURCES if s.get("enabled", True)
+               and (not s.get("needs_key") or getattr(config, s["needs_key"], ""))]
     if args.only:
         sources = [s for s in SOURCES if norm(args.only) in (norm(source_name(s)), norm(s.get("venue")))]
         if not sources:

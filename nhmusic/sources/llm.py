@@ -25,7 +25,7 @@ List every upcoming event on this page. Rules:
 - venue: the hall, room or place if the page says where this event is and it differs from the venue above (or the venue above is "(several)"), otherwise null.
 - url: the event or ticket link given next to that event (links appear as <https://...>), or null.
 - price: short text as shown, e.g. "$15 adv / $20 door" or "Free", or null.
-- is_music: false for events that are not performances of music (trivia, comedy, film, talks, private events).
+- is_music: false for events that are not performances of music (trivia, bingo, comedy, film, talks, theatre, ballet or dance shows, private events, and club or DJ dance parties with no named performer).
 - Skip events dated before today. Never invent details that are not on the page.
 
 Return exactly: {"events": [{"title": "...", "date": "YYYY-MM-DD", "time": "HH:MM", "performers": ["..."], "venue": null, "url": null, "price": null, "is_music": true}]}
@@ -93,7 +93,8 @@ def extract(page_html: str, page_url: str, source: dict, cache) -> list:
     text = page_text(page_html, page_url, config.LLM_MAX_PAGE_CHARS)
     if len(text) < 40:
         raise SourceSkipped("page has almost no text (its listings probably load with JavaScript)")
-    digest = hashlib.sha256(f"{config.LLM_MODEL}\n{text}".encode()).hexdigest()
+    # Re-read a page if it, the model or the instructions change.
+    digest = hashlib.sha256(f"{config.LLM_MODEL}\n{PROMPT}\n{text}".encode()).hexdigest()
     reply = cache.llm_get(page_url, digest) if cache else None
     if reply is None:
         prompt = (PROMPT.replace("@@VENUE@@", source.get("venue") or source.get("name") or "(several)")
