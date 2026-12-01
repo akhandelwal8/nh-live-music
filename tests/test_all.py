@@ -314,6 +314,9 @@ class Review2026(unittest.TestCase):
         self.assertIn('data-artist="' + "B" * 22, page)
         self.assertIn("Listen on Spotify", page)
         self.assertIn('class="home"', page)
+        self.assertIn('id="calgrid"', page)  # calendar view
+        self.assertIn('data-app="spotify:artist:' + "B" * 22, page)  # opens the desktop app
+        self.assertIn('data-app="spotify:search:Glass%20Orchard"', page)
 
 
 if __name__ == "__main__":

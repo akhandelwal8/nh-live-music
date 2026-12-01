@@ -62,6 +62,12 @@ def artist_url(artist_id: str) -> str:
     return f"https://open.spotify.com/artist/{artist_id}"
 
 
+def app_uri(web_url: str | None) -> str | None:
+    """The spotify: link that opens the desktop app at the same place."""
+    m = re.match(r"https://open\.spotify\.com/(artist|search)/(.+)$", web_url or "")
+    return f"spotify:{m.group(1)}:{m.group(2)}" if m else None
+
+
 class _Client:
     def __init__(self):
         auth = base64.b64encode(
