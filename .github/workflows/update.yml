@@ -2,7 +2,7 @@ name: Update listings
 
 on:
   schedule:
-    - cron: "23 10 * * *"   # every day around 5-6 am New Haven time
+    - cron: "0 10 * * 1"    # Mondays, 5 am New Haven time (6 am in summer). For Wednesdays use "0 10 * * 3"
   workflow_dispatch:        # adds a "Run workflow" button on GitHub
 
 permissions:

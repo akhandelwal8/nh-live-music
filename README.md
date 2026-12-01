@@ -17,15 +17,17 @@ The sources are set in `nhmusic/venues.py`:
 - **Community calendars.** The Jazz Haven and Hartford Jazz Society iCal feeds pick up jazz at Three Sheets, the Owl Shop, the Institute Library and elsewhere. Events outside the towns listed in `config.py` are dropped.
 - **Ticketmaster (optional, off).** If you ever get a key from developer.ticketmaster.com (sign-up asks for a business address), add it as `TICKETMASTER_API_KEY`. It switches on automatically and adds Oakdale and the Bridgeport and Waterbury rooms within 20 miles.
 
-**Why a Claude API key, if you already pay for Claude?** A Claude subscription covers the Claude apps you sign into. This job runs unattended on GitHub's computers every morning, so it goes through the API, which is billed separately as pay-as-you-go. With Claude Haiku 5.5 at about $0.10 per million input tokens, reading these ten or so pages costs well under $1 a month, and pages that haven't changed are not re-read.
+**Why a Claude API key, if you already pay for Claude?** A Claude subscription covers the Claude apps you sign into. This job runs unattended on GitHub's computers once a week, so it goes through the API, which is billed separately as pay-as-you-go. With Claude Haiku 5.5 at about $0.10 per million input tokens, reading these ten or so pages costs a few cents a month, and pages that haven't changed are not re-read.
 
-When the same show shows up in several places, the venue's own listing wins, and missing details such as the ticket link or price are filled in from the others. If a site is down on a given morning, the page keeps showing what that site listed in the last 3 days, so its shows don't vanish for a day.
+When the same show shows up in several places, the venue's own listing wins, and missing details such as the ticket link or price are filled in from the others. If a site is down when the update runs, the page keeps showing what that site listed the week before, so its shows don't vanish until the next run.
+
+The update runs once a week, on Monday at 5 am. The page still stays current day to day: when you open it, it hides days that have passed and moves the "Tonight" banner and "Today" marker to the right date. To change the day, edit the `cron` line in `.github/workflows/update.yml` (`1` is Monday, `3` is Wednesday). You can also run it any time from **Actions > Update listings > Run workflow**.
 
 Each show also gets a small **Listen on Spotify** link for the headliner. When the exact artist is known, it gets a **▶ Play** button that opens a Spotify player right in the listing. The artist is known when Ticketmaster supplies it, or when optional Spotify keys are set (below). Otherwise the link opens a Spotify search for the act's name. Generic events like jams, open mics and brunches get no link.
 
 ## Try it on your Mac (optional)
 
-You don't need to run anything locally; GitHub does the daily run. To try it yourself:
+You don't need to run anything locally; GitHub does the weekly run. To try it yourself:
 
 1. Get a Claude API key at console.anthropic.com (this needs a small prepaid credit).
 2. In Terminal:
@@ -45,7 +47,7 @@ Without the Claude key, the run still works but only gets the sources that publi
 
 `python3 -m nhmusic --demo` renders sample data with no keys and no internet, if you just want to see the page.
 
-## Publish it at akhandelwal8.github.io/nh-live-music, updated daily, free
+## Publish it at akhandelwal8.github.io/nh-live-music, updated weekly, free
 
 Your personal site is a GitHub Pages *user* site, so any other public repo of yours with Pages turned on is served under it automatically. A repo named `nh-live-music` appears at **https://akhandelwal8.github.io/nh-live-music/**. Nothing about your existing site changes.
 
@@ -60,7 +62,7 @@ Your personal site is a GitHub Pages *user* site, so any other public repo of yo
 
 2. In the repo, open **Settings > Secrets and variables > Actions > Secrets** and add `ANTHROPIC_API_KEY`, plus `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` if you want them (see below).
 3. Open **Settings > Pages**. Set the source to "Deploy from a branch," choose branch `main` and folder `/docs`.
-4. Open **Actions > Update listings > Run workflow** to do the first run now. After that it runs every morning around 5–6 am on its own, and saves both the page and `data/listings.sqlite`, which is how it knows which shows are newly announced.
+4. Open **Actions > Update listings > Run workflow** to do the first run now. After that it runs every Monday at 5 am on its own, and saves both the page and `data/listings.sqlite`, which is how it knows which shows are newly announced.
 
 To check it periodically, bookmark the address. It's always the latest run, on your laptop or phone. (The copy of `docs/index.html` in this Dropbox folder only changes when you run the updater locally or `git pull`.)
 
@@ -104,7 +106,7 @@ Edit `nhmusic/venues.py`:
 ## When a source comes back empty
 
 - **"HTTP 404" or "could not reach."** The address has changed. Find the venue's current calendar page and update the URL. (Lyric Hall is switched off: its domain was parked and for sale as of December 2026.)
-- **"…showing the N listings saved on DATE."** The site failed today and the page is showing that source's last good listings. If it says this for more than three days running, the listings drop off and the URL probably needs fixing.
+- **"…showing the N listings saved on DATE."** The site failed this week and the page is showing that source's listings from the previous run. If it fails two weeks running, the listings drop off and the URL probably needs fixing.
 - **"page has almost no text."** The venue loads its calendar with JavaScript. Look for the ticketing page it links to (Eventbrite, Etix, DICE and similar), or an iCal link, and use that address instead.
 - **Ticketmaster shows non-shows** (parking passes, upgrades). Add the word to `SKIP_WORDS` in `nhmusic/sources/ticketmaster.py`.
 

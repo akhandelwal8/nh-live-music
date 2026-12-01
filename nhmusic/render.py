@@ -201,6 +201,41 @@ footer .err{color:var(--accent)}
 
 JS = r"""
 (function(){
+  // The page is rebuilt weekly, so work out "today" in the browser: drop past
+  // days, move the Today marker, and rebuild the Tonight / Next up banner.
+  function ymd(d){try{return d.toLocaleDateString('en-CA',{timeZone:'America/New_York'});}catch(e){return '';}}
+  var now=new Date(), today=ymd(now), tomorrow=ymd(new Date(now.getTime()+864e5));
+  if(today){
+    [].slice.call(document.querySelectorAll('.day')).forEach(function(d){
+      var dd=d.dataset.date, dow=d.querySelector('.dow');
+      if(dd<today){d.parentNode.removeChild(d);return;}
+      var isT=dd===today; d.classList.toggle('today',isT); dow.textContent=isT?'Today':dow.dataset.dow;
+    });
+    [].slice.call(document.querySelectorAll('.month')).forEach(function(m){
+      if(!m.querySelector('.day')) m.parentNode.removeChild(m);
+    });
+    var mq=document.querySelector('.marquee'), first=document.querySelector('.day');
+    if(mq&&!first){mq.parentNode.removeChild(mq);}
+    else if(mq){
+      var dd=first.dataset.date;
+      mq.querySelector('h2').textContent=dd===today?'Tonight':dd===tomorrow?'Tomorrow night':'Next up, '+first.dataset.long;
+      var ol=document.createElement('ol'), list=first.querySelectorAll('.show');
+      for(var i=0;i<Math.min(6,list.length);i++){
+        var s=list[i], t=s.querySelector('.title'), tm=s.querySelector('.time'), l=s.querySelector('a.listen');
+        var li=document.createElement('li'), bill=document.createElement(t.tagName==='A'?'a':'span');
+        bill.className='bill'; bill.textContent=t.textContent;
+        if(t.tagName==='A') bill.setAttribute('href',t.getAttribute('href'));
+        var w=document.createElement('span'); w.className='where';
+        w.textContent=s.querySelector('.venue').textContent+(tm?', '+tm.textContent:'');
+        if(l){var a=l.cloneNode(false); a.textContent='Listen'; w.appendChild(document.createTextNode(' · ')); w.appendChild(a);}
+        li.appendChild(bill); li.appendChild(w); ol.appendChild(li);
+      }
+      mq.replaceChild(ol,mq.querySelector('ol'));
+      var more=mq.querySelector('.more'); if(more) mq.removeChild(more);
+      if(list.length>6){more=document.createElement('p'); more.className='more';
+        more.textContent='and '+(list.length-6)+' more below'; mq.appendChild(more);}
+    }
+  }
   var q=document.getElementById('q'), v=document.getElementById('venue'), n=document.getElementById('newonly');
   var shows=[].slice.call(document.querySelectorAll('.show')), days=[].slice.call(document.querySelectorAll('.day'));
   var months=[].slice.call(document.querySelectorAll('.month')), count=document.getElementById('count');
@@ -331,9 +366,13 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
             is_today = d == t
             dow = "Today" if is_today else f"{d:%a}"
             shows = "".join(_show_html(e, created) for e in day_events)
+            # data-date lets the page drop past days and move "Today" itself,
+            # since it is only rebuilt once a week.
             days_html.append(
-                f'<section class="day{" today" if is_today else ""}" aria-label="{long_date(d)}">'
-                f'<div class="date"><span class="num">{d.day}</span><span class="dow">{dow}</span></div>'
+                f'<section class="day{" today" if is_today else ""}" data-date="{day}" '
+                f'data-long="{long_date(d)}" aria-label="{long_date(d)}">'
+                f'<div class="date"><span class="num">{d.day}</span>'
+                f'<span class="dow" data-dow="{d:%a}">{dow}</span></div>'
                 f'<div class="shows">{shows}</div></section>')
         body.append(f'<div class="month"><h2>{label}</h2>{"".join(days_html)}</div>')
 

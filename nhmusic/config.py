@@ -14,7 +14,8 @@ DAYS_AHEAD = 120  # how far ahead to list shows
 NEW_BADGE_DAYS = 7  # how long a newly found show is marked "New"
 # If a source fails (site down, layout change), reuse its last good listings
 # for up to this many days instead of dropping its shows from the page.
-STALE_OK_DAYS = 3
+# Covers one missed weekly run.
+STALE_OK_DAYS = 10
 
 # Aggregator feeds (jazz calendars etc.) cover a wider area. Their events are
 # kept only if they are at a venue in venues.py or in one of these towns
