@@ -1,0 +1,1391 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nh-live-music//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Live music around New Haven
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:885a386368782383@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261201T213000Z
+DTEND:20261202T003000Z
+SUMMARY:Nicolas Pena\, guitar at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27974\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27974
+END:VEVENT
+BEGIN:VEVENT
+UID:940d414f2d7733b5@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261202T003000Z
+DTEND:20261202T033000Z
+SUMMARY:Terri Rauschenbach\, trumpet at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27944\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27944
+END:VEVENT
+BEGIN:VEVENT
+UID:2cad13ac28e60b3d@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261202T010000Z
+DTEND:20261202T040000Z
+SUMMARY:Bluegrass In-The-Round with Bugs On A Log at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://www.cafenine.com/products/events/bluegrass-in-the-roun
+ d-with-bugs-on-a-log-tuesday-12-1-2026-8-00-pm-edt-53615260\nListed by Ca
+ fe Nine
+URL:https://www.cafenine.com/products/events/bluegrass-in-the-round-with-b
+ ugs-on-a-log-tuesday-12-1-2026-8-00-pm-edt-53615260
+END:VEVENT
+BEGIN:VEVENT
+UID:21783a39f1030e5b@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261202T173000Z
+DTEND:20261202T203000Z
+SUMMARY:Lunchtime Chamber Music at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/1001/27402\nListed by Yale Scho
+ ol of Music
+URL:https://music-tickets.yale.edu/1001/27402
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd6e3aa7f409444@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261203T003000Z
+DTEND:20261203T033000Z
+SUMMARY:Chris Leimgruber\, tenor at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27807\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27807
+END:VEVENT
+BEGIN:VEVENT
+UID:441e2d91c63a13d9@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261203T010000Z
+DTEND:20261203T040000Z
+SUMMARY:Process / Room De Dark / Indigo Folly at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://www.cafenine.com/products/events/process-room-de-dark-
+ indigo-folly-wednesday-12-2-2026-8-00-pm-edt-53600959\nListed by Cafe Nin
+ e
+URL:https://www.cafenine.com/products/events/process-room-de-dark-indigo-f
+ olly-wednesday-12-2-2026-8-00-pm-edt-53600959
+END:VEVENT
+BEGIN:VEVENT
+UID:6f1d27e1e66ef902@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261203T010000Z
+DTEND:20261203T040000Z
+SUMMARY:Kyle Gordon at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/kyle-gordon-tickets-1990516833432
+ \nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/kyle-gordon-tickets-1990516833432
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d20b763b7b84e9@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-0
+ 2/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a93958dec6efdd5@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261204T003000Z
+DTEND:20261204T033000Z
+SUMMARY:Eli Greenhoe\, composition at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27481\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27481
+END:VEVENT
+BEGIN:VEVENT
+UID:cc908aa9fad73e19@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261204T010000Z
+DTEND:20261204T040000Z
+SUMMARY:Hamell On Trial / David Taylor Coffey at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:$12.00\nhttps://www.cafenine.com/products/events/hamell-on-tri
+ al-david-taylor-coffey-thursday-12-3-2026-8-00-pm-edt-53556152\nListed by
+  Cafe Nine
+URL:https://www.cafenine.com/products/events/hamell-on-trial-david-taylor-
+ coffey-thursday-12-3-2026-8-00-pm-edt-53556152
+END:VEVENT
+BEGIN:VEVENT
+UID:d04edaa9af6a99d9@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261204T010000Z
+DTEND:20261204T040000Z
+SUMMARY:We Are Scientists at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Sean McVerry\nhttps://www.eventbrite.com/e/we-are-scienti
+ sts-tickets-1991926982225\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/we-are-scientists-tickets-1991926982225
+END:VEVENT
+BEGIN:VEVENT
+UID:d28efb773f3034a8@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261204T213000Z
+DTEND:20261205T003000Z
+SUMMARY:Yihan Xue\, viola at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27981\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27981
+END:VEVENT
+BEGIN:VEVENT
+UID:7842530d668fcd67@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261204T221500Z
+DTEND:20261205T011500Z
+SUMMARY:Fridays with Frank Jazz Listening Sessions at Institute Library
+LOCATION:Institute Library
+DESCRIPTION:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-
+ sessions/2026-12-04/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-sessions
+ /2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:e40777c936f4df0c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261204T230000Z
+DTEND:20261205T020000Z
+SUMMARY:Jazz at Three Sheets at Three Sheets
+LOCATION:Three Sheets
+DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-at-three-sheets-3/2
+ 026-12-04/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/jazz-at-three-sheets-3/2026-12-0
+ 4/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ae00421a104e8e@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T000000Z
+DTEND:20261205T030000Z
+SUMMARY:The St. PJ's Jazz Collective Christmas Kickoff Concert! at st. pau
+ l st. james episcopal church
+LOCATION:st. paul st. james episcopal church
+DESCRIPTION:https://jazzhaven.org/event/the-st-pjs-jazz-collective-christm
+ as-kickoff-concert/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/the-st-pjs-jazz-collective-christmas-kicko
+ ff-concert/
+END:VEVENT
+BEGIN:VEVENT
+UID:b70020b6b8d6f7a0@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T003000Z
+DTEND:20261205T033000Z
+SUMMARY:Jaewon Wee\, violin at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27830\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27830
+END:VEVENT
+BEGIN:VEVENT
+UID:f90ea6d813f0e72c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
+SUMMARY:Men Without Hats at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/men-without-hats-tickets-19983746
+ 84476\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/men-without-hats-tickets-1998374684476
+END:VEVENT
+BEGIN:VEVENT
+UID:334c8f3058df723f@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T013000Z
+DTEND:20261205T043000Z
+SUMMARY:Allen Lowe and the Avant Roots Quartet at Firehouse 12
+LOCATION:Firehouse 12
+DESCRIPTION:https://firehouse12.com/jazz-series/2026/12/04\nListed by Fire
+ house 12
+URL:https://firehouse12.com/jazz-series/2026/12/04
+END:VEVENT
+BEGIN:VEVENT
+UID:c66d2cd4ac39048b@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T150000Z
+DTEND:20261205T180000Z
+SUMMARY:Music In Schools Initiative - Winter Concert at Woolsey Hall
+LOCATION:Woolsey Hall
+DESCRIPTION:https://music-tickets.yale.edu/1002/27596\nListed by Yale Scho
+ ol of Music
+URL:https://music-tickets.yale.edu/1002/27596
+END:VEVENT
+BEGIN:VEVENT
+UID:c42e08805a55bd90@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T183000Z
+DTEND:20261205T213000Z
+SUMMARY:Alexis Wilson\, oboe at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27977\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27977
+END:VEVENT
+BEGIN:VEVENT
+UID:adc92092eb12dc76@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T183000Z
+DTEND:20261205T213000Z
+SUMMARY:Andrew Vinther\, double bass at Sudler Recital Hall
+LOCATION:Sudler Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27835\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27835
+END:VEVENT
+BEGIN:VEVENT
+UID:11d569467f7e2b81@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
+SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://jazzhaven.org/event/16697/2026-12-05/\nListed by Jazz 
+ Haven
+URL:https://jazzhaven.org/event/16697/2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:bffb2f07e09a42f8@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
+SUMMARY:Jazz Jam at Cafe Nine at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-jam-at-cafe-nine-2/
+ 2026-12-05/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/jazz-jam-at-cafe-nine-2/2026-12-
+ 05/
+END:VEVENT
+BEGIN:VEVENT
+UID:86d2e61c832b6936@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261205T213000Z
+DTEND:20261206T003000Z
+SUMMARY:Esther Orlov-Mayer\, horn at Sudler Recital Hall
+LOCATION:Sudler Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27837\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27837
+END:VEVENT
+BEGIN:VEVENT
+UID:508cb6a43bc68bc3@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261206T000000Z
+DTEND:20261206T030000Z
+SUMMARY:Blue Lion Trio at Open Door Tea
+LOCATION:Open Door Tea
+DESCRIPTION:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12
+ -05/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:7c9c463d6c6acb68@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261206T000000Z
+DTEND:20261206T030000Z
+SUMMARY:Static Dress: Injury Episode USA Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With I Promised The World\, Septemberistheonlytimeidontthinkof
+ you\, Car Underwater\nhttps://www.eventbrite.com/e/static-dress-injury-ep
+ isode-usa-tour-tickets-1997715909061\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/static-dress-injury-episode-usa-tour-tick
+ ets-1997715909061
+END:VEVENT
+BEGIN:VEVENT
+UID:04a9e1015405ec0c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261206T003000Z
+DTEND:20261206T033000Z
+SUMMARY:Bassoonarama at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/987/27450\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/987/27450
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa25c1708321275@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261206T170000Z
+DTEND:20261206T200000Z
+SUMMARY:Quattro's Jazz Brunch at Quattro’s Italian Restaurant
+LOCATION:Quattro’s Italian Restaurant
+DESCRIPTION:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-06/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:11b534d18376e409@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261206T170000Z
+DTEND:20261206T200000Z
+SUMMARY:Dr. G’s Jazz Brunch at Quattro’s Italian Restaurant & Wine Bar
+LOCATION:Quattro’s Italian Restaurant & Wine Bar
+DESCRIPTION:https://hartfordjazzsociety.com/event/dr-gs-jazz-brunch-3-2/20
+ 26-12-06/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/dr-gs-jazz-brunch-3-2/2026-12-06
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:de1c73424859749b@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261207T010000Z
+DTEND:20261207T040000Z
+SUMMARY:Blood & Sun at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Osi and the Jupiter\, Third Black Day\nhttps://www.eventb
+ rite.com/e/blood-sun-tickets-2004717667509\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/blood-sun-tickets-2004717667509
+END:VEVENT
+BEGIN:VEVENT
+UID:e84ffdbad0bea332@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261208T000000Z
+DTEND:20261208T030000Z
+SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW Hall
+LOCATION:Guilford VFW Hall
+DESCRIPTION:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-1
+ 2-07/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e7c6845c8e0c5fd@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261208T000000Z
+DTEND:20261208T030000Z
+SUMMARY:Tuxedo Junction at Guilford VFW Post 9666
+LOCATION:Guilford VFW Post 9666
+DESCRIPTION:https://hartfordjazzsociety.com/event/tuxedo-junction/2026-12-
+ 07/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/tuxedo-junction/2026-12-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:df3407bb47c5bd39@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261208T000000Z
+DTEND:20261208T030000Z
+SUMMARY:Nu Haven Kapelye at The Towers
+LOCATION:The Towers
+DESCRIPTION:https://jazzhaven.org/event/nu-haven-kapelye-2/\nListed by Jaz
+ z Haven
+URL:https://jazzhaven.org/event/nu-haven-kapelye-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:163b7d67174839c8@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261208T010000Z
+DTEND:20261208T040000Z
+SUMMARY:Lily Seabird at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Eliza Niemi\nhttps://www.eventbrite.com/e/lily-seabird-ti
+ ckets-1999111044950\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/lily-seabird-tickets-1999111044950
+END:VEVENT
+BEGIN:VEVENT
+UID:e2316eb8bf230053@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261208T020000Z
+DTEND:20261208T050000Z
+SUMMARY:The Saint James Trio at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-07/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:302bc90da2ab8cc6@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261209T000000Z
+DTEND:20261209T030000Z
+SUMMARY:Jazz at Cafe Nine at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-at-cafe-nine-2-2/20
+ 26-12-08/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/jazz-at-cafe-nine-2-2/2026-12-08
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:ef75a5aa3cd6af1f@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261210T020000Z
+DTEND:20261210T050000Z
+SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-0
+ 9/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:df0a36fd3b95ac28@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261211T010000Z
+DTEND:20261211T040000Z
+SUMMARY:Keep Flying / Eternal Boy at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Scooped Up\, Always Grounded\nhttps://www.eventbrite.com/
+ e/keep-flying-eternal-boy-tickets-2002471900359\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/keep-flying-eternal-boy-tickets-200247190
+ 0359
+END:VEVENT
+BEGIN:VEVENT
+UID:a48065000d10459e@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261211T221500Z
+DTEND:20261212T011500Z
+SUMMARY:Fridays with Frank Jazz Listening Sessions at Institute Library
+LOCATION:Institute Library
+DESCRIPTION:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-
+ sessions/2026-12-11/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-sessions
+ /2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:168f1bfbe4a74314@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:Bike Routes: December Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Good Sleepy\, Machine Baby\nhttps://www.eventbrite.com/e/
+ bike-routes-december-tour-tickets-2002837660357\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/bike-routes-december-tour-tickets-2002837
+ 660357
+END:VEVENT
+BEGIN:VEVENT
+UID:e044e8907d37966c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261212T013000Z
+DTEND:20261212T043000Z
+SUMMARY:Prawntail at Firehouse 12
+LOCATION:Firehouse 12
+DESCRIPTION:https://firehouse12.com/jazz-series/2026/12/11\nListed by Fire
+ house 12
+URL:https://firehouse12.com/jazz-series/2026/12/11
+END:VEVENT
+BEGIN:VEVENT
+UID:401eef1cac4349a0@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:David Chevan & John Brighenti at Cheshire Library
+LOCATION:Cheshire Library
+DESCRIPTION:https://jazzhaven.org/event/david-chevan-john-brighenti/\nList
+ ed by Jazz Haven
+URL:https://jazzhaven.org/event/david-chevan-john-brighenti/
+END:VEVENT
+BEGIN:VEVENT
+UID:51c9db2617b5f7ca@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://jazzhaven.org/event/16697/2026-12-12/\nListed by Jazz 
+ Haven
+URL:https://jazzhaven.org/event/16697/2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4a724270f391f42@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:Jazz Jam at Cafe Nine at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-jam-at-cafe-nine-2/
+ 2026-12-12/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/jazz-jam-at-cafe-nine-2/2026-12-
+ 12/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5b56e6d354f8ae@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261213T000000Z
+DTEND:20261213T030000Z
+SUMMARY:Blue Lion Trio at Open Door Tea
+LOCATION:Open Door Tea
+DESCRIPTION:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12
+ -12/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6717ebc0e13826b@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
+SUMMARY:ILUKA - The Wings Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/iluka-the-wings-tour-tickets-2000
+ 990574674\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/iluka-the-wings-tour-tickets-200099057467
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:be3d7ac4af53c76a@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261213T170000Z
+DTEND:20261213T200000Z
+SUMMARY:Quattro's Jazz Brunch at Quattro’s Italian Restaurant
+LOCATION:Quattro’s Italian Restaurant
+DESCRIPTION:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-13/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b242934b19e72fe@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:The Afro-Semitic Experience at Congregation Beth El Keser Israel
+LOCATION:Congregation Beth El Keser Israel
+DESCRIPTION:https://jazzhaven.org/event/the-afro-semitic-experience-5/\nLi
+ sted by Jazz Haven
+URL:https://jazzhaven.org/event/the-afro-semitic-experience-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:cd0edbb8b0e7ca0e@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261214T010000Z
+DTEND:20261214T040000Z
+SUMMARY:Pig Pen at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/pig-pen-tickets-2004400745587\nLi
+ sted by Space Ballroom
+URL:https://www.eventbrite.com/e/pig-pen-tickets-2004400745587
+END:VEVENT
+BEGIN:VEVENT
+UID:9ee12fc85d60a344@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW Hall
+LOCATION:Guilford VFW Hall
+DESCRIPTION:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-1
+ 2-14/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd668373a1867fa1@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Tuxedo Junction at Guilford VFW Post 9666
+LOCATION:Guilford VFW Post 9666
+DESCRIPTION:https://hartfordjazzsociety.com/event/tuxedo-junction/2026-12-
+ 14/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/tuxedo-junction/2026-12-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:3457cc48cd81282c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:The Rock Orchestra by Candlelight at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/the-rock-orchestra\nList
+ ed by Shubert Theatre
+URL:https://www.shubert.com/events/detail/the-rock-orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:a6699c5f3b94300f@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261215T010000Z
+DTEND:20261215T040000Z
+SUMMARY:Victor Jones Solo at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/victor-jones-solo-tickets-2004917
+ 396905\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/victor-jones-solo-tickets-2004917396905
+END:VEVENT
+BEGIN:VEVENT
+UID:9af476f662ae5a5f@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261215T020000Z
+DTEND:20261215T050000Z
+SUMMARY:The Saint James Trio at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-14/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:f85eb583e04e6d48@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261216T010000Z
+DTEND:20261216T040000Z
+SUMMARY:Piebald at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Perennial\nhttps://www.eventbrite.com/e/piebald-tickets-2
+ 004612819907\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/piebald-tickets-2004612819907
+END:VEVENT
+BEGIN:VEVENT
+UID:4f8ed460aa1ba390@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261217T020000Z
+DTEND:20261217T050000Z
+SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-1
+ 6/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:0a33a76fefd72e04@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261218T010000Z
+DTEND:20261218T040000Z
+SUMMARY:Hip Hop for the Homeless at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Showrocka\, Arahmis.wav\, Sketch TC\, Stars of Beyond\, T
+ erronTheLight\, Joey Batts\, Mo Niklz\nhttps://www.eventbrite.com/e/hip-h
+ op-for-the-homeless-tickets-2004386149931\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/hip-hop-for-the-homeless-tickets-20043861
+ 49931
+END:VEVENT
+BEGIN:VEVENT
+UID:9d3b66319718d548@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261218T221500Z
+DTEND:20261219T011500Z
+SUMMARY:Fridays with Frank Jazz Listening Sessions at Institute Library
+LOCATION:Institute Library
+DESCRIPTION:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-
+ sessions/2026-12-18/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-sessions
+ /2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:8fdd92638583174b@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:Mercy Whipmas: 2nd Annual Toy Drive at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Palehorse\, Invocation of Nehek\, Black Mask\, Groaning R
+ etch\, Humiliate\nhttps://www.eventbrite.com/e/mercy-whipmas-2nd-annual-t
+ oy-drive-tickets-2003976114504\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/mercy-whipmas-2nd-annual-toy-drive-ticket
+ s-2003976114504
+END:VEVENT
+BEGIN:VEVENT
+UID:04c118653ff6e0c8@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:American Football with She's Green at College Street Music Hall
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/american-foo
+ tball-1990804728534\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/american-football-19
+ 90804728534
+END:VEVENT
+BEGIN:VEVENT
+UID:31099af3886eacd9@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:Dan Weiss Quartet at Firehouse 12
+LOCATION:Firehouse 12
+DESCRIPTION:https://firehouse12.com/jazz-series/2026/12/11-z52cz\nListed b
+ y Firehouse 12
+URL:https://firehouse12.com/jazz-series/2026/12/11-z52cz
+END:VEVENT
+BEGIN:VEVENT
+UID:f1fafe7f2a5b70b5@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261219T210000Z
+DTEND:20261220T000000Z
+SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://jazzhaven.org/event/16697/2026-12-19/\nListed by Jazz 
+ Haven
+URL:https://jazzhaven.org/event/16697/2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab7a126c862425c9@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:Midland - Stages Tour with Angel White at College Street Music Hal
+ l
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/midland-stag
+ es-tour-2002245227374\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/midland-stages-tour-
+ 2002245227374
+END:VEVENT
+BEGIN:VEVENT
+UID:2189bff7d465e2d8@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:BLITZKID: Modern Hel Tour 2026 at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Mama Doom\, Gravedancers\nhttps://www.eventbrite.com/e/bl
+ itzkid-modern-hel-tour-2026-tickets-1993617933907\nListed by Space Ballro
+ om
+URL:https://www.eventbrite.com/e/blitzkid-modern-hel-tour-2026-tickets-199
+ 3617933907
+END:VEVENT
+BEGIN:VEVENT
+UID:f0bd585153c1c1ab@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261220T170000Z
+DTEND:20261220T200000Z
+SUMMARY:Quattro's Jazz Brunch at Quattro’s Italian Restaurant
+LOCATION:Quattro’s Italian Restaurant
+DESCRIPTION:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-20/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb44d7b51a39bb6@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261222T000000Z
+DTEND:20261222T030000Z
+SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW Hall
+LOCATION:Guilford VFW Hall
+DESCRIPTION:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-1
+ 2-21/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:a144a041b73a3b15@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261222T020000Z
+DTEND:20261222T050000Z
+SUMMARY:The Saint James Trio at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-21/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e438dd901d9e1b8@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261224T000000Z
+DTEND:20261224T030000Z
+SUMMARY:Kat Edmonson: Have Your Merry Christmas With Me at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/kat-edmonson\nListed by 
+ Shubert Theatre
+URL:https://www.shubert.com/events/detail/kat-edmonson
+END:VEVENT
+BEGIN:VEVENT
+UID:ea89d56946658f74@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261224T020000Z
+DTEND:20261224T050000Z
+SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-2
+ 3/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:bfa29f9695240fec@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261225T180000Z
+DTEND:20261225T210000Z
+SUMMARY:Nu Haven Kapelye at Congregation Mishkan Israel
+LOCATION:Congregation Mishkan Israel
+DESCRIPTION:https://jazzhaven.org/event/nu-haven-kapelye-4/\nListed by Jaz
+ z Haven
+URL:https://jazzhaven.org/event/nu-haven-kapelye-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:532d45fdf1a6e747@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261226T210000Z
+DTEND:20261227T000000Z
+SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://jazzhaven.org/event/16697/2026-12-26/\nListed by Jazz 
+ Haven
+URL:https://jazzhaven.org/event/16697/2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecbdb39346510e9c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261227T170000Z
+DTEND:20261227T200000Z
+SUMMARY:Quattro's Jazz Brunch at Quattro’s Italian Restaurant
+LOCATION:Quattro’s Italian Restaurant
+DESCRIPTION:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-27/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:de0950d1cb0f6f4f@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261229T000000Z
+DTEND:20261229T030000Z
+SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW Hall
+LOCATION:Guilford VFW Hall
+DESCRIPTION:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-1
+ 2-28/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:64226e7bfcf3a156@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261229T020000Z
+DTEND:20261229T050000Z
+SUMMARY:The Saint James Trio at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-28/
+ \nListed by Jazz Haven
+URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:148567cef0558adf@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20261231T020000Z
+DTEND:20261231T050000Z
+SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
+LOCATION:The Owl Shop
+DESCRIPTION:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-3
+ 0/\nListed by Jazz Haven
+URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c4a99bab998e92@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270101T023000Z
+DTEND:20270101T053000Z
+SUMMARY:They Might Be Giants - All The Best! with Jonathan Coulton at Coll
+ ege Street Music Hall
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/they-might-b
+ e-giants-all-the-best-1999112658777\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/they-might-be-giants
+ -all-the-best-1999112658777
+END:VEVENT
+BEGIN:VEVENT
+UID:f890269578faf977@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270103T230000Z
+DTEND:20270104T020000Z
+SUMMARY:Year of The Knife at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Scattered Remnants\, Drown In Blood\, Groaning Retch\, Ju
+ stice Blade\, The Otherside\nhttps://www.eventbrite.com/e/year-of-the-kni
+ fe-tickets-2003610135852\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/year-of-the-knife-tickets-2003610135852
+END:VEVENT
+BEGIN:VEVENT
+UID:d0b41640e9aaeecb@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:OTAY:ONII & HIRS + FED ASH at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/otayonii-hirs-fed-ash-tickets-200
+ 5098916836\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/otayonii-hirs-fed-ash-tickets-20050989168
+ 36
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c01534a81c31e1@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Deer Tick at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/deer-tick-tickets-2004898380025\n
+ Listed by Space Ballroom
+URL:https://www.eventbrite.com/e/deer-tick-tickets-2004898380025
+END:VEVENT
+BEGIN:VEVENT
+UID:3b2b8f32fcc29059@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270110T003000Z
+DTEND:20270110T033000Z
+SUMMARY:Goodnight Moonshine Quartet feat. Ryan Sands at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Josiah and the Venter Family\nhttps://www.eventbrite.com/
+ e/goodnight-moonshine-quartet-feat-ryan-sands-tickets-2003358287567\nList
+ ed by Space Ballroom
+URL:https://www.eventbrite.com/e/goodnight-moonshine-quartet-feat-ryan-san
+ ds-tickets-2003358287567
+END:VEVENT
+BEGIN:VEVENT
+UID:fa38e272df4db4e7@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270115T010000Z
+DTEND:20270115T040000Z
+SUMMARY:Deadtronica (feat. Aron Magner of the Disco Biscuits & Cloudchord)
+  at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Tim Palmieri\nhttps://www.eventbrite.com/e/deadtronica-fe
+ at-aron-magner-of-the-disco-biscuits-cloudchord-tickets-2005098286952\nLi
+ sted by Space Ballroom
+URL:https://www.eventbrite.com/e/deadtronica-feat-aron-magner-of-the-disco
+ -biscuits-cloudchord-tickets-2005098286952
+END:VEVENT
+BEGIN:VEVENT
+UID:3e7f7ca32a782c63@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270117T000000Z
+DTEND:20270117T030000Z
+SUMMARY:Queen - A Royal Tribute at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:With Yvan\nhttps://www.shubert.com/events/detail/queen-a-royal
+ -tribute\nListed by Shubert Theatre
+URL:https://www.shubert.com/events/detail/queen-a-royal-tribute
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4e3df4682a2fcd@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:Claudio Sanchez: The Very First Shows at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/claudio-sanchez-the-very-first-sh
+ ows-tickets-2004959589103\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/claudio-sanchez-the-very-first-shows-tick
+ ets-2004959589103
+END:VEVENT
+BEGIN:VEVENT
+UID:db7e0d445d28d27d@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270118T003000Z
+DTEND:20270118T033000Z
+SUMMARY:Grace Potter & The Trespassers: The Trespasser Tour at College Str
+ eet Music Hall
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/grace-potter
+ -the-trespassers-the-trespasser-tour-2004436630921\nListed by College Str
+ eet Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/grace-potter-the-tre
+ spassers-the-trespasser-tour-2004436630921
+END:VEVENT
+BEGIN:VEVENT
+UID:ab24269f203c317a@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Joker's Republic at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With The Agonizers\, Zombii\, The Simulators\nhttps://www.even
+ tbrite.com/e/jokers-republic-tickets-2003923009666\nListed by Space Ballr
+ oom
+URL:https://www.eventbrite.com/e/jokers-republic-tickets-2003923009666
+END:VEVENT
+BEGIN:VEVENT
+UID:c5660d22f60e1ba5@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270123T234500Z
+DTEND:20270124T024500Z
+SUMMARY:Sacred Oath / Liege Lord at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Entierro\, The Unknown\nhttps://www.eventbrite.com/e/sacr
+ ed-oath-liege-lord-tickets-2003933070759\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/sacred-oath-liege-lord-tickets-2003933070
+ 759
+END:VEVENT
+BEGIN:VEVENT
+UID:ed9870c4d16257e1@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270127T010000Z
+DTEND:20270127T040000Z
+SUMMARY:TMOTV - The Music of Tom Verlaine at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/tmotv-the-music-of-tom-verlaine-t
+ ickets-2003210761312\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/tmotv-the-music-of-tom-verlaine-tickets-2
+ 003210761312
+END:VEVENT
+BEGIN:VEVENT
+UID:5bdf49e6a101b76f@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Candy-O\, the Premier Tribute to The Cars at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/candy-o-the-premier-tribute-to-th
+ e-cars-tickets-2003615713535\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/candy-o-the-premier-tribute-to-the-cars-t
+ ickets-2003615713535
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f0a36bd321897e@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270131T000000Z
+DTEND:20270131T030000Z
+SUMMARY:The Greatest Love of All at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/the-greatest-love-of-all
+ \nListed by Shubert Theatre
+URL:https://www.shubert.com/events/detail/the-greatest-love-of-all
+END:VEVENT
+BEGIN:VEVENT
+UID:d5b12f4b49575215@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
+SUMMARY:Boys Go To Jupiter: The Floors and Walls Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Thesaurus Rex\nhttps://www.eventbrite.com/e/boys-go-to-ju
+ piter-the-floors-and-walls-tour-tickets-2002741693317\nListed by Space Ba
+ llroom
+URL:https://www.eventbrite.com/e/boys-go-to-jupiter-the-floors-and-walls-t
+ our-tickets-2002741693317
+END:VEVENT
+BEGIN:VEVENT
+UID:33362f5b4c2e5661@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270202T003000Z
+DTEND:20270202T033000Z
+SUMMARY:concealer. at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With withpaperwings\, Gun to God's Head\nhttps://www.eventbrit
+ e.com/e/concealer-tickets-2004958321311\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/concealer-tickets-2004958321311
+END:VEVENT
+BEGIN:VEVENT
+UID:272ecc1ffe8849e1@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270205T000000Z
+DTEND:20270205T030000Z
+SUMMARY:Sincerely\, Sondheim at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/sincerely-sondheim\nList
+ ed by Shubert Theatre
+URL:https://www.shubert.com/events/detail/sincerely-sondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:ded76a221f6d46f6@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270205T010000Z
+DTEND:20270205T040000Z
+SUMMARY:Crooked Fingers: Swet Deth\, Dignity and Shame Tour at Space Ballr
+ oom
+LOCATION:Space Ballroom
+DESCRIPTION:With Julia Barfield\nhttps://www.eventbrite.com/e/crooked-fing
+ ers-swet-deth-dignity-and-shame-tour-tickets-2003716959364\nListed by Spa
+ ce Ballroom
+URL:https://www.eventbrite.com/e/crooked-fingers-swet-deth-dignity-and-sha
+ me-tour-tickets-2003716959364
+END:VEVENT
+BEGIN:VEVENT
+UID:d835918f1e8391d4@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270206T010000Z
+DTEND:20270206T040000Z
+SUMMARY:Yacht Lobsters at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/yacht-lobsters-tickets-2003071241
+ 003\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/yacht-lobsters-tickets-2003071241003
+END:VEVENT
+BEGIN:VEVENT
+UID:1abfdb658367b728@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270207T000000Z
+DTEND:20270207T030000Z
+SUMMARY:The Bronx Wanderers at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/the-bronx-wanderers\nLis
+ ted by Shubert Theatre
+URL:https://www.shubert.com/events/detail/the-bronx-wanderers
+END:VEVENT
+BEGIN:VEVENT
+UID:d0704204b232e4a5@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270207T010000Z
+DTEND:20270207T040000Z
+SUMMARY:The Lemonheads: The Love Chant Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Dagwood\nhttps://www.eventbrite.com/e/the-lemonheads-the-
+ love-chant-tour-tickets-2000776859446\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/the-lemonheads-the-love-chant-tour-ticket
+ s-2000776859446
+END:VEVENT
+BEGIN:VEVENT
+UID:90d55151e6c5a3a4@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270210T010000Z
+DTEND:20270210T040000Z
+SUMMARY:Cloud Nothings at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/cloud-nothings-tickets-2004027518
+ 254\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/cloud-nothings-tickets-2004027518254
+END:VEVENT
+BEGIN:VEVENT
+UID:13b685c23e0b4525@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270212T010000Z
+DTEND:20270212T040000Z
+SUMMARY:Jake Minch - Getting Big Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Alix Page\nhttps://www.eventbrite.com/e/jake-minch-gettin
+ g-big-tour-tickets-2004045645473\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/jake-minch-getting-big-tour-tickets-20040
+ 45645473
+END:VEVENT
+BEGIN:VEVENT
+UID:bf89243ed7a144e4@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270213T010000Z
+DTEND:20270213T040000Z
+SUMMARY:William Shatner and The *uckers with special guests Ten Ton Mojo a
+ t College Street Music Hall
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/william-shat
+ ner-and-the-uckers-2004899832369\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/william-shatner-and-
+ the-uckers-2004899832369
+END:VEVENT
+BEGIN:VEVENT
+UID:885f515e0b2e3ac5@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270217T000000Z
+DTEND:20270217T030000Z
+SUMMARY:CelloGayageum at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/cellogayageum\nListed by
+  Shubert Theatre
+URL:https://www.shubert.com/events/detail/cellogayageum
+END:VEVENT
+BEGIN:VEVENT
+UID:052224300f481d1d@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270217T000000Z
+DTEND:20270217T030000Z
+SUMMARY:Adelitas Way: Home School Valedictorian at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Magdalene Rose\, Scarhaven\, Gina Fritz\nhttps://www.even
+ tbrite.com/e/adelitas-way-home-school-valedictorian-tickets-2000977594851
+ \nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/adelitas-way-home-school-valedictorian-ti
+ ckets-2000977594851
+END:VEVENT
+BEGIN:VEVENT
+UID:66b86a0d08819aad@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270219T010000Z
+DTEND:20270219T040000Z
+SUMMARY:The Body & Cel Genesis at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/the-body-cel-genesis-tickets-2004
+ 435451393\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/the-body-cel-genesis-tickets-200443545139
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:489201917915e38e@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270220T010000Z
+DTEND:20270220T040000Z
+SUMMARY:Sammy Rae & The Friends - the GET DOWN! at College Street Music Ha
+ ll
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/sammy-rae-th
+ e-friends-the-get-down-2001643087357\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/sammy-rae-the-friend
+ s-the-get-down-2001643087357
+END:VEVENT
+BEGIN:VEVENT
+UID:4c1bda07373f2886@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Così fan tutte at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/cosi-fan-tutte\nListed b
+ y Shubert Theatre
+URL:https://www.shubert.com/events/detail/cosi-fan-tutte
+END:VEVENT
+BEGIN:VEVENT
+UID:e0ff5101b1d2122e@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270224T010000Z
+DTEND:20270224T040000Z
+SUMMARY:THAO (Full Band): "Show Me" Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/thao-full-band-show-me-tour-ticke
+ ts-2001649193621\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/thao-full-band-show-me-tour-tickets-20016
+ 49193621
+END:VEVENT
+BEGIN:VEVENT
+UID:720fb2000e73d636@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270224T234500Z
+DTEND:20270225T024500Z
+SUMMARY:Nervosa at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Castrator\, Embryonic Autopsy\nhttps://www.eventbrite.com
+ /e/nervosa-tickets-1994681574284\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/nervosa-tickets-1994681574284
+END:VEVENT
+BEGIN:VEVENT
+UID:d2ecb9595a0e0b52@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270227T010000Z
+DTEND:20270227T040000Z
+SUMMARY:Yoke Lore - Kisses + Fists Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/yoke-lore-kisses-fists-tour-ticke
+ ts-2005305118591\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/yoke-lore-kisses-fists-tour-tickets-20053
+ 05118591
+END:VEVENT
+BEGIN:VEVENT
+UID:15c4e6729d6e0b09@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270306T000000Z
+DTEND:20270306T030000Z
+SUMMARY:Meshuggah – The Forty-Year Anomaly Tour with Testament\, Blood I
+ ncantation at College Street Music Hall
+LOCATION:College Street Music Hall
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/meshuggah-th
+ e-forty-year-anomaly-tour-2003895181431\nListed by College Street Music H
+ all
+URL:https://collegestreetmusichall.com/info-page-sg/e/meshuggah-the-forty-
+ year-anomaly-tour-2003895181431
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc2163872893aff@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270306T010000Z
+DTEND:20270306T040000Z
+SUMMARY:Richy Mitch & The Coal Miners at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/richy-mitch-the-coal-miners-ticke
+ ts-2004786345928\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/richy-mitch-the-coal-miners-tickets-20047
+ 86345928
+END:VEVENT
+BEGIN:VEVENT
+UID:be8e8326c63e8377@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270307T010000Z
+DTEND:20270307T040000Z
+SUMMARY:The Amish Outlaws at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With One Bad Oyster\nhttps://www.eventbrite.com/e/the-amish-ou
+ tlaws-tickets-2003997969874\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/the-amish-outlaws-tickets-2003997969874
+END:VEVENT
+BEGIN:VEVENT
+UID:81539bdf9ef0bf2c@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270313T010000Z
+DTEND:20270313T040000Z
+SUMMARY:Way Dynamic at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Star Moles\nhttps://www.eventbrite.com/e/way-dynamic-tick
+ ets-1990139830807\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/way-dynamic-tickets-1990139830807
+END:VEVENT
+BEGIN:VEVENT
+UID:47f1c63efe342751@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270314T003000Z
+DTEND:20270314T033000Z
+SUMMARY:Ana María Rosado - Concert at Milford Arts Council
+LOCATION:Milford Arts Council
+DESCRIPTION:https://newenglandguitar.org/guest-artist-series\nListed by NE
+ GS guest artists
+URL:https://newenglandguitar.org/guest-artist-series
+END:VEVENT
+BEGIN:VEVENT
+UID:75db7ccc069ce1f7@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270315T000000Z
+DTEND:20270315T030000Z
+SUMMARY:WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED…the tour at Spac
+ e Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With SPACED\nhttps://www.eventbrite.com/e/winona-fighter-is-br
+ utal-extremely-underratedthe-tour-tickets-2003092614933\nListed by Space 
+ Ballroom
+URL:https://www.eventbrite.com/e/winona-fighter-is-brutal-extremely-underr
+ atedthe-tour-tickets-2003092614933
+END:VEVENT
+BEGIN:VEVENT
+UID:47c6a33e1cfbdef0@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270316T230000Z
+DTEND:20270317T020000Z
+SUMMARY:Capstan at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Fire From The Gods\, Midwinter\nhttps://www.eventbrite.co
+ m/e/capstan-tickets-2004611437773\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/capstan-tickets-2004611437773
+END:VEVENT
+BEGIN:VEVENT
+UID:386ec851b1401872@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270318T000000Z
+DTEND:20270318T030000Z
+SUMMARY:Valencia Grace at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/valencia-grace-tickets-1993474139
+ 815\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/valencia-grace-tickets-1993474139815
+END:VEVENT
+BEGIN:VEVENT
+UID:1f23ebef10efb150@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270319T000000Z
+DTEND:20270319T030000Z
+SUMMARY:Amira Elfeky: It Was Only A Dream Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With My Upside Down\, Meghan Curtin\nhttps://www.eventbrite.co
+ m/e/amira-elfeky-it-was-only-a-dream-tour-tickets-2004780715086\nListed b
+ y Space Ballroom
+URL:https://www.eventbrite.com/e/amira-elfeky-it-was-only-a-dream-tour-tic
+ kets-2004780715086
+END:VEVENT
+BEGIN:VEVENT
+UID:998cccaeabd71520@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270319T233000Z
+DTEND:20270320T023000Z
+SUMMARY:Narrow Head at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:With Soul Blind\, Knumears\, Seko\nhttps://www.eventbrite.com/
+ e/narrow-head-tickets-2004777748212\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/narrow-head-tickets-2004777748212
+END:VEVENT
+BEGIN:VEVENT
+UID:104331e534e3c0b0@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270325T000000Z
+DTEND:20270325T030000Z
+SUMMARY:Declan J. Donovan at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.eventbrite.com/e/declan-j-donovan-tickets-20047769
+ 76905\nListed by Space Ballroom
+URL:https://www.eventbrite.com/e/declan-j-donovan-tickets-2004776976905
+END:VEVENT
+BEGIN:VEVENT
+UID:4d83a21168f21a78@nh-live-music
+DTSTAMP:20261201T143255Z
+DTSTART:20270325T230000Z
+DTEND:20270326T020000Z
+SUMMARY:Todd Rundgren at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/todd-rundgren\nListed by
+  Shubert Theatre
+URL:https://www.shubert.com/events/detail/todd-rundgren
+END:VEVENT
+END:VCALENDAR
