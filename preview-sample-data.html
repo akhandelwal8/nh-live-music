@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live music around New Haven</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="alternate" type="text/calendar" href="events.ics" title="Live music around New Haven">
+<style>
+:root{
+  --paper:#EDEFF4; --ink:#171B33; --muted:#585E77; --rule:#CDD1DD;
+  --accent:#AE1F5E; --marquee:#171B33; --marquee-ink:#F3F4FA; --marquee-muted:#A8AECB;
+  --field:#FFFFFF;
+  --display:"Big Shoulders Display","Oswald","Arial Narrow","Helvetica Neue",sans-serif;
+  --text:"Figtree","Avenir Next","Segoe UI",system-ui,sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#10121D; --ink:#E6E8F2; --muted:#9AA0BA; --rule:#272B41;
+    --accent:#FF6BA8; --marquee:#1D2137; --marquee-ink:#F3F4FA; --marquee-muted:#A3A9C6;
+    --field:#171A29;
+    color-scheme: dark;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--text)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:2px}
+.wrap{max-width:780px;margin:0 auto;padding:40px 22px 80px}
+
+.masthead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px}
+h1{font:800 clamp(34px,6vw,52px)/0.95 var(--display);margin:0;letter-spacing:0.005em}
+.updated{color:var(--muted);margin:10px 0 0;font-size:15px}
+.subscribe{display:inline-block;font:600 15px/1 var(--text);padding:11px 16px;border:2px solid var(--ink);
+  border-radius:999px;text-decoration:none;white-space:nowrap}
+.subscribe:hover{background:var(--ink);color:var(--paper)}
+.notice{margin:18px 0 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--field);font-size:15px}
+
+.marquee{margin:34px 0 0;background:var(--marquee);color:var(--marquee-ink);border-radius:6px;
+  padding:26px 26px 22px;position:relative}
+.marquee::before,.marquee::after{content:"";position:absolute;left:14px;right:14px;height:6px;
+  background:radial-gradient(circle,var(--marquee-muted) 1.6px,transparent 2.2px) 0 0/16px 6px repeat-x;opacity:.55}
+.marquee::before{top:8px}.marquee::after{bottom:8px}
+.marquee h2{font:600 15px/1.3 var(--text);color:var(--marquee-muted);margin:0 0 14px}
+.marquee ol{list-style:none;margin:0;padding:0}
+.marquee li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:6px 0}
+.marquee li+li{border-top:1px solid rgba(255,255,255,.12)}
+.marquee .bill{font:800 clamp(28px,5.2vw,46px)/1 var(--display);text-decoration:none}
+.marquee .bill:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.marquee .where{color:var(--marquee-muted);font-size:15px}
+.marquee .more{margin:12px 0 0;color:var(--marquee-muted);font-size:14px}
+
+.tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:34px 0 6px}
+.tools input[type=search],.tools select{font:400 16px/1.2 var(--text);color:var(--ink);background:var(--field);
+  border:1px solid var(--rule);border-radius:6px;padding:10px 12px}
+.tools input[type=search]{flex:1 1 220px;min-width:0}
+.tools label.check{display:flex;gap:8px;align-items:center;font-size:15px;cursor:pointer}
+.tools input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent)}
+.count{color:var(--muted);font-size:14px;margin:4px 0 0;min-height:1.5em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.month h2{font:800 clamp(40px,8vw,64px)/1 var(--display);color:var(--muted);opacity:.55;margin:44px 0 6px}
+.day{display:grid;grid-template-columns:64px 1fr;gap:0 18px;padding:16px 0;border-top:1px solid var(--rule)}
+.date{text-align:left}
+.date .num{display:block;font:800 44px/0.9 var(--display)}
+.date .dow{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.day.today .num,.day.today .dow{color:var(--accent)}
+.show+.show{margin-top:16px}
+.show .title{font:700 26px/1.08 var(--display);text-decoration:none;letter-spacing:.005em}
+a.title:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.show .with{margin:3px 0 0;color:var(--muted);font-size:15px}
+.show .meta{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:15px}
+.show .venue{font-weight:600}
+.show .price,.show .genre{color:var(--muted)}
+.new{color:var(--accent);font-weight:600}
+.listenbox{display:inline-flex;gap:10px;align-items:baseline}
+a.listen{color:var(--muted);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+a.listen:hover{color:var(--accent);text-decoration-color:currentColor}
+.marquee a.listen{color:var(--marquee-muted)}
+.play{font:600 13px/1 var(--text);color:var(--accent);background:none;border:1.5px solid currentColor;
+  border-radius:999px;padding:4px 10px;cursor:pointer}
+.play[aria-expanded=true]{background:var(--accent);color:var(--paper)}
+.player{margin-top:10px}
+.player iframe{display:block;width:100%;height:152px;border:0;border-radius:12px}
+.home{display:inline-block;margin:0 0 14px;color:var(--muted);font-size:14px;text-decoration:none}
+.home:hover{color:var(--accent)}
+.empty{padding:28px 0;border-top:1px solid var(--rule)}
+.empty button{font:600 15px var(--text);background:none;border:2px solid var(--ink);color:var(--ink);
+  border-radius:999px;padding:8px 14px;cursor:pointer;margin-left:6px}
+[hidden]{display:none!important}
+
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+footer summary{cursor:pointer;color:var(--ink);font-weight:600}
+footer ul{padding-left:18px}
+footer .err{color:var(--accent)}
+
+@media (max-width:520px){
+  .wrap{padding:28px 16px 64px}
+  .day{grid-template-columns:46px 1fr;gap:0 12px}
+  .date .num{font-size:36px}
+  .show .title{font-size:24px}
+  .marquee{padding:24px 18px 20px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="https://akhandelwal8.github.io/">← Amit Khandelwal</a>
+<header class="masthead">
+  <div><h1>Live music around New Haven</h1><p class="updated">Updated Tuesday 1 December at 9:11 am. 13 shows at 9 venues.</p></div>
+  <a class="subscribe" href="webcal://akhandelwal8.github.io/nh-live-music/events.ics">Subscribe in your calendar</a>
+</header>
+<p class="notice">Sample listings for previewing the layout. Run the updater to load real shows.</p>
+<section class="marquee" aria-labelledby="marquee-h"><h2 id="marquee-h">Tonight</h2><ol><li><a class="bill" href="https://example.com/">The Treadwell Kids</a><span class="where">Space Ballroom, 7 pm · <a class="listen" href="https://open.spotify.com/search/The%20Treadwell%20Kids" target="_blank" rel="noopener">Listen</a></span></li><li><a class="bill" href="https://example.com/">Glass Orchard</a><span class="where">Cafe Nine, 8 pm · <a class="listen" href="https://open.spotify.com/search/Glass%20Orchard" target="_blank" rel="noopener">Listen</a></span></li><li><a class="bill" href="https://example.com/">Nadia Kerr Quartet</a><span class="where">Firehouse 12, 8:30 pm · <a class="listen" href="https://open.spotify.com/search/Nadia%20Kerr%20Quartet" target="_blank" rel="noopener">Listen</a></span></li></ol></section>
+<div class="tools" role="search">
+  <label class="sr" for="q">Search artists or venues</label>
+  <input id="q" type="search" placeholder="Search artists or venues" autocomplete="off">
+  <label class="sr" for="venue">Venue</label>
+  <select id="venue"><option value="">All venues</option><option value="Cafe Nine">Cafe Nine</option><option value="College Street Music Hall">College Street Music Hall</option><option value="Firehouse 12">Firehouse 12</option><option value="Lyric Hall">Lyric Hall</option><option value="Morse Recital Hall">Morse Recital Hall</option><option value="Space Ballroom">Space Ballroom</option><option value="Three Sheets">Three Sheets</option><option value="Toad&#x27;s Place">Toad&#x27;s Place</option><option value="Westville Music Bowl">Westville Music Bowl</option></select>
+  <label class="check"><input id="newonly" type="checkbox"> Just announced</label>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<main>
+<div class="month"><h2>December</h2><section class="day today" aria-label="Tuesday 1 December"><div class="date"><span class="num">1</span><span class="dow">Today</span></div><div class="shows"><article class="show" data-venue="Space Ballroom" data-new="0" data-q="the treadwell kids space ballroom  the treadwell kids lowlight radio mirabel"><a class="title" href="https://example.com/">The Treadwell Kids</a><p class="with">with Lowlight Radio, Mirabel</p><div class="meta"><span class="venue">Space Ballroom</span><span class="time">7 pm</span><span class="price">$18</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/The%20Treadwell%20Kids" target="_blank" rel="noopener" title="Search Spotify for The Treadwell Kids">Listen on Spotify</a></span></div></article><article class="show" data-venue="Cafe Nine" data-new="1" data-q="glass orchard cafe nine  glass orchard penny static"><a class="title" href="https://example.com/">Glass Orchard</a><p class="with">with Penny Static</p><div class="meta"><span class="venue">Cafe Nine</span><span class="time">8 pm</span><span class="price">$15 adv / $20 door</span><span class="new">New</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Glass%20Orchard" target="_blank" rel="noopener" title="Search Spotify for Glass Orchard">Listen on Spotify</a></span></div></article><article class="show" data-venue="Firehouse 12" data-new="0" data-q="nadia kerr quartet firehouse 12 jazz"><a class="title" href="https://example.com/">Nadia Kerr Quartet</a><div class="meta"><span class="venue">Firehouse 12</span><span class="time">8:30 pm</span><span class="price">$25</span><span class="genre">Jazz</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Nadia%20Kerr%20Quartet" target="_blank" rel="noopener" title="Search Spotify for Nadia Kerr Quartet">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Thursday 3 December"><div class="date"><span class="num">3</span><span class="dow">Thu</span></div><div class="shows"><article class="show" data-venue="College Street Music Hall" data-new="0" data-q="harbor signal: long way home tour college street music hall  harbor signal quiet dials"><a class="title" href="https://example.com/">Harbor Signal: Long Way Home Tour</a><p class="with">with Quiet Dials</p><div class="meta"><span class="venue">College Street Music Hall</span><span class="time">8 pm</span><span class="price">$35–$59</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Harbor%20Signal" target="_blank" rel="noopener" title="Search Spotify for Harbor Signal">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Friday 4 December"><div class="date"><span class="num">4</span><span class="dow">Fri</span></div><div class="shows"><article class="show" data-venue="Toad&#x27;s Place" data-new="0" data-q="parallel elms toad&#x27;s place  parallel elms sunday tellers"><a class="title" href="https://example.com/">Parallel Elms</a><p class="with">with Sunday Tellers</p><div class="meta"><span class="venue">Toad&#x27;s Place</span><span class="time">7:30 pm</span><span class="price">$28</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Parallel%20Elms" target="_blank" rel="noopener" title="Search Spotify for Parallel Elms">Listen on Spotify</a></span></div></article><article class="show" data-venue="Three Sheets" data-new="1" data-q="wooster square ramblers three sheets "><a class="title" href="https://example.com/">Wooster Square Ramblers</a><div class="meta"><span class="venue">Three Sheets</span><span class="time">9 pm</span><span class="new">New</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Wooster%20Square%20Ramblers" target="_blank" rel="noopener" title="Search Spotify for Wooster Square Ramblers">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Sunday 6 December"><div class="date"><span class="num">6</span><span class="dow">Sun</span></div><div class="shows"><article class="show" data-venue="Cafe Nine" data-new="0" data-q="weekend jazz jam cafe nine jazz"><a class="title" href="https://example.com/">Weekend Jazz Jam</a><div class="meta"><span class="venue">Cafe Nine</span><span class="time">4 pm</span><span class="price">Free</span><span class="genre">Jazz</span></div></article></div></section><section class="day" aria-label="Wednesday 9 December"><div class="date"><span class="num">9</span><span class="dow">Wed</span></div><div class="shows"><article class="show" data-venue="Morse Recital Hall" data-new="0" data-q="yale guitar ensemble morse recital hall "><a class="title" href="https://example.com/">Yale Guitar Ensemble</a><div class="meta"><span class="venue">Morse Recital Hall</span><span class="time">7:30 pm</span><span class="price">Free</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Yale%20Guitar%20Ensemble" target="_blank" rel="noopener" title="Search Spotify for Yale Guitar Ensemble">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Saturday 12 December"><div class="date"><span class="num">12</span><span class="dow">Sat</span></div><div class="shows"><article class="show" data-venue="Space Ballroom" data-new="0" data-q="copper lantern space ballroom  copper lantern ada vance"><a class="title" href="https://example.com/">Copper Lantern</a><p class="with">with Ada Vance</p><div class="meta"><span class="venue">Space Ballroom</span><span class="time">8 pm</span><span class="price">$20</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Copper%20Lantern" target="_blank" rel="noopener" title="Search Spotify for Copper Lantern">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Thursday 17 December"><div class="date"><span class="num">17</span><span class="dow">Thu</span></div><div class="shows"><article class="show" data-venue="Lyric Hall" data-new="1" data-q="elm city brass collective lyric hall "><a class="title" href="https://example.com/">Elm City Brass Collective</a><div class="meta"><span class="venue">Lyric Hall</span><span class="time">7 pm</span><span class="price">$15</span><span class="new">New</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Elm%20City%20Brass%20Collective" target="_blank" rel="noopener" title="Search Spotify for Elm City Brass Collective">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Friday 25 December"><div class="date"><span class="num">25</span><span class="dow">Fri</span></div><div class="shows"><article class="show" data-venue="Toad&#x27;s Place" data-new="0" data-q="marigold static toad&#x27;s place  marigold static fern hollow"><a class="title" href="https://example.com/">Marigold Static</a><p class="with">with Fern Hollow</p><div class="meta"><span class="venue">Toad&#x27;s Place</span><span class="time">8 pm</span><span class="price">$30–$45</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Marigold%20Static" target="_blank" rel="noopener" title="Search Spotify for Marigold Static">Listen on Spotify</a></span></div></article></div></section></div><div class="month"><h2>January 2027</h2><section class="day" aria-label="Sunday 3 January"><div class="date"><span class="num">3</span><span class="dow">Sun</span></div><div class="shows"><article class="show" data-venue="Westville Music Bowl" data-new="0" data-q="northbound choir westville music bowl "><a class="title" href="https://example.com/">Northbound Choir</a><div class="meta"><span class="venue">Westville Music Bowl</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Northbound%20Choir" target="_blank" rel="noopener" title="Search Spotify for Northbound Choir">Listen on Spotify</a></span></div></article></div></section><section class="day" aria-label="Monday 11 January"><div class="date"><span class="num">11</span><span class="dow">Mon</span></div><div class="shows"><article class="show" data-venue="Firehouse 12" data-new="0" data-q="low bridge trio firehouse 12 jazz"><a class="title" href="https://example.com/">Low Bridge Trio</a><div class="meta"><span class="venue">Firehouse 12</span><span class="time">8:30 pm</span><span class="price">$20</span><span class="genre">Jazz</span><span class="listenbox"><a class="listen" href="https://open.spotify.com/search/Low%20Bridge%20Trio" target="_blank" rel="noopener" title="Search Spotify for Low Bridge Trio">Listen on Spotify</a></span></div></article></div></section></div>
+<p class="empty" id="empty" hidden>No shows match.<button id="clear" type="button">Clear filters</button></p>
+</main>
+<footer>
+  <p>Shows within about 20 miles of New Haven for the next 120 days.
+  Check the venue's own page before you go; times and line-ups change.
+  &ldquo;Listen on Spotify&rdquo; opens a search for the act's name, so the top result may be a different band with the same name.</p>
+  
+</footer>
+</div>
+<script>
+(function(){
+  var q=document.getElementById('q'), v=document.getElementById('venue'), n=document.getElementById('newonly');
+  var shows=[].slice.call(document.querySelectorAll('.show')), days=[].slice.call(document.querySelectorAll('.day'));
+  var months=[].slice.call(document.querySelectorAll('.month')), count=document.getElementById('count');
+  var empty=document.getElementById('empty'), total=shows.length;
+  function apply(){
+    var term=q.value.trim().toLowerCase(), venue=v.value, onlyNew=n.checked, shown=0;
+    shows.forEach(function(s){
+      var ok=(!term||s.dataset.q.indexOf(term)>-1)&&(!venue||s.dataset.venue===venue)&&(!onlyNew||s.dataset.new==='1');
+      s.hidden=!ok; if(ok) shown++;
+    });
+    days.forEach(function(d){d.hidden=!d.querySelector('.show:not([hidden])');});
+    months.forEach(function(m){m.hidden=!m.querySelector('.day:not([hidden])');});
+    empty.hidden=shown>0;
+    count.textContent=(term||venue||onlyNew)?('Showing '+shown+' of '+total+' shows'):'';
+  }
+  q.addEventListener('input',apply); v.addEventListener('change',apply); n.addEventListener('change',apply);
+  document.getElementById('clear').addEventListener('click',function(){q.value='';v.value='';n.checked=false;apply();q.focus();});
+  // Inline Spotify player: built on first click, so the page stays light.
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest&&ev.target.closest('button.play'); if(!b) return;
+    var box=b.closest('.show').querySelector('.player'), open=b.getAttribute('aria-expanded')==='true';
+    if(!box.firstChild){
+      var f=document.createElement('iframe');
+      f.src='https://open.spotify.com/embed/artist/'+encodeURIComponent(b.dataset.artist)+'?theme=0';
+      f.loading='lazy'; f.title='Spotify player';
+      f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+      box.appendChild(f);
+    }
+    box.hidden=open; b.setAttribute('aria-expanded',open?'false':'true');
+    b.textContent=open?'▶ Play':'■ Close';
+  });
+})();
+</script>
+</body>
+</html>
