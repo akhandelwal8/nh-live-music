@@ -94,6 +94,8 @@ def add_links(events: list, store) -> str:
     client, client_error, lookups = None, None, 0
     use_api = bool(config.SPOTIFY_CLIENT_ID and config.SPOTIFY_CLIENT_SECRET and store)
     for ev in events:
+        if ev.is_sports:
+            continue
         if ev.spotify_id:
             ev.spotify_url = artist_url(ev.spotify_id)
             continue
@@ -117,8 +119,8 @@ def add_links(events: list, store) -> str:
         else:
             ev.spotify_url = search_url(name)
 
-    exact = sum(1 for e in events if e.spotify_id)
-    linked = sum(1 for e in events if e.spotify_url)
+    exact = sum(1 for e in events if e.spotify_id and not e.is_sports)
+    linked = sum(1 for e in events if e.spotify_url and not e.is_sports)
     if store:
         store.db.commit()
     if not use_api:

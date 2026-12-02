@@ -1,7 +1,7 @@
-# Live music around New Haven
+# Live music & sports around New Haven
 
-Collects upcoming shows from Ticketmaster, local venue websites and community
-jazz calendars, merges duplicates, and publishes:
+Collects upcoming shows from local venue websites and community jazz calendars,
+plus home games of the local teams you follow, merges duplicates, and publishes:
 
 - `docs/index.html`, a listings page with tonight's shows up top, search, a venue filter and a "Just announced" toggle
 - `docs/events.ics`, a calendar feed you can subscribe to in Apple or Google Calendar
@@ -17,7 +17,20 @@ The sources are set in `nhmusic/venues.py`:
 - **Community calendars.** The Jazz Haven and Hartford Jazz Society iCal feeds pick up jazz at Three Sheets, the Owl Shop, the Institute Library and elsewhere. Events outside the towns listed in `config.py` are dropped.
 - **Ticketmaster (optional, off).** If you ever get a key from developer.ticketmaster.com (sign-up asks for a business address), add it as `TICKETMASTER_API_KEY`. It switches on automatically and adds Oakdale and the Bridgeport and Waterbury rooms within 20 miles.
 
-**Why a Claude API key, if you already pay for Claude?** A Claude subscription covers the Claude apps you sign into. This job runs unattended on GitHub's computers once a week, so it goes through the API, which is billed separately as pay-as-you-go. With Claude Haiku 5.5 at about $0.10 per million input tokens, reading these ten or so pages costs a few cents a month, and pages that haven't changed are not re-read.
+### Sports
+
+The same calendar shows home games, in blue (music is pink). Use **All · Music · Sports** above the calendar and the sport picker to filter. Sources are in `SPORTS_SOURCES` in `nhmusic/venues.py`:
+
+- **Yale** men's and women's ice hockey (Ingalls Rink), squash (Brady Squash Center), and tennis on Saturdays and Sundays only.
+- **Quinnipiac** men's hockey (M&T Bank Arena, Hamden).
+- **Hartford Wolf Pack** (AHL hockey), read from PeoplesBank Arena's event calendar, with the team site as backup.
+- **Westchester Knicks** (G League), games at the Westchester County Center only.
+- **Hartford Yard Goats** (Double-A baseball), from MLB's free public schedule data.
+- **Hartford Athletic** (USL soccer).
+
+Only home games are kept. To add a Yale sport, copy one of the `_yale(...)` lines with that sport's address on yalebulldogs.com (for example `mens-basketball`). To show tennis on every day, remove `weekdays=WEEKENDS`. To switch a team off, add `"enabled": False`.
+
+**Why a Claude API key, if you already pay for Claude?** A Claude subscription covers the Claude apps you sign into. This job runs unattended on GitHub's computers once a week, so it goes through the API, which is billed separately as pay-as-you-go. With Claude Haiku 5.5 at about $0.10 per million input tokens, reading these twenty or so pages costs a few cents a month, and pages that haven't changed are not re-read.
 
 When the same show shows up in several places, the venue's own listing wins, and missing details such as the ticket link or price are filled in from the others. If a site is down when the update runs, the page keeps showing what that site listed the week before, so its shows don't vanish until the next run.
 

@@ -40,7 +40,7 @@ LLM_MAX_PAGE_CHARS = 60_000
 SPOTIFY_CLIENT_ID = os.environ.get("SPOTIFY_CLIENT_ID", "")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "")
 
-SITE_TITLE = "Live music around New Haven"
+SITE_TITLE = "Live music & sports around New Haven"
 # Public address of the site, e.g. https://yourname.github.io/nh-live-music
 # Used to make a one-click calendar subscription link. Optional.
 SITE_URL = (os.environ.get("NHMUSIC_SITE_URL") or "https://akhandelwal8.github.io/nh-live-music").rstrip("/")

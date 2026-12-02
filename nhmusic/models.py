@@ -30,6 +30,8 @@ class Event:
     location: str | None = None  # raw location text from the source
     spotify_url: str | None = None  # artist page (exact) or a Spotify search
     spotify_id: str | None = None  # artist id when known; enables the inline player
+    category: str = "music"  # "music" or "sports"
+    sport: str | None = None  # sports only: filter group, e.g. "Hockey"
     source: str = ""
     priority: int = 50
     aggregator: bool = False
@@ -41,6 +43,16 @@ class Event:
         """Performers not already named in the title, in billing order."""
         t = norm(self.title)
         return [p for p in self.performers if norm(p) and norm(p) not in t]
+
+    @property
+    def is_sports(self) -> bool:
+        return self.category == "sports"
+
+    @property
+    def bucket(self) -> str:
+        """Shows only merge with shows of the same kind: music with music,
+        men's hockey with men's hockey (not women's, the same night)."""
+        return f"sports:{self.genre or ''}" if self.is_sports else "music"
 
     def to_dict(self) -> dict:
         d = asdict(self)

@@ -319,5 +319,106 @@ class Review2026(unittest.TestCase):
         self.assertIn('data-app="spotify:search:Glass%20Orchard"', page)
 
 
+class Sports(unittest.TestCase):
+    def nearest(self, weekday: int, start: int = 2):
+        """A date at least `start` days ahead falling on this weekday (0 = Monday)."""
+        d = T + timedelta(days=start)
+        while d.weekday() != weekday:
+            d += timedelta(days=1)
+        return d.isoformat()
+
+    def test_home_games_only_and_titles(self):
+        from nhmusic.venues import _yale
+        src = _yale("mens-ice-hockey", "Hockey", "Men's hockey", "Ingalls Rink", fixed=True)
+        items = [
+            {"date": D1, "time": "19:00", "opponent": "#4 Harvard", "home": True, "venue": None},
+            {"date": D1, "time": "19:00", "opponent": "Brown", "home": False},
+            {"date": D2, "time": None, "opponent": "Cornell", "home": None},  # neutral: dropped
+        ]
+        evs = llm.to_games(items, src, "https://yalebulldogs.com/x")
+        self.assertEqual(len(evs), 1)
+        e = evs[0]
+        self.assertEqual((e.title, e.venue, e.category, e.sport, e.genre),
+                         ("Yale vs. #4 Harvard", "Ingalls Rink", "sports", "Hockey", "Men's hockey"))
+
+    def test_weekend_tennis_and_moved_home_games(self):
+        from nhmusic.venues import _yale, WEEKENDS
+        src = _yale("mens-tennis", "Tennis", "Men's tennis", "Cullman-Heyman Tennis Center", weekdays=WEEKENDS)
+        sat, wed = self.nearest(5), self.nearest(2)
+        evs = llm.to_games([{"date": sat, "opponent": "Brown", "home": True},
+                            {"date": wed, "opponent": "Quinnipiac", "home": True}], src, "https://x/")
+        self.assertEqual([e.date for e in evs], [sat])
+        knicks = {"team": "Westchester Knicks", "category": "sports", "sport": "Basketball",
+                  "label": "G League basketball", "venue": "Westchester County Center",
+                  "venue_match": ["county center", "white plains"]}
+        evs = llm.to_games([{"date": D1, "opponent": "Maine Celtics", "home": True, "venue": "Nassau Coliseum"},
+                            {"date": D2, "opponent": "Raptors 905", "home": True, "venue": None}], knicks, "https://x/")
+        self.assertEqual([e.title for e in evs], ["Westchester Knicks vs. Raptors 905"])
+
+    def test_arena_page_counts_as_home(self):
+        src = {"team": "Wolf Pack", "category": "sports", "sport": "Hockey", "label": "AHL hockey",
+               "venue": "PeoplesBank Arena", "all_home": True}
+        evs = llm.to_games([{"date": D1, "time": "18:00", "opponent": "Springfield Thunderbirds", "home": None}],
+                           src, "https://www.peoplesbankarena.com/events")
+        self.assertEqual(evs[0].title, "Wolf Pack vs. Springfield Thunderbirds")
+
+    def test_mlb_home_games(self):
+        from nhmusic.sources import mlb
+        g = lambda home, away, day, utc, tbd=False, state="Scheduled": {
+            "gameDate": f"{day}T{utc}Z", "officialDate": day,
+            "status": {"detailedState": state, "startTimeTBD": tbd},
+            "teams": {"home": {"team": {"id": home, "name": "x"}}, "away": {"team": {"id": 1, "name": away}}},
+            "venue": {"name": "Dunkin' Park"}}
+        data = {"dates": [{"date": D1, "games": [
+            g(538, "Portland Sea Dogs", D1, "17:05:00"), g(538, "Portland Sea Dogs", D1, "21:00:00", tbd=True),
+            g(999, "Hartford Yard Goats", D1, "23:00:00"), g(538, "Reading", D1, "23:30:00", state="Cancelled")]}]}
+        src = {"team": "Yard Goats", "label": "Double-A baseball", "sport": "Baseball"}
+        evs = mlb.parse_schedule(data, 538, src)
+        self.assertEqual([(e.title, e.time) for e in evs],
+                         [("Yard Goats vs. Portland Sea Dogs", "12:05"), ("Yard Goats vs. Portland Sea Dogs", None)])
+        self.assertEqual(len(merge.merge(evs)), 2)  # doubleheader stays two games
+
+    def test_mens_and_womens_games_stay_separate(self):
+        mk = lambda label, t: Event(title="Yale vs. Harvard", date=D1, time=t, venue="Ingalls Rink",
+                                    category="sports", sport="Hockey", genre=label)
+        out = merge.merge([mk("Men's hockey", "19:00"), mk("Women's hockey", "16:00"),
+                           Event(title="Yale vs. Harvard", date=D1, venue="Ingalls Rink")])
+        self.assertEqual(len(out), 3)
+        with tempfile.TemporaryDirectory() as tmp:
+            s = Store(Path(tmp) / "t.sqlite")
+            s.assign_ids(out)
+            self.assertEqual(len({e.uid for e in out}), 3)
+            s.close()
+
+    def test_page_has_music_sports_switch(self):
+        evs = [Event(title="Glass Orchard", date=D1, venue="Cafe Nine", uid="a"),
+               Event(title="Yale vs. Harvard", date=D1, venue="Ingalls Rink", uid="b",
+                     category="sports", sport="Hockey", genre="Men's hockey")]
+        page = render.html_page(evs, T.isoformat(), [])
+        self.assertIn('class="seg catfilter"', page)
+        self.assertIn('<option value="Hockey">Hockey</option>', page)
+        self.assertIn('data-cat="sports" data-sport="Hockey"', page)
+        self.assertIn("1 music show and 1 game.", page)
+        cal = render.ics_text(evs)
+        self.assertIn("SUMMARY:Yale vs. Harvard (Men's hockey) at Ingalls Rink", cal.replace("\r\n ", ""))
+
+    def test_backup_url_is_tried(self):
+        from nhmusic import sources
+        src = {"type": "llm", "category": "sports", "team": "Yale", "sport": "Squash", "label": "Men's squash",
+               "name": "Yale men's squash", "url": "https://a.example/text", "urls": ["https://a.example/"]}
+        page = "<html><body><p>" + "Schedule: Yale vs Harvard, home. " * 5 + "</p></body></html>"
+        reply = json.dumps({"games": [{"date": D1, "time": "13:00", "opponent": "Harvard", "home": True}]})
+        def fake_get(url, **kw):
+            if url.endswith("/text"):
+                from nhmusic.fetch import FetchError
+                raise FetchError("HTTP 404 from " + url)
+            return page
+        with mock.patch("nhmusic.fetch.get", side_effect=fake_get), \
+                mock.patch.object(llm, "call_claude", return_value=reply):
+            evs, how = sources.run_source(src, None)
+        self.assertEqual(evs[0].title, "Yale vs. Harvard")
+        self.assertIn("backup address", how)
+
+
 if __name__ == "__main__":
     unittest.main()

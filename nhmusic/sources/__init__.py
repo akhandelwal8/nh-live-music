@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 
 from .. import fetch
 from ..models import SourceSkipped, safe_url, today
-from . import ics, llm, structured, ticketmaster
+from . import ics, llm, mlb, structured, ticketmaster
 
 
 def source_name(src: dict) -> str:
@@ -46,16 +46,41 @@ def _auto(src: dict, cache) -> tuple:
     return llm.extract(html, url, src, cache), "Claude reading the page"
 
 
+def _with_fallbacks(src: dict, read) -> tuple:
+    """Try the source's URLs in order ("url", then any in "urls"); the first
+    that yields upcoming events wins. Errors are reported only if all fail."""
+    urls = [u for u in [src.get("url"), *src.get("urls", [])] if u]
+    result, errors, site_down = None, [], False
+    for u in urls:
+        try:
+            events, how = read(dict(src, url=u))
+        except (fetch.FetchError, SourceSkipped) as e:
+            errors.append(str(e))
+            site_down = site_down or isinstance(e, fetch.FetchError)
+            continue
+        if _has_upcoming(events):
+            return events, how + ("" if u == urls[0] else f" (backup address {u})")
+        result = result or (events, how)
+    if result:
+        return result
+    msg = "; ".join(errors) or "no address configured"
+    # A site being down lets the run reuse last week's listings; other problems don't.
+    raise fetch.FetchError(msg) if site_down else SourceSkipped(msg)
+
+
 def run_source(src: dict, cache=None) -> tuple:
     kind = src["type"]
     if kind == "ticketmaster":
         events, how = ticketmaster.fetch_events(src), "Ticketmaster API"
     elif kind == "ics":
         events, how = ics.fetch_events(src), "iCal feed"
+    elif kind == "mlb":
+        events, how = mlb.fetch_events(src), "MLB schedule data"
     elif kind == "llm":
-        events, how = llm.extract(fetch.get(src["url"]), src["url"], src, cache), "Claude reading the page"
+        events, how = _with_fallbacks(
+            src, lambda s: (llm.extract(fetch.get(s["url"]), s["url"], s, cache), "Claude reading the page"))
     elif kind == "auto":
-        events, how = _auto(src, cache)
+        events, how = _with_fallbacks(src, lambda s: _auto(s, cache))
     else:
         raise SourceSkipped(f"unknown source type {kind!r}")
     for e in events:
@@ -65,4 +90,6 @@ def run_source(src: dict, cache=None) -> tuple:
         e.url = safe_url(e.url)
         if not e.genre and src.get("genre"):
             e.genre = src["genre"]
+        if src.get("category") == "sports":
+            e.category, e.sport = "sports", e.sport or src.get("sport")
     return events, how

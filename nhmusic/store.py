@@ -91,9 +91,12 @@ class Store:
         now = today().isoformat()
         used = set()
         for ev in events:
+            # Sports are keyed by venue and sport, so the men's and women's
+            # games against the same school on one night keep separate ids.
+            venue_key = f"{ev.venue} | {ev.genre}" if ev.is_sports else ev.venue
             rows = self.db.execute(
                 "SELECT uid, title, first_seen FROM events WHERE venue=? AND date=?",
-                (ev.venue, ev.date)).fetchall()
+                (venue_key, ev.date)).fetchall()
             match = max(
                 ((similar(t, ev.title), uid, fs) for uid, t, fs in rows if uid not in used),
                 default=None)
@@ -102,14 +105,14 @@ class Store:
                 self.db.execute("UPDATE events SET title=?, last_seen=? WHERE uid=?",
                                 (ev.title, now, ev.uid))
             else:
-                uid = make_uid(ev.venue, ev.date, ev.title)
+                uid = make_uid(venue_key, ev.date, ev.title)
                 n = 1
                 while uid in used or self.db.execute("SELECT 1 FROM events WHERE uid=?", (uid,)).fetchone():
-                    uid = make_uid(ev.venue, ev.date, f"{ev.title}#{n}")
+                    uid = make_uid(venue_key, ev.date, f"{ev.title}#{n}")
                     n += 1
                 ev.uid, ev.first_seen = uid, now
                 self.db.execute("INSERT INTO events VALUES (?, ?, ?, ?, ?, ?)",
-                                (uid, ev.venue, ev.date, ev.title, now, now))
+                                (uid, venue_key, ev.date, ev.title, now, now))
             used.add(ev.uid)
         cutoff = (today() - timedelta(days=60)).isoformat()
         self.db.execute("DELETE FROM events WHERE date < ?", (cutoff,))

@@ -87,7 +87,8 @@ def ics_text(events: list) -> str:
         if e.url:
             desc.append(e.url)
         desc.append(f"Listed by {e.source}")
-        lines += [f"SUMMARY:{_ics_escape(e.title + ' at ' + e.venue)}",
+        what = f"{e.title} ({e.genre})" if e.is_sports and e.genre else e.title
+        lines += [f"SUMMARY:{_ics_escape(what + ' at ' + e.venue)}",
                   f"LOCATION:{_ics_escape(e.venue)}",
                   f"DESCRIPTION:{_ics_escape(chr(10).join(desc))}"]
         if e.url:
@@ -104,6 +105,7 @@ CSS = r"""
   --paper:#EDEFF4; --ink:#171B33; --muted:#585E77; --rule:#CDD1DD;
   --accent:#AE1F5E; --marquee:#171B33; --marquee-ink:#F3F4FA; --marquee-muted:#A8AECB;
   --field:#FFFFFF; --wknd:#F7F7FB; --chip:rgba(174,31,94,.08);
+  --sport:#1F6A9E; --sportchip:rgba(31,106,158,.10);
   --display:"Big Shoulders Display","Oswald","Arial Narrow","Helvetica Neue",sans-serif;
   --text:"Figtree","Avenir Next","Segoe UI",system-ui,sans-serif;
   color-scheme: light;
@@ -113,6 +115,7 @@ CSS = r"""
     --paper:#10121D; --ink:#E6E8F2; --muted:#9AA0BA; --rule:#272B41;
     --accent:#FF6BA8; --marquee:#1D2137; --marquee-ink:#F3F4FA; --marquee-muted:#A3A9C6;
     --field:#171A29; --wknd:#141726; --chip:rgba(255,107,168,.13);
+    --sport:#6CB8F0; --sportchip:rgba(108,184,240,.14);
     color-scheme: dark;
   }
 }
@@ -210,6 +213,18 @@ body.cal .wrap{max-width:1180px}
   font-size:12.5px;line-height:1.3;padding:3px 6px;border-radius:4px;background:var(--chip);word-break:break-word}
 .chip b{font-weight:600;color:var(--accent);margin-right:4px}
 .chip.fresh{border-left:3px solid var(--accent);padding-left:5px}
+.chip.sport{background:var(--sportchip)}
+.chip.sport b{color:var(--sport)}
+.chip.sport.fresh{border-left-color:var(--sport)}
+.chip .tag{font-style:normal;color:var(--muted)}
+.show.sports .genre{color:var(--sport);font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
+.seg button{font:600 14px/1 var(--text);padding:10px 14px;background:var(--field);color:var(--ink);border:0;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.legend{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-left:8px}
+.legend .lm{background:var(--accent)}
+.legend .ls{background:var(--sport)}
 .cell .more{font-size:12px;color:var(--muted);padding-left:6px}
 .dots{display:none}
 .daypanel{margin-top:26px}
@@ -225,6 +240,8 @@ body.cal .wrap{max-width:1180px}
   .chips{display:none}
   .dots{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
   .dots i{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .dots i.s{background:var(--sport)}
+  .legend{display:none}
 }
 .empty{padding:28px 0;border-top:1px solid var(--rule)}
 .empty button{font:600 15px var(--text);background:none;border:2px solid var(--ink);color:var(--ink);
@@ -294,20 +311,30 @@ JS = r"""
   var shows=[].slice.call(document.querySelectorAll('.show')), days=[].slice.call(document.querySelectorAll('.day'));
   var months=[].slice.call(document.querySelectorAll('.month')), count=document.getElementById('count');
   var empty=document.getElementById('empty'), total=shows.length;
+  // Music / Sports switch and the sport picker (only present when there are games).
+  var seg=document.querySelector('.catfilter'), sp=document.getElementById('sport'), cat='';
+  function setCat(c){
+    cat=c;
+    if(seg) [].forEach.call(seg.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.dataset.cat===c?'true':'false');});
+    if(sp){sp.hidden=c==='music'; if(c==='music') sp.value='';}
+  }
   function apply(){
-    var term=q.value.trim().toLowerCase(), venue=v.value, onlyNew=n.checked, shown=0;
+    var term=q.value.trim().toLowerCase(), venue=v.value, onlyNew=n.checked, sport=sp?sp.value:'', shown=0;
     shows.forEach(function(s){
-      var ok=(!term||s.dataset.q.indexOf(term)>-1)&&(!venue||s.dataset.venue===venue)&&(!onlyNew||s.dataset.new==='1');
+      var ok=(!term||s.dataset.q.indexOf(term)>-1)&&(!venue||s.dataset.venue===venue)&&(!onlyNew||s.dataset.new==='1')
+        &&(!cat||s.dataset.cat===cat)&&(!sport||s.dataset.sport===sport);
       s.hidden=!ok; if(ok) shown++;
     });
     days.forEach(function(d){d.hidden=!d.querySelector('.show:not([hidden])');});
     months.forEach(function(m){m.hidden=!m.querySelector('.day:not([hidden])');});
     empty.hidden=shown>0;
-    count.textContent=(term||venue||onlyNew)?('Showing '+shown+' of '+total+' shows'):'';
+    count.textContent=(term||venue||onlyNew||cat||sport)?('Showing '+shown+' of '+total):'';
     onFilter();
   }
   q.addEventListener('input',apply); v.addEventListener('change',apply); n.addEventListener('change',apply);
-  document.getElementById('clear').addEventListener('click',function(){q.value='';v.value='';n.checked=false;apply();q.focus();});
+  if(sp) sp.addEventListener('change',function(){if(sp.value&&cat==='music') setCat(''); apply();});
+  if(seg) seg.addEventListener('click',function(ev){var b=ev.target.closest('button'); if(b){setCat(b.dataset.cat); apply();}});
+  document.getElementById('clear').addEventListener('click',function(){q.value='';v.value='';n.checked=false;setCat('');if(sp)sp.value='';apply();q.focus();});
   // Inline Spotify player: built on first click, so the page stays light.
   document.addEventListener('click',function(ev){
     var b=ev.target.closest&&ev.target.closest('button.play'); if(!b) return;
@@ -359,11 +386,16 @@ JS = r"""
       var chips=el('span','chips'), dots=el('span','dots');
       list.slice(0,4).forEach(function(s){
         var t=s.querySelector('.title').textContent, tm=s.querySelector('.time');
-        var ch=el('span','chip'+(s.dataset.new==='1'?' fresh':''));
-        ch.title=t+' · '+s.dataset.venue+(s.dataset.new==='1'?' · just announced':'');
+        var g=s.querySelector('.genre'), isSport=s.dataset.cat==='sports';
+        var ch=el('span','chip'+(isSport?' sport':'')+(s.dataset.new==='1'?' fresh':''));
+        ch.title=t+(isSport&&g?' · '+g.textContent:'')+' · '+s.dataset.venue+(s.dataset.new==='1'?' · just announced':'');
         if(tm) ch.appendChild(el('b',null,tm.textContent));
-        ch.appendChild(document.createTextNode(t)); chips.appendChild(ch);
-        dots.appendChild(el('i'));
+        ch.appendChild(document.createTextNode(t));
+        // Tell men's and women's games apart: "Yale vs. Harvard · W hockey"
+        if(isSport&&g&&/^(Men|Women)'s /.test(g.textContent))
+          ch.appendChild(el('i','tag',' · '+g.textContent.replace(/^Men's /,'M ').replace(/^Women's /,'W ')));
+        chips.appendChild(ch);
+        dots.appendChild(el('i',isSport?'s':null));
       });
       if(list.length>4) chips.appendChild(el('span','more','+'+(list.length-4)+' more'));
       c.appendChild(chips); c.appendChild(dots); grid.appendChild(c);
@@ -441,9 +473,11 @@ def _show_html(e, created: str) -> str:
     if listen:
         parts.append(f'<span class="listenbox">{listen}</span>')
     with_html = f'<p class="with">with {escape(", ".join(e.support))}</p>' if e.support else ""
-    search = " ".join([e.title, e.venue, e.genre or "", *e.performers]).lower()
+    search = " ".join([e.title, e.venue, e.genre or "", e.sport or "", *e.performers]).lower()
     player = '<div class="player" hidden></div>' if e.spotify_id else ""
-    return (f'<article class="show" data-venue="{escape(e.venue)}" data-new="{1 if new else 0}" '
+    kind = "sports" if e.is_sports else "music"
+    return (f'<article class="show {kind}" data-cat="{kind}" data-sport="{escape(e.sport or "")}" '
+            f'data-venue="{escape(e.venue)}" data-new="{1 if new else 0}" '
             f'data-q="{escape(search)}">{title_html}{with_html}'
             f'<div class="meta">{"".join(parts)}</div>{player}</article>')
 
@@ -517,8 +551,21 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
         body.append(f'<div class="month"><h2>{label}</h2>{"".join(days_html)}</div>')
 
     venue_opts = "".join(f'<option value="{escape(v)}">{escape(v)}</option>' for v in venues)
+    sports = sorted({e.sport for e in events if e.is_sports and e.sport})
+    sport_opts = "".join(f'<option value="{escape(s)}">{escape(s)}</option>' for s in sports)
+    n_games = sum(1 for e in events if e.is_sports)
+    n_music = len(events) - n_games
     updated = f"Updated {long_date(now.date())} at {fmt_time(now.strftime('%H:%M'))}."
-    summary = f" {len(events)} shows at {len(venues)} venues." if events else ""
+    plural = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
+    summary = (f" {plural(n_music, 'music show')} and {plural(n_games, 'game')}." if n_games
+               else f" {plural(n_music, 'show')} at {len(venues)} venues." if events else "")
+    catfilter = ("" if not n_games else
+                 '<div class="seg catfilter" role="group" aria-label="Show">'
+                 '<button type="button" data-cat="" aria-pressed="true">All</button>'
+                 '<button type="button" data-cat="music" aria-pressed="false">Music</button>'
+                 '<button type="button" data-cat="sports" aria-pressed="false">Sports</button></div>'
+                 '<label class="sr" for="sport">Sport</label>'
+                 f'<select id="sport" hidden><option value="">All sports</option>{sport_opts}</select>')
     notice = ('<p class="notice">Sample listings for previewing the layout. '
               'Run the updater to load real shows.</p>' if demo else "")
     empty_lead = ("No shows match." if events else
@@ -548,10 +595,11 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
 {notice}
 {_marquee_html(events)}
 <div class="tools" role="search">
-  <label class="sr" for="q">Search artists or venues</label>
-  <input id="q" type="search" placeholder="Search artists or venues" autocomplete="off">
+  <label class="sr" for="q">Search artists, teams or venues</label>
+  <input id="q" type="search" placeholder="Search artists, teams or venues" autocomplete="off">
   <label class="sr" for="venue">Venue</label>
   <select id="venue"><option value="">All venues</option>{venue_opts}</select>
+  {catfilter}
   <label class="check"><input id="newonly" type="checkbox"> Just announced</label>
   <div class="viewtoggle" role="group" aria-label="View" hidden>
     <button type="button" data-view="cal" aria-pressed="true">Calendar</button><button type="button" data-view="list" aria-pressed="false">List</button>
@@ -565,6 +613,7 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
     <h2 id="calmonth"></h2>
     <button type="button" id="nextm" aria-label="Next month">&rsaquo;</button>
     <button type="button" id="todaybtn" class="todaybtn">This month</button>
+    {'<span class="legend"><i class="lm"></i>Music <i class="ls"></i>Sports</span>' if n_games else ''}
   </div>
   <div class="calgrid" id="calgrid"></div>
   <section class="daypanel" id="daypanel" aria-live="polite"></section>
@@ -575,8 +624,10 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
 <p class="empty" id="empty"{"" if not events else " hidden"}>{empty_lead}<button id="clear" type="button">Clear filters</button></p>
 </main>
 <footer>
-  <p>Shows within about {config.RADIUS_MILES} miles of New Haven for the next {config.DAYS_AHEAD} days.
-  Check the venue's own page before you go; times and line-ups change.
+  <p>Music within about {config.RADIUS_MILES} miles of New Haven for the next {config.DAYS_AHEAD} days.
+  Sports are home games of the Hartford Wolf Pack, Hartford Yard Goats, Hartford Athletic, Westchester Knicks,
+  Quinnipiac men's hockey, and Yale hockey, squash and weekend tennis.
+  Check the venue's or team's own page before you go; times change.
   &ldquo;Listen on Spotify&rdquo; opens a search for the act's name in the Spotify app (on a computer, if the app is installed), so the top result may be a different band with the same name.</p>
   {_report_html(report)}
 </footer>

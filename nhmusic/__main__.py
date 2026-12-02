@@ -72,6 +72,20 @@ def demo_events() -> list:
                   source="Sample data")
         e.genre = "Jazz" if "Jazz" in title or "Quartet" in title or "Trio" in title else None
         out.append(e)
+    games = [  # fictional opponents
+        (1, "Yale vs. Kestrel State", "Ingalls Rink", "19:00", "Hockey", "Men's hockey"),
+        (1, "Yale vs. Kestrel State", "Ingalls Rink", "16:00", "Hockey", "Women's hockey"),
+        (2, "Wolf Pack vs. Riverton Owls", "PeoplesBank Arena", "19:00", "Hockey", "AHL hockey"),
+        (4, "Westchester Knicks vs. Lakeshore Comets", "Westchester County Center", "19:00",
+         "Basketball", "G League basketball"),
+        (4, "Yale vs. Northfield", "Brady Squash Center", "13:00", "Squash", "Women's squash"),
+        (10, "Quinnipiac vs. Granite Tech", "M&T Bank Arena", "19:00", "Hockey", "Men's hockey"),
+        (12, "Yale vs. Bayside", "Cullman-Heyman Tennis Center", "12:00", "Tennis", "Men's tennis"),
+    ]
+    for offset, title, venue, time, sport, label in games:
+        out.append(Event(title=title, date=(t + timedelta(days=offset)).isoformat(), time=time,
+                         venue=venue, url="https://example.com/", genre=label, sport=sport,
+                         category="sports", source="Sample data"))
     return out
 
 

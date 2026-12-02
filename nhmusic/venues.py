@@ -92,3 +92,65 @@ SOURCES = [
     {"type": "llm", "name": "New Haven Arts calendar", "url": "https://events.newhavenarts.org/",
      "aggregator": True, "priority": 20, "enabled": False},
 ]
+
+
+# ----------------------------------------------------------------- sports
+# Home games only. Sports sources take these extra keys:
+#   category   "sports"
+#   team       name used in titles, e.g. "Yale" -> "Yale vs. Harvard"
+#   sport      filter group shown on the page ("Hockey", "Squash", ...)
+#   label      shown with each game ("Men's hockey", "AHL hockey", ...)
+#   urls       backup addresses tried in order if "url" fails or is empty
+#   all_home   the page lists only home games (an arena's calendar)
+#   weekdays   keep only these days (0 = Monday ... 5 = Saturday, 6 = Sunday)
+#   venue_match  drop "home" games whose listed venue doesn't contain one of these words
+
+def _yale(slug: str, sport: str, label: str, home: str, fixed: bool = False, **extra) -> dict:
+    """Yale's athletics site: a plain-text schedule view, with the normal page as backup.
+    fixed=True puts every home game at `home`; otherwise the page's venue wins."""
+    base = f"https://yalebulldogs.com/sports/{slug}/schedule"
+    return {"type": "llm", "category": "sports", "name": f"Yale {label.lower()}", "team": "Yale",
+            "sport": sport, "label": label, "url": base + "/text", "urls": [base],
+            ("venue" if fixed else "default_venue"): home, "tickets_url": base, "priority": 80, **extra}
+
+
+WEEKENDS = [5, 6]
+
+SPORTS_SOURCES = [
+    _yale("mens-ice-hockey", "Hockey", "Men's hockey", "Ingalls Rink", fixed=True),
+    _yale("womens-ice-hockey", "Hockey", "Women's hockey", "Ingalls Rink", fixed=True),
+    _yale("mens-squash", "Squash", "Men's squash", "Brady Squash Center"),
+    _yale("womens-squash", "Squash", "Women's squash", "Brady Squash Center"),
+    _yale("mens-tennis", "Tennis", "Men's tennis", "Cullman-Heyman Tennis Center", weekdays=WEEKENDS),
+    _yale("womens-tennis", "Tennis", "Women's tennis", "Cullman-Heyman Tennis Center", weekdays=WEEKENDS),
+
+    {"type": "llm", "category": "sports", "name": "Quinnipiac men's hockey", "team": "Quinnipiac",
+     "sport": "Hockey", "label": "Men's hockey", "venue": "M&T Bank Arena",
+     "url": "https://gobobcats.com/sports/mens-ice-hockey/schedule/text",
+     "urls": ["https://gobobcats.com/sports/mens-ice-hockey/schedule"],
+     "tickets_url": "https://gobobcats.com/sports/mens-ice-hockey/schedule", "priority": 80},
+
+    # The arena's calendar lists every Wolf Pack home game; the team site is the backup.
+    {"type": "llm", "category": "sports", "name": "Hartford Wolf Pack", "team": "Wolf Pack",
+     "sport": "Hockey", "label": "AHL hockey", "venue": "PeoplesBank Arena, Hartford",
+     "url": "https://www.peoplesbankarena.com/events", "urls": ["https://www.hartfordwolfpack.com/schedule"],
+     "tickets_url": "https://www.hartfordwolfpack.com/", "all_home": True, "priority": 80},
+
+    {"type": "llm", "category": "sports", "name": "Westchester Knicks", "team": "Westchester Knicks",
+     "sport": "Basketball", "label": "G League basketball", "venue": "Westchester County Center, White Plains",
+     "url": "https://westchester.gleague.nba.com/schedule",
+     "venue_match": ["county center", "white plains"],
+     "tickets_url": "https://westchester.gleague.nba.com/", "priority": 80},
+
+    {"type": "mlb", "category": "sports", "name": "Hartford Yard Goats", "team": "Yard Goats",
+     "team_name": "Hartford Yard Goats", "sport_id": 12, "sport": "Baseball", "label": "Double-A baseball",
+     "default_venue": "Dunkin' Park, Hartford", "tickets_url": "https://www.milb.com/hartford/tickets",
+     "priority": 80},
+
+    {"type": "llm", "category": "sports", "name": "Hartford Athletic", "team": "Hartford Athletic",
+     "sport": "Soccer", "label": "USL soccer", "venue": "Trinity Health Stadium, Hartford",
+     "url": "https://www.hartfordathletic.com/schedule/",
+     "tickets_url": "https://www.hartfordathletic.com/", "priority": 80},
+]
+
+SOURCES = SOURCES + SPORTS_SOURCES

@@ -87,9 +87,16 @@ def merge(events: list) -> list:
         if not in_area(ev, known):
             continue
         ev.venue = venue
-        same_night = [k for k in kept if k.venue == ev.venue and k.date == ev.date]
-        dup = next((k for k in same_night if _same_show(k, ev)), None)
-        if dup is None and ev.aggregator:
+        same_night = [k for k in kept if k.venue == ev.venue and k.date == ev.date and k.bucket == ev.bucket]
+        if ev.is_sports:
+            # Same matchup counts as a duplicate only at about the same time,
+            # so baseball doubleheaders stay as two games.
+            dup = next((k for k in same_night if similar(k.title, ev.title) >= 0.9
+                        and (k.time is None) == (ev.time is None)
+                        and _close_in_time(k, ev, slack=60)), None)
+        else:
+            dup = next((k for k in same_night if _same_show(k, ev)), None)
+        if dup is None and ev.aggregator and not ev.is_sports:
             # A community calendar's generic entry ("Spring Jazz Series") for a
             # show the venue already lists itself, at about the same time.
             dup = next((k for k in same_night if not k.aggregator and _close_in_time(k, ev)), None)
