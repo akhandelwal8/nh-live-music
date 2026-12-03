@@ -82,6 +82,10 @@ def demo_events() -> list:
         (10, "Quinnipiac vs. Granite Tech", "M&T Bank Arena", "19:00", "Hockey", "Men's hockey"),
         (12, "Yale vs. Bayside", "Cullman-Heyman Tennis Center", "12:00", "Tennis", "Men's tennis"),
     ]
+    for offset, title, venue, time in [(3, "Dana Pruitt: Late Bloomer Tour", "Stress Factory", "19:30"),
+                                       (5, "Improv Night", "Sea Tea Comedy Theater", "20:00")]:
+        out.append(Event(title=title, date=(t + timedelta(days=offset)).isoformat(), time=time, venue=venue,
+                         url="https://example.com/", genre="Comedy", category="comedy", source="Sample data"))
     for offset, title, venue, time, sport, label in games:
         out.append(Event(title=title, date=(t + timedelta(days=offset)).isoformat(), time=time,
                          venue=venue, url="https://example.com/", genre=label, sport=sport,

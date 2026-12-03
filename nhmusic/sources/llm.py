@@ -12,8 +12,8 @@ from .htmltext import page_text
 
 API = "https://api.anthropic.com/v1/messages"
 
-SYSTEM = ("You read the text of a music venue's or concert calendar's web page and list its "
-          "upcoming events as JSON. Output JSON only: no prose, no code fences.")
+SYSTEM = ("You read the text of a venue's or event calendar's web page (music venues, comedy clubs, "
+          "theaters) and list its upcoming events as JSON. Output JSON only: no prose, no code fences.")
 
 PROMPT = """Venue: @@VENUE@@
 Page: @@URL@@
@@ -26,10 +26,10 @@ List every upcoming event on this page. Rules:
 - venue: the hall, room or place if the page says where this event is and it differs from the venue above (or the venue above is "(several)"), otherwise null.
 - url: the event or ticket link given next to that event (links appear as <https://...>), or null.
 - price: short text as shown, e.g. "$15 adv / $20 door" or "Free", or null.
-- is_music: false for events that are not performances of music (trivia, bingo, comedy, film, talks, theatre, ballet or dance shows, private events, and club or DJ dance parties with no named performer).
+- kind: "music" for performances of music; "comedy" for stand-up, improv, sketch or comedy showcases; "other" for everything else (trivia, bingo, film, talks, theatre, ballet or dance shows, private events, and club or DJ dance parties with no named performer).
 - Skip events dated before today. Never invent details that are not on the page.
 
-Return exactly: {"events": [{"title": "...", "date": "YYYY-MM-DD", "time": "HH:MM", "performers": ["..."], "venue": null, "url": null, "price": null, "is_music": true}]}
+Return exactly: {"events": [{"title": "...", "date": "YYYY-MM-DD", "time": "HH:MM", "performers": ["..."], "venue": null, "url": null, "price": null, "kind": "music"}]}
 
 <page>
 @@TEXT@@
@@ -98,7 +98,10 @@ def parse_reply(reply: str):
 def to_events(items, source: dict, page_url: str) -> list:
     out = []
     for it in items or []:
-        if it.get("is_music") is False:
+        kind = str(it.get("kind") or "").lower()
+        if it.get("is_music") is False and not kind:  # answers cached before comedy was added
+            continue
+        if kind not in ("", "music", "comedy"):
             continue
         day = it.get("date")
         title = clean(it.get("title"))
@@ -113,6 +116,8 @@ def to_events(items, source: dict, page_url: str) -> list:
             performers=[clean(p) for p in (it.get("performers") or []) if isinstance(p, str) and clean(p)],
             url=safe_url(it.get("url")) or page_url,
             price=clean(it.get("price")),
+            category="comedy" if kind == "comedy" else "music",
+            genre="Comedy" if kind == "comedy" else None,
             source=source.get("name") or source.get("venue") or "",
         ))
     return out

@@ -24,7 +24,7 @@ MAX_LOOKUPS_PER_RUN = 250
 
 # Event names that aren't an act you could look up.
 GENERIC = re.compile(
-    r"\b(jazz jam|jam session|open mic|karaoke|trivia|brunch|season pass|listening session|"
+    r"\b(jazz jam|jam session|open mic|karaoke|trivia|brunch|season pass|listening sessions?|"
     r"dj night|showcase|fundraiser|toy drive|lunchtime|masterclass|master class|series|"
     r"(holiday|winter|spring|summer|fall|autumn|library) concert)\b", re.I)
 # A "name" that is only a genre ("Jazz at Three Sheets" -> "Jazz") isn't an act.

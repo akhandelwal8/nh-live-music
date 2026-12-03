@@ -92,4 +92,6 @@ def run_source(src: dict, cache=None) -> tuple:
             e.genre = src["genre"]
         if src.get("category") == "sports":
             e.category, e.sport = "sports", e.sport or src.get("sport")
+        elif src.get("category") == "comedy":  # a comedy club: everything it lists is comedy
+            e.category, e.genre = "comedy", e.genre or "Comedy"
     return events, how

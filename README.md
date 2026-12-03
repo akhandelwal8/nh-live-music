@@ -1,7 +1,7 @@
-# Live music & sports around New Haven
+# Live music, comedy & sports around New Haven
 
-Collects upcoming shows from local venue websites and community jazz calendars,
-plus home games of the local teams you follow, merges duplicates, and publishes:
+Collects upcoming shows from local music venues, comedy clubs and community jazz
+calendars, plus home games of the local teams you follow, merges duplicates, and publishes:
 
 - `docs/index.html`, a listings page with tonight's shows up top, search, a venue filter and a "Just announced" toggle
 - `docs/events.ics`, a calendar feed you can subscribe to in Apple or Google Calendar
@@ -17,9 +17,16 @@ The sources are set in `nhmusic/venues.py`:
 - **Community calendars.** The Jazz Haven and Hartford Jazz Society iCal feeds pick up jazz at Three Sheets, the Owl Shop, the Institute Library and elsewhere. Events outside the towns listed in `config.py` are dropped.
 - **Ticketmaster (optional, off).** If you ever get a key from developer.ticketmaster.com (sign-up asks for a business address), add it as `TICKETMASTER_API_KEY`. It switches on automatically and adds Oakdale and the Bridgeport and Waterbury rooms within 20 miles.
 
+### Comedy
+
+Comedy shows appear in orange. Sources are in `COMEDY_SOURCES` in `nhmusic/venues.py`:
+
+- **Stress Factory** (Bridgeport), **Funny Bone** (Manchester, by Hartford) and **Sea Tea Comedy Theater** (improv, Hartford).
+- Comedians booked at the music venues (College Street, Toad's, the Shubert, Space Ballroom, Cafe Nine). Claude labels each event on those pages as music, comedy or neither.
+
 ### Sports
 
-The same calendar shows home games, in blue (music is pink). Use **All · Music · Sports** above the calendar and the sport picker to filter. Sources are in `SPORTS_SOURCES` in `nhmusic/venues.py`:
+The same calendar shows home games, in blue (music is pink). Use **All · Music · Comedy · Sports** above the calendar and the sport picker to filter. Sources are in `SPORTS_SOURCES` in `nhmusic/venues.py`:
 
 - **Yale** men's and women's ice hockey (Ingalls Rink), squash (Brady Squash Center), and tennis on Saturdays and Sundays only.
 - **Quinnipiac** men's hockey (M&T Bank Arena, Hamden).

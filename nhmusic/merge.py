@@ -98,8 +98,12 @@ def merge(events: list) -> list:
             dup = next((k for k in same_night if _same_show(k, ev)), None)
         if dup is None and ev.aggregator and not ev.is_sports:
             # A community calendar's generic entry ("Spring Jazz Series") for a
-            # show the venue already lists itself, at about the same time.
-            dup = next((k for k in same_night if not k.aggregator and _close_in_time(k, ev)), None)
+            # show the venue already lists itself, at about the same time; or
+            # the other jazz calendar's name for the same event at the same
+            # time ("Cafe Nine Jazz Jam" / "Jazz Jam at Cafe Nine").
+            dup = next((k for k in same_night
+                        if (not k.aggregator and _close_in_time(k, ev))
+                        or (k.aggregator and k.source != ev.source and k.time and k.time == ev.time)), None)
         if dup:
             _fill(dup, ev)
         else:

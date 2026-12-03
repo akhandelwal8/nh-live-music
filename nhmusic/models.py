@@ -30,7 +30,7 @@ class Event:
     location: str | None = None  # raw location text from the source
     spotify_url: str | None = None  # artist page (exact) or a Spotify search
     spotify_id: str | None = None  # artist id when known; enables the inline player
-    category: str = "music"  # "music" or "sports"
+    category: str = "music"  # "music", "comedy" or "sports"
     sport: str | None = None  # sports only: filter group, e.g. "Hockey"
     source: str = ""
     priority: int = 50
@@ -52,7 +52,7 @@ class Event:
     def bucket(self) -> str:
         """Shows only merge with shows of the same kind: music with music,
         men's hockey with men's hockey (not women's, the same night)."""
-        return f"sports:{self.genre or ''}" if self.is_sports else "music"
+        return f"sports:{self.genre or ''}" if self.is_sports else (self.category or "music")
 
     def to_dict(self) -> dict:
         d = asdict(self)

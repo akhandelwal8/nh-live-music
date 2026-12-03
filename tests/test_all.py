@@ -420,5 +420,47 @@ class Sports(unittest.TestCase):
         self.assertIn("backup address", how)
 
 
+class Comedy(unittest.TestCase):
+    def test_comedy_kept_and_labelled_at_music_venues(self):
+        items = [{"title": "Brian Regan", "date": D1, "time": "20:00", "kind": "comedy"},
+                 {"title": "CHVRCHES", "date": D1, "time": "20:00", "kind": "music"},
+                 {"title": "Bingo Loco", "date": D1, "kind": "other"}]
+        evs = llm.to_events(items, {"venue": "College Street Music Hall"}, "https://x/")
+        self.assertEqual([(e.title, e.category) for e in evs], [("Brian Regan", "comedy"), ("CHVRCHES", "music")])
+        self.assertEqual(evs[0].genre, "Comedy")
+
+    def test_comedy_club_source_is_all_comedy(self):
+        from nhmusic import sources
+        data = {"@context": "https://schema.org", "@type": "Event", "name": "Joe List",
+                "startDate": f"{D1}T19:30:00-05:00"}
+        page = f'<script type="application/ld+json">{json.dumps(data)}</script>'
+        src = {"type": "auto", "category": "comedy", "venue": "Stress Factory", "url": "https://x.example/"}
+        with mock.patch("nhmusic.fetch.get", return_value=page):
+            evs, how = sources.run_source(src, None)
+        self.assertEqual((evs[0].category, evs[0].genre), ("comedy", "Comedy"))
+
+    def test_jazz_calendars_same_event_merges(self):
+        a = Event(title="Cafe Nine Jazz Jam", date=D1, time="16:00", venue="Cafe Nine, 250 State St",
+                  aggregator=True, priority=30, source="Jazz Haven")
+        b = Event(title="Jazz Jam at Cafe Nine", date=D1, time="16:00", venue="CT", location="CT",
+                  aggregator=True, priority=30, source="Hartford Jazz Society")
+        c = Event(title="Quattro's Jazz Brunch", date=D1, time="12:00", venue="Quattro’s Italian Restaurant, Guilford",
+                  aggregator=True, priority=30, source="Jazz Haven")
+        d = Event(title="Dr. G’s Jazz Brunch", date=D1, time="12:00",
+                  venue="Quattro’s Italian Restaurant & Wine Bar, 14 Water Street, Guilford",
+                  aggregator=True, priority=30, source="Hartford Jazz Society")
+        self.assertEqual(len(merge.merge([a, b, c, d])), 2)
+
+    def test_comedy_in_filter_and_summary(self):
+        evs = [Event(title="Glass Orchard", date=D1, venue="Cafe Nine", uid="a"),
+               Event(title="Joe List", date=D1, venue="Stress Factory", uid="b", category="comedy", genre="Comedy"),
+               Event(title="Yale vs. Harvard", date=D1, venue="Ingalls Rink", uid="c",
+                     category="sports", sport="Hockey", genre="Men's hockey")]
+        page = render.html_page(evs, T.isoformat(), [])
+        self.assertIn('data-cat="comedy" aria-pressed="false">Comedy</button>', page)
+        self.assertIn("1 music show, 1 comedy show and 1 game.", page)
+        self.assertIn('<article class="show comedy" data-cat="comedy"', page)
+
+
 if __name__ == "__main__":
     unittest.main()

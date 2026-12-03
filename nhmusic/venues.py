@@ -46,6 +46,14 @@ VENUES = {
     "The Owl Shop": {"aliases": ["owl shop"], "town": "New Haven"},
     "Milford Arts Council": {"aliases": ["milford center for the arts", "milford arts council mac"],
                              "town": "Milford"},
+    # The two jazz calendars spell these differently; one name lets them merge.
+    "Quattro's": {"aliases": ["quattros italian restaurant", "quattros"], "town": "Guilford"},
+    "Guilford VFW": {"aliases": ["guilford vfw hall", "guilford vfw post"], "town": "Guilford"},
+    # Comedy
+    "Stress Factory": {"aliases": ["vinnie brands stress factory", "stress factory comedy club"],
+                       "town": "Bridgeport"},
+    "Funny Bone Hartford": {"aliases": ["hartford funny bone", "funny bone comedy club"], "town": "Manchester"},
+    "Sea Tea Comedy Theater": {"aliases": ["sea tea comedy", "sea tea improv"], "town": "Hartford"},
 }
 
 SOURCES = [
@@ -55,7 +63,10 @@ SOURCES = [
     {"type": "ticketmaster", "name": "Ticketmaster", "priority": 60, "needs_key": "TICKETMASTER_API_KEY"},
 
     # The big New Haven rooms, read from their own websites.
-    {"type": "auto", "venue": "Toad's Place", "url": "https://www.toadsplace.com/", "priority": 80},
+    # Toad's site refused GitHub's servers (HTTP 403) on the first run; its
+    # ticket seller's venue page is the backup.
+    {"type": "auto", "venue": "Toad's Place", "url": "https://www.toadsplace.com/",
+     "urls": ["https://www.etix.com/ticket/v/677"], "priority": 80},
     {"type": "auto", "venue": "College Street Music Hall", "url": "https://collegestreetmusichall.com/", "priority": 80},
     {"type": "auto", "venue": "Westville Music Bowl", "url": "https://www.westvillemusicbowl.com/events", "priority": 80},
     # Mostly Broadway and dance; Claude keeps only the music.
@@ -153,4 +164,20 @@ SPORTS_SOURCES = [
      "tickets_url": "https://www.hartfordathletic.com/", "priority": 80},
 ]
 
-SOURCES = SOURCES + SPORTS_SOURCES
+# ----------------------------------------------------------------- comedy
+# Comedy clubs from Bridgeport to Hartford. Comedy at the music venues above
+# (College Street, Toad's, the Shubert, Space Ballroom, Cafe Nine) is picked
+# up from their own pages and labelled automatically.
+COMEDY_SOURCES = [
+    {"type": "auto", "category": "comedy", "venue": "Stress Factory", "name": "Stress Factory (Bridgeport)",
+     "url": "https://www.stressfactory.com/bridgeport/",
+     "urls": ["https://www.stressfactory.com/", "https://www.axs.com/venues/131021/stress-factory-bridgeport-bridgeport-tickets"],
+     "priority": 80},
+    {"type": "auto", "category": "comedy", "venue": "Funny Bone Hartford", "name": "Funny Bone (Manchester)",
+     "url": "https://hartford.funnybone.com/", "priority": 80},
+    {"type": "auto", "category": "comedy", "venue": "Sea Tea Comedy Theater", "name": "Sea Tea Comedy Theater (Hartford)",
+     "url": "https://www.seateacomedy.com/",
+     "urls": ["https://www.eventbrite.com/o/sea-tea-comedy-theater-10965010523"], "priority": 80},
+]
+
+SOURCES = SOURCES + COMEDY_SOURCES + SPORTS_SOURCES

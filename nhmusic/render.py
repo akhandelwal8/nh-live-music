@@ -106,6 +106,7 @@ CSS = r"""
   --accent:#AE1F5E; --marquee:#171B33; --marquee-ink:#F3F4FA; --marquee-muted:#A8AECB;
   --field:#FFFFFF; --wknd:#F7F7FB; --chip:rgba(174,31,94,.08);
   --sport:#1F6A9E; --sportchip:rgba(31,106,158,.10);
+  --comedy:#A85C00; --comedychip:rgba(214,130,20,.13);
   --display:"Big Shoulders Display","Oswald","Arial Narrow","Helvetica Neue",sans-serif;
   --text:"Figtree","Avenir Next","Segoe UI",system-ui,sans-serif;
   color-scheme: light;
@@ -116,6 +117,7 @@ CSS = r"""
     --accent:#FF6BA8; --marquee:#1D2137; --marquee-ink:#F3F4FA; --marquee-muted:#A3A9C6;
     --field:#171A29; --wknd:#141726; --chip:rgba(255,107,168,.13);
     --sport:#6CB8F0; --sportchip:rgba(108,184,240,.14);
+    --comedy:#F2B45C; --comedychip:rgba(242,180,92,.14);
     color-scheme: dark;
   }
 }
@@ -223,8 +225,13 @@ body.cal .wrap{max-width:1180px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .legend{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-left:8px}
-.legend .lm{background:var(--accent)}
-.legend .ls{background:var(--sport)}
+.legend .l-music{background:var(--accent)}
+.legend .l-comedy{background:var(--comedy)}
+.legend .l-sports{background:var(--sport)}
+.chip.comedy{background:var(--comedychip)}
+.chip.comedy b{color:var(--comedy)}
+.chip.comedy.fresh{border-left-color:var(--comedy)}
+.show.comedy .genre{color:var(--comedy);font-weight:600}
 .cell .more{font-size:12px;color:var(--muted);padding-left:6px}
 .dots{display:none}
 .daypanel{margin-top:26px}
@@ -241,6 +248,7 @@ body.cal .wrap{max-width:1180px}
   .dots{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
   .dots i{width:6px;height:6px;border-radius:50%;background:var(--accent)}
   .dots i.s{background:var(--sport)}
+  .dots i.c{background:var(--comedy)}
   .legend{display:none}
 }
 .empty{padding:28px 0;border-top:1px solid var(--rule)}
@@ -316,7 +324,7 @@ JS = r"""
   function setCat(c){
     cat=c;
     if(seg) [].forEach.call(seg.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.dataset.cat===c?'true':'false');});
-    if(sp){sp.hidden=c==='music'; if(c==='music') sp.value='';}
+    if(sp){sp.hidden=!(c===''||c==='sports'); if(sp.hidden) sp.value='';}
   }
   function apply(){
     var term=q.value.trim().toLowerCase(), venue=v.value, onlyNew=n.checked, sport=sp?sp.value:'', shown=0;
@@ -332,7 +340,7 @@ JS = r"""
     onFilter();
   }
   q.addEventListener('input',apply); v.addEventListener('change',apply); n.addEventListener('change',apply);
-  if(sp) sp.addEventListener('change',function(){if(sp.value&&cat==='music') setCat(''); apply();});
+  if(sp) sp.addEventListener('change',function(){if(sp.value&&cat&&cat!=='sports') setCat(''); apply();});
   if(seg) seg.addEventListener('click',function(ev){var b=ev.target.closest('button'); if(b){setCat(b.dataset.cat); apply();}});
   document.getElementById('clear').addEventListener('click',function(){q.value='';v.value='';n.checked=false;setCat('');if(sp)sp.value='';apply();q.focus();});
   // Inline Spotify player: built on first click, so the page stays light.
@@ -386,8 +394,8 @@ JS = r"""
       var chips=el('span','chips'), dots=el('span','dots');
       list.slice(0,4).forEach(function(s){
         var t=s.querySelector('.title').textContent, tm=s.querySelector('.time');
-        var g=s.querySelector('.genre'), isSport=s.dataset.cat==='sports';
-        var ch=el('span','chip'+(isSport?' sport':'')+(s.dataset.new==='1'?' fresh':''));
+        var g=s.querySelector('.genre'), kind=s.dataset.cat, isSport=kind==='sports';
+        var ch=el('span','chip'+(isSport?' sport':kind==='comedy'?' comedy':'')+(s.dataset.new==='1'?' fresh':''));
         ch.title=t+(isSport&&g?' · '+g.textContent:'')+' · '+s.dataset.venue+(s.dataset.new==='1'?' · just announced':'');
         if(tm) ch.appendChild(el('b',null,tm.textContent));
         ch.appendChild(document.createTextNode(t));
@@ -395,7 +403,7 @@ JS = r"""
         if(isSport&&g&&/^(Men|Women)'s /.test(g.textContent))
           ch.appendChild(el('i','tag',' · '+g.textContent.replace(/^Men's /,'M ').replace(/^Women's /,'W ')));
         chips.appendChild(ch);
-        dots.appendChild(el('i',isSport?'s':null));
+        dots.appendChild(el('i',isSport?'s':kind==='comedy'?'c':null));
       });
       if(list.length>4) chips.appendChild(el('span','more','+'+(list.length-4)+' more'));
       c.appendChild(chips); c.appendChild(dots); grid.appendChild(c);
@@ -475,7 +483,7 @@ def _show_html(e, created: str) -> str:
     with_html = f'<p class="with">with {escape(", ".join(e.support))}</p>' if e.support else ""
     search = " ".join([e.title, e.venue, e.genre or "", e.sport or "", *e.performers]).lower()
     player = '<div class="player" hidden></div>' if e.spotify_id else ""
-    kind = "sports" if e.is_sports else "music"
+    kind = e.category if e.category in ("music", "comedy", "sports") else "music"
     return (f'<article class="show {kind}" data-cat="{kind}" data-sport="{escape(e.sport or "")}" '
             f'data-venue="{escape(e.venue)}" data-new="{1 if new else 0}" '
             f'data-q="{escape(search)}">{title_html}{with_html}'
@@ -554,18 +562,27 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
     sports = sorted({e.sport for e in events if e.is_sports and e.sport})
     sport_opts = "".join(f'<option value="{escape(s)}">{escape(s)}</option>' for s in sports)
     n_games = sum(1 for e in events if e.is_sports)
-    n_music = len(events) - n_games
+    n_comedy = sum(1 for e in events if e.category == "comedy")
+    n_music = len(events) - n_games - n_comedy
     updated = f"Updated {long_date(now.date())} at {fmt_time(now.strftime('%H:%M'))}."
     plural = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
-    summary = (f" {plural(n_music, 'music show')} and {plural(n_games, 'game')}." if n_games
-               else f" {plural(n_music, 'show')} at {len(venues)} venues." if events else "")
-    catfilter = ("" if not n_games else
+    counts = [c for c in (n_music and plural(n_music, "music show"),
+                          n_comedy and plural(n_comedy, "comedy show"),
+                          n_games and plural(n_games, "game")) if c]
+    summary = (" " + (", ".join(counts[:-1]) + " and " + counts[-1] if len(counts) > 1 else counts[0]) + "."
+               if counts else "")
+    kinds = [(k, label) for k, label, n in (("music", "Music", n_music), ("comedy", "Comedy", n_comedy),
+                                             ("sports", "Sports", n_games)) if n]
+    catfilter = ("" if len(kinds) < 2 else
                  '<div class="seg catfilter" role="group" aria-label="Show">'
                  '<button type="button" data-cat="" aria-pressed="true">All</button>'
-                 '<button type="button" data-cat="music" aria-pressed="false">Music</button>'
-                 '<button type="button" data-cat="sports" aria-pressed="false">Sports</button></div>'
-                 '<label class="sr" for="sport">Sport</label>'
-                 f'<select id="sport" hidden><option value="">All sports</option>{sport_opts}</select>')
+                 + "".join(f'<button type="button" data-cat="{k}" aria-pressed="false">{label}</button>'
+                           for k, label in kinds) + '</div>'
+                 + ('<label class="sr" for="sport">Sport</label>'
+                    f'<select id="sport" hidden><option value="">All sports</option>{sport_opts}</select>'
+                    if n_games else ""))
+    legend = ('<span class="legend">' + "".join(f'<i class="l-{k}"></i>{label} ' for k, label in kinds)
+              + '</span>' if len(kinds) > 1 else "")
     notice = ('<p class="notice">Sample listings for previewing the layout. '
               'Run the updater to load real shows.</p>' if demo else "")
     empty_lead = ("No shows match." if events else
@@ -613,7 +630,7 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
     <h2 id="calmonth"></h2>
     <button type="button" id="nextm" aria-label="Next month">&rsaquo;</button>
     <button type="button" id="todaybtn" class="todaybtn">This month</button>
-    {'<span class="legend"><i class="lm"></i>Music <i class="ls"></i>Sports</span>' if n_games else ''}
+    {legend}
   </div>
   <div class="calgrid" id="calgrid"></div>
   <section class="daypanel" id="daypanel" aria-live="polite"></section>
@@ -625,6 +642,8 @@ def html_page(events: list, created: str, report: list, demo: bool = False) -> s
 </main>
 <footer>
   <p>Music within about {config.RADIUS_MILES} miles of New Haven for the next {config.DAYS_AHEAD} days.
+  Comedy is from the Stress Factory (Bridgeport), the Funny Bone (Manchester), Sea Tea Comedy Theater (Hartford)
+  and comedians booked at the music venues.
   Sports are home games of the Hartford Wolf Pack, Hartford Yard Goats, Hartford Athletic, Westchester Knicks,
   Quinnipiac men's hockey, and Yale hockey, squash and weekend tennis.
   Check the venue's or team's own page before you go; times change.
