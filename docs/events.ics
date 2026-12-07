@@ -8,491 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a285057499dbd0a4@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T000000Z
-DTEND:20261204T030000Z
-SUMMARY:Timmy No Brakes at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://newbrunswick.stressfactory.com/shows/371508\nListed by
-  Stress Factory (Bridgeport)
-URL:https://newbrunswick.stressfactory.com/shows/371508
-END:VEVENT
-BEGIN:VEVENT
-UID:9a93958dec6efdd5@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T003000Z
-DTEND:20261204T033000Z
-SUMMARY:Eli Greenhoe\, composition (Doctor of Musical Arts Degree) at Mors
- e Recital Hall
-LOCATION:Morse Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/989/27481\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/989/27481
-END:VEVENT
-BEGIN:VEVENT
-UID:cc908aa9fad73e19@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:Hamell On Trial / David Taylor Coffey at Cafe Nine
-LOCATION:Cafe Nine
-DESCRIPTION:$12.00\nhttps://www.cafenine.com/products/events/hamell-on-tri
- al-david-taylor-coffey-thursday-12-3-2026-8-00-pm-edt-53556152\nListed by
-  Cafe Nine
-URL:https://www.cafenine.com/products/events/hamell-on-trial-david-taylor-
- coffey-thursday-12-3-2026-8-00-pm-edt-53556152
-END:VEVENT
-BEGIN:VEVENT
-UID:d04edaa9af6a99d9@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T010000Z
-DTEND:20261204T040000Z
-SUMMARY:We Are Scientists at Space Ballroom
-LOCATION:Space Ballroom
-DESCRIPTION:With Sean McVerry\nhttps://www.eventbrite.com/e/we-are-scienti
- sts-tickets-1991926982225\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/we-are-scientists-tickets-1991926982225
-END:VEVENT
-BEGIN:VEVENT
-UID:052147088ec2c3ca@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T183000Z
-DTEND:20261204T213000Z
-SUMMARY:Josephine Kim\, violin (Recital - MM) at Morse Recital Hall
-LOCATION:Morse Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/989/27988\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/989/27988
-END:VEVENT
-BEGIN:VEVENT
-UID:d28efb773f3034a8@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T213000Z
-DTEND:20261205T003000Z
-SUMMARY:Yihan Xue\, viola (Recital - MMA) at Morse Recital Hall
-LOCATION:Morse Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/989/27981\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/989/27981
-END:VEVENT
-BEGIN:VEVENT
-UID:7842530d668fcd67@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T221500Z
-DTEND:20261205T011500Z
-SUMMARY:Fridays with Frank Jazz Listening Sessions at Institute Library
-LOCATION:Institute Library
-DESCRIPTION:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-
- sessions/2026-12-04/\nListed by Jazz Haven
-URL:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-sessions
- /2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:27443cd65a8fe192@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T230000Z
-DTEND:20261205T020000Z
-SUMMARY:Yale vs. Rensselaer Polytechnic Institute (Women's hockey) at Inga
- lls Rink
-LOCATION:Ingalls Rink
-DESCRIPTION:https://yalebulldogs.com/sports/womens-ice-hockey/schedule\nLi
- sted by Yale women's hockey
-URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:e40777c936f4df0c@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261204T230000Z
-DTEND:20261205T020000Z
-SUMMARY:Jazz at Three Sheets at Three Sheets
-LOCATION:Three Sheets
-DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-at-three-sheets-3/2
- 026-12-04/\nListed by Hartford Jazz Society
-URL:https://hartfordjazzsociety.com/event/jazz-at-three-sheets-3/2026-12-0
- 4/
-END:VEVENT
-BEGIN:VEVENT
-UID:30493347504a31c9@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T000000Z
-DTEND:20261205T030000Z
-SUMMARY:Eddie Ifft at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://valleyforge.stressfactory.com/shows/392721\nListed by 
- Stress Factory (Bridgeport)
-URL:https://valleyforge.stressfactory.com/shows/392721
-END:VEVENT
-BEGIN:VEVENT
-UID:26068240749430b6@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T000000Z
-DTEND:20261205T030000Z
-SUMMARY:Jack Wild at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://bridgeport.stressfactory.com/shows/383228\nListed by S
- tress Factory (Bridgeport)
-URL:https://bridgeport.stressfactory.com/shows/383228
-END:VEVENT
-BEGIN:VEVENT
-UID:fe20c459cb4a9807@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T000000Z
-DTEND:20261205T030000Z
-SUMMARY:Timmy No Brakes at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://newbrunswick.stressfactory.com/shows/371509\nListed by
-  Stress Factory (Bridgeport)
-URL:https://newbrunswick.stressfactory.com/shows/371509
-END:VEVENT
-BEGIN:VEVENT
-UID:a5ae00421a104e8e@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T000000Z
-DTEND:20261205T030000Z
-SUMMARY:The St. PJ's Jazz Collective Christmas Kickoff Concert! at st. pau
- l st. james episcopal church
-LOCATION:st. paul st. james episcopal church
-DESCRIPTION:https://jazzhaven.org/event/the-st-pjs-jazz-collective-christm
- as-kickoff-concert/\nListed by Jazz Haven
-URL:https://jazzhaven.org/event/the-st-pjs-jazz-collective-christmas-kicko
- ff-concert/
-END:VEVENT
-BEGIN:VEVENT
-UID:51f200eb18ef776a@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T003000Z
-DTEND:20261205T033000Z
-SUMMARY:David Archuleta - Warm Me Up Holiday Tour at Toad's Place
-LOCATION:Toad's Place
-DESCRIPTION:$35.00\nhttps://www.etix.com/ticket/p/73549497/david-archuleta
- the-warm-me-up-holiday-tour-new-haven-toads-place-of-new-haven\nListed by
-  Toad's Place
-URL:https://www.etix.com/ticket/p/73549497/david-archuletathe-warm-me-up-h
- oliday-tour-new-haven-toads-place-of-new-haven
-END:VEVENT
-BEGIN:VEVENT
-UID:b6b632617462ccec@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Process / Room De Dark / Indigo Folly at Cafe Nine
-LOCATION:Cafe Nine
-DESCRIPTION:https://www.cafenine.com/products/events/process-room-de-dark-
- indigo-folly-wednesday-12-2-2026-8-00-pm-edt-53600959\nListed by Cafe Nin
- e
-URL:https://www.cafenine.com/products/events/process-room-de-dark-indigo-f
- olly-wednesday-12-2-2026-8-00-pm-edt-53600959
-END:VEVENT
-BEGIN:VEVENT
-UID:f90ea6d813f0e72c@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Men Without Hats at Space Ballroom
-LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/men-without-hats-tickets-19983746
- 84476\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/men-without-hats-tickets-1998374684476
-END:VEVENT
-BEGIN:VEVENT
-UID:334c8f3058df723f@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:Allen Lowe and the Avant Roots Quartet at Firehouse 12
-LOCATION:Firehouse 12
-DESCRIPTION:https://firehouse12.com/jazz-series/2026/12/04\nListed by Fire
- house 12
-URL:https://firehouse12.com/jazz-series/2026/12/04
-END:VEVENT
-BEGIN:VEVENT
-UID:18489d890934775d@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
-SUMMARY:Improv Comedy ft. Hall of Presidents\, Disco Company\, Basement Gh
- ost & Mmmm! at Sea Tea Comedy Theater
-LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-ft-hall-of-presiden
- ts-disco-company-basement-ghost-mmmm-tickets-2005217184578?aff=ebdsoporgp
- rofile\nListed by Sea Tea Comedy Theater (Hartford)
-URL:https://www.eventbrite.com/e/improv-comedy-ft-hall-of-presidents-disco
- -company-basement-ghost-mmmm-tickets-2005217184578?aff=ebdsoporgprofile
-END:VEVENT
-BEGIN:VEVENT
-UID:c66d2cd4ac39048b@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T150000Z
-DTEND:20261205T180000Z
-SUMMARY:Music In Schools Initiative - Winter Concert at Woolsey Hall
-LOCATION:Woolsey Hall
-DESCRIPTION:https://music-tickets.yale.edu/1002/27596\nListed by Yale Scho
- ol of Music
-URL:https://music-tickets.yale.edu/1002/27596
-END:VEVENT
-BEGIN:VEVENT
-UID:c42e08805a55bd90@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T183000Z
-DTEND:20261205T213000Z
-SUMMARY:Alexis Wilson\, oboe (Recital - MM) at Morse Recital Hall
-LOCATION:Morse Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/989/27977\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/989/27977
-END:VEVENT
-BEGIN:VEVENT
-UID:adc92092eb12dc76@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T183000Z
-DTEND:20261205T213000Z
-SUMMARY:Andrew Vinther\, double bass (Recital - MM) at Sudler Recital Hall
-LOCATION:Sudler Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/989/27835\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/989/27835
-END:VEVENT
-BEGIN:VEVENT
-UID:b1d01ade6828743c@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T200000Z
-DTEND:20261205T230000Z
-SUMMARY:Yale vs. Union College (Women's hockey) at Ingalls Rink
-LOCATION:Ingalls Rink
-DESCRIPTION:https://yalebulldogs.com/sports/womens-ice-hockey/schedule\nLi
- sted by Yale women's hockey
-URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:11d569467f7e2b81@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T210000Z
-DTEND:20261206T000000Z
-SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
-LOCATION:Cafe Nine
-DESCRIPTION:https://jazzhaven.org/event/16697/2026-12-05/\nListed by Jazz 
- Haven
-URL:https://jazzhaven.org/event/16697/2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:86d2e61c832b6936@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T213000Z
-DTEND:20261206T003000Z
-SUMMARY:Esther Orlov-Mayer\, horn (Recital - MM) at Sudler Recital Hall
-LOCATION:Sudler Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/989/27837\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/989/27837
-END:VEVENT
-BEGIN:VEVENT
-UID:6c0a245a0cc1a29d@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261205T220000Z
-DTEND:20261206T010000Z
-SUMMARY:Improv Comedy JAM! Get put on a one-off team & do some scenes on o
- ur stage! at Sea Tea Comedy Theater
-LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-jam-get-put-on-a-on
- e-off-team-do-some-scenes-on-our-stage-tickets-2005700651641?aff=ebdsopor
- gprofile\nListed by Sea Tea Comedy Theater (Hartford)
-URL:https://www.eventbrite.com/e/improv-comedy-jam-get-put-on-a-one-off-te
- am-do-some-scenes-on-our-stage-tickets-2005700651641?aff=ebdsoporgprofile
-END:VEVENT
-BEGIN:VEVENT
-UID:508cb6a43bc68bc3@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
-SUMMARY:Blue Lion Trio at Open Door Tea
-LOCATION:Open Door Tea
-DESCRIPTION:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12
- -05/\nListed by Hartford Jazz Society
-URL:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:c51420b4167fc5fb@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
-SUMMARY:Improv Comedy Night feat. Dream Logic\, 3 Way Tie\, and Identity C
- risis at Sea Tea Comedy Theater
-LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-night-feat-dream-lo
- gic-3-way-tie-and-identity-crisis-tickets-2005703181207?aff=ebdsoporgprof
- ile\nListed by Sea Tea Comedy Theater (Hartford)
-URL:https://www.eventbrite.com/e/improv-comedy-night-feat-dream-logic-3-wa
- y-tie-and-identity-crisis-tickets-2005703181207?aff=ebdsoporgprofile
-END:VEVENT
-BEGIN:VEVENT
-UID:7c9c463d6c6acb68@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
-SUMMARY:Static Dress: Injury Episode USA Tour at Space Ballroom
-LOCATION:Space Ballroom
-DESCRIPTION:With I Promised The World\, Septemberistheonlytimeidontthinkof
- you\, Car Underwater\nhttps://www.eventbrite.com/e/static-dress-injury-ep
- isode-usa-tour-tickets-1997715909061\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/static-dress-injury-episode-usa-tour-tick
- ets-1997715909061
-END:VEVENT
-BEGIN:VEVENT
-UID:77f5d465d909f13f@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
-SUMMARY:Davinci at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://bridgeport.stressfactory.com/shows/389312\nListed by S
- tress Factory (Bridgeport)
-URL:https://bridgeport.stressfactory.com/shows/389312
-END:VEVENT
-BEGIN:VEVENT
-UID:56263b6f9cbf4e6c@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
-SUMMARY:Eddie Ifft at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://valleyforge.stressfactory.com/shows/392722\nListed by 
- Stress Factory (Bridgeport)
-URL:https://valleyforge.stressfactory.com/shows/392722
-END:VEVENT
-BEGIN:VEVENT
-UID:a6f1ca80c9a730f0@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
-SUMMARY:Timmy No Brakes at Stress Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://newbrunswick.stressfactory.com/shows/371511\nListed by
-  Stress Factory (Bridgeport)
-URL:https://newbrunswick.stressfactory.com/shows/371511
-END:VEVENT
-BEGIN:VEVENT
-UID:04a9e1015405ec0c@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T003000Z
-DTEND:20261206T033000Z
-SUMMARY:Bassoonarama at Morse Recital Hall
-LOCATION:Morse Recital Hall
-DESCRIPTION:With YSM Ensembles\nhttps://music-tickets.yale.edu/987/27450\n
- Listed by Yale School of Music
-URL:https://music-tickets.yale.edu/987/27450
-END:VEVENT
-BEGIN:VEVENT
-UID:4cea913f28727be1@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T003000Z
-DTEND:20261206T033000Z
-SUMMARY:Yale Camerata Advent Concert at Woolsey Hall
-LOCATION:Woolsey Hall
-DESCRIPTION:With ISM Yale Camerata\nhttps://ism.yale.edu/events/2026-12-05
- -yale-camerata-advent-concert\nListed by Yale School of Music
-URL:https://ism.yale.edu/events/2026-12-05-yale-camerata-advent-concert
-END:VEVENT
-BEGIN:VEVENT
-UID:72c357df141c3cd6@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:Improv Comedy Night feat. Chaos Pirates\, Paging Dr. Pigeon\, Roma
- ntic Baby at Sea Tea Comedy Theater
-LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-night-feat-chaos-pi
- rates-paging-dr-pigeon-romantic-baby-tickets-2005713092853?aff=ebdsoporgp
- rofile\nListed by Sea Tea Comedy Theater (Hartford)
-URL:https://www.eventbrite.com/e/improv-comedy-night-feat-chaos-pirates-pa
- ging-dr-pigeon-romantic-baby-tickets-2005713092853?aff=ebdsoporgprofile
-END:VEVENT
-BEGIN:VEVENT
-UID:8f5228bedd1c5c1b@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T170000Z
-DTEND:20261206T200000Z
-SUMMARY:Dr. G’s Jazz Brunch at Quattro’s With Giacomo Gates at Quattro
- 's
-LOCATION:Quattro's
-DESCRIPTION:https://jazzhaven.org/event/dr-gs-jazz-brunch-at-quattros-with
- -giacomo-gates/\nListed by Jazz Haven
-URL:https://jazzhaven.org/event/dr-gs-jazz-brunch-at-quattros-with-giacomo
- -gates/
-END:VEVENT
-BEGIN:VEVENT
-UID:1651270ca3229b98@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T170000Z
-DTEND:20261206T200000Z
-SUMMARY:Quattro's Jazz Brunch at Quattro's
-LOCATION:Quattro's
-DESCRIPTION:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-06/
- \nListed by Jazz Haven
-URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-06/
-END:VEVENT
-BEGIN:VEVENT
-UID:6a08f969b8bd1318@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T190000Z
-DTEND:20261206T220000Z
-SUMMARY:Improv Comedy Show - Musical Improv! at Sea Tea Comedy Theater
-LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-show-musical-improv
- -tickets-2005713822034?aff=ebdsoporgprofile\nListed by Sea Tea Comedy The
- ater (Hartford)
-URL:https://www.eventbrite.com/e/improv-comedy-show-musical-improv-tickets
- -2005713822034?aff=ebdsoporgprofile
-END:VEVENT
-BEGIN:VEVENT
-UID:6208f0adf128b1e2@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T200000Z
-DTEND:20261206T230000Z
-SUMMARY:Carol Jantsch\, tuba (Faculty Artist Series) at Morse Recital Hall
-LOCATION:Morse Recital Hall
-DESCRIPTION:https://music-tickets.yale.edu/993/27438\nListed by Yale Schoo
- l of Music
-URL:https://music-tickets.yale.edu/993/27438
-END:VEVENT
-BEGIN:VEVENT
-UID:cd7a623a1f03d447@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261206T220000Z
-DTEND:20261207T010000Z
-SUMMARY:One Funny Lisa Marie Ugly Sweater Party and Holiday Show at Stress
-  Factory
-LOCATION:Stress Factory
-DESCRIPTION:https://newbrunswick.stressfactory.com/shows/382632\nListed by
-  Stress Factory (Bridgeport)
-URL:https://newbrunswick.stressfactory.com/shows/382632
-END:VEVENT
-BEGIN:VEVENT
-UID:de1c73424859749b@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:Blood & Sun at Space Ballroom
-LOCATION:Space Ballroom
-DESCRIPTION:With Osi and the Jupiter\, Third Black Day\nhttps://www.eventb
- rite.com/e/blood-sun-tickets-2004717667509\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/blood-sun-tickets-2004717667509
-END:VEVENT
-BEGIN:VEVENT
-UID:c63505ad819e12b6@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Wolf Pack vs. Providence Bruins (AHL hockey) at PeoplesBank Arena
-LOCATION:PeoplesBank Arena
-DESCRIPTION:https://www.peoplesbankarena.com/events/detail/hartford-wolf-p
- ack-2026-11\nListed by Hartford Wolf Pack
-URL:https://www.peoplesbankarena.com/events/detail/hartford-wolf-pack-2026
- -11
-END:VEVENT
-BEGIN:VEVENT
 UID:c2dedd0a516043a0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261208T000000Z
 DTEND:20261208T030000Z
 SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW
@@ -503,7 +20,7 @@ URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:df3407bb47c5bd39@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261208T000000Z
 DTEND:20261208T030000Z
 SUMMARY:Nu Haven Kapelye at The Towers
@@ -514,7 +31,7 @@ URL:https://jazzhaven.org/event/nu-haven-kapelye-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:a3c00be37253dd85@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261208T003000Z
 DTEND:20261208T033000Z
 SUMMARY:Tuba Studio Recital at Sudler Recital Hall
@@ -525,18 +42,19 @@ URL:https://music-tickets.yale.edu/987/27452
 END:VEVENT
 BEGIN:VEVENT
 UID:163b7d67174839c8@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261208T010000Z
 DTEND:20261208T040000Z
 SUMMARY:Lily Seabird at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Eliza Niemi\nhttps://www.eventbrite.com/e/lily-seabird-ti
- ckets-1999111044950\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/lily-seabird-tickets-1999111044950
+DESCRIPTION:With Eliza Niemi\nhttps://www.spaceballroom.com/info-page-sg/e
+ /lily-seabird-1999111044950\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/lily-seabird-199911104495
+ 0
 END:VEVENT
 BEGIN:VEVENT
 UID:e2316eb8bf230053@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261208T020000Z
 DTEND:20261208T050000Z
 SUMMARY:The Saint James Trio at The Owl Shop
@@ -547,7 +65,7 @@ URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:34b790e496b17d3e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:Allen Lowe & The All-Stars at Best Video Film & Cultural Center
@@ -558,7 +76,7 @@ URL:https://jazzhaven.org/event/allen-lowe-the-all-stars-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:302bc90da2ab8cc6@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:Jazz at Cafe Nine at Cafe Nine
@@ -569,8 +87,63 @@ URL:https://hartfordjazzsociety.com/event/jazz-at-cafe-nine-2-2/2026-12-08
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:53f6b6eecd051e3f@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261209T003000Z
+DTEND:20261209T033000Z
+SUMMARY:Vista: Chamber Music at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:With YSM Ensembles\nhttps://music-tickets.yale.edu/987/27455\n
+ Listed by Yale School of Music
+URL:https://music-tickets.yale.edu/987/27455
+END:VEVENT
+BEGIN:VEVENT
+UID:80661081f225a3f9@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261209T173000Z
+DTEND:20261209T203000Z
+SUMMARY:Lunchtime Chamber Music at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/1001/27404\nListed by Yale Scho
+ ol of Music
+URL:https://music-tickets.yale.edu/1001/27404
+END:VEVENT
+BEGIN:VEVENT
+UID:95cbb9173ba84222@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261209T220000Z
+DTEND:20261210T010000Z
+SUMMARY:Yale Voxtet: Latin Vespers at Dwight Memorial Chapel
+LOCATION:Dwight Memorial Chapel
+DESCRIPTION:With ISM Yale Voxtet\nhttps://ism.yale.edu/events/2026-12-09-y
+ ale-voxtet-latin-vespers\nListed by Yale School of Music
+URL:https://ism.yale.edu/events/2026-12-09-yale-voxtet-latin-vespers
+END:VEVENT
+BEGIN:VEVENT
+UID:be2985af4f95d8b8@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261210T003000Z
+DTEND:20261210T033000Z
+SUMMARY:Cameron Chase\, violin at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27957\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27957
+END:VEVENT
+BEGIN:VEVENT
+UID:82f435207a6ca1c7@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261210T003000Z
+DTEND:20261210T033000Z
+SUMMARY:World Insurance Night Starring Vinnie Brand at Stress Factory
+LOCATION:Stress Factory
+DESCRIPTION:https://newbrunswick.stressfactory.com/shows/394698\nListed by
+  Stress Factory (Bridgeport)
+URL:https://newbrunswick.stressfactory.com/shows/394698
+END:VEVENT
+BEGIN:VEVENT
 UID:ef75a5aa3cd6af1f@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261210T020000Z
 DTEND:20261210T050000Z
 SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
@@ -581,7 +154,7 @@ URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:a52347a9033973b0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Wolf Pack vs. Springfield Thunderbirds (AHL hockey) at PeoplesBank
@@ -593,36 +166,58 @@ URL:https://www.peoplesbankarena.com/events/detail/hartford-wolf-pack-2026
  -12
 END:VEVENT
 BEGIN:VEVENT
+UID:ed0e6fe47a1bc32b@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261210T183000Z
+DTEND:20261210T213000Z
+SUMMARY:Juan Alvarez Jimenez\, viola at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27984\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27984
+END:VEVENT
+BEGIN:VEVENT
+UID:11008c868b1b23be@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261210T213000Z
+DTEND:20261211T003000Z
+SUMMARY:Estefani Lopez\, voice at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/989/27959\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27959
+END:VEVENT
+BEGIN:VEVENT
 UID:b03dd79426b934ee@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261210T223000Z
 DTEND:20261211T013000Z
-SUMMARY:The Slapknutz Christmas Special Extravaganza at Toad's Place
+SUMMARY:THE SLAPKNUTZ CHRISTMAS SPECIAL EXTRAVAGANZA at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Symposia\, Remedies\, Syfon\, 6five6\, Skincrawl\, Trench
  \, Corvus\, Arcadia Forsaken\, Process\, The Bouts\, Joe Pye\, Malacia Bl
- oom\n$12.00 adv / $17.00 door\nhttps://www.etix.com/ticket/p/93199829/the
- -slapknutz-christmas-special-extravaganza-new-haven-toads-place-of-new-ha
- ven\nListed by Toad's Place
+ oom\n$12.00 adv / $17.00 day of\nhttps://www.etix.com/ticket/p/93199829/t
+ he-slapknutz-christmas-special-extravaganza-new-haven-toads-place-of-new-
+ haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/93199829/the-slapknutz-christmas-special
  -extravaganza-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f0cb97da1bffb5@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261211T000000Z
 DTEND:20261211T030000Z
 SUMMARY:An Improvised Christmas Carol at Sea Tea Comedy Theater
 LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/an-improvised-christmas-carol-tic
- kets-2003423686176?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater
-  (Hartford)
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/an-i
+ mprovised-christmas-carol-tickets-2003423686176?aff=ebdsoporgprofile\nLis
+ ted by Sea Tea Comedy Theater (Hartford)
 URL:https://www.eventbrite.com/e/an-improvised-christmas-carol-tickets-200
  3423686176?aff=ebdsoporgprofile
 END:VEVENT
 BEGIN:VEVENT
 UID:4f373eeab12158f8@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261211T003000Z
 DTEND:20261211T033000Z
 SUMMARY:Joe List at Stress Factory
@@ -632,20 +227,43 @@ DESCRIPTION:https://bridgeport.stressfactory.com/shows/366397\nListed by S
 URL:https://bridgeport.stressfactory.com/shows/366397
 END:VEVENT
 BEGIN:VEVENT
+UID:88d619a348247b0d@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261211T003000Z
+DTEND:20261211T033000Z
+SUMMARY:Lenny Marcus at Stress Factory
+LOCATION:Stress Factory
+DESCRIPTION:https://newbrunswick.stressfactory.com/shows/390381\nListed by
+  Stress Factory (Bridgeport)
+URL:https://newbrunswick.stressfactory.com/shows/390381
+END:VEVENT
+BEGIN:VEVENT
+UID:667f347330053756@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261211T003000Z
+DTEND:20261211T033000Z
+SUMMARY:New Music for Orchestra at Woolsey Hall
+LOCATION:Woolsey Hall
+DESCRIPTION:With New Music New Haven\nhttps://music-tickets.yale.edu/991/2
+ 7488\nListed by Yale School of Music
+URL:https://music-tickets.yale.edu/991/27488
+END:VEVENT
+BEGIN:VEVENT
 UID:df0a36fd3b95ac28@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261211T010000Z
 DTEND:20261211T040000Z
 SUMMARY:Keep Flying / Eternal Boy at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Scooped Up\, Always Grounded\nhttps://www.eventbrite.com/
- e/keep-flying-eternal-boy-tickets-2002471900359\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/keep-flying-eternal-boy-tickets-200247190
- 0359
+DESCRIPTION:With Scooped Up\, Always Grounded\nhttps://www.spaceballroom.c
+ om/info-page-sg/e/keep-flying-eternal-boy-2002471900359\nListed by Space 
+ Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/keep-flying-eternal-boy-2
+ 002471900359
 END:VEVENT
 BEGIN:VEVENT
 UID:303f741c22e3f7e6@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261211T200000Z
 DTEND:20261211T230000Z
 SUMMARY:Yale vs. Massachusetts Institute of Technology (Men's squash) at B
@@ -657,7 +275,7 @@ URL:https://yalebulldogs.com/sports/mens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a48065000d10459e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261211T221500Z
 DTEND:20261212T011500Z
 SUMMARY:Fridays with Frank Jazz Listening Sessions at Institute Library
@@ -668,8 +286,20 @@ URL:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-sessions
  /2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
+UID:754e461dcc7ea4e2@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261212T000000Z
+DTEND:20261212T030000Z
+SUMMARY:Felipe Esparza "Laughter Will Save Us" Comedy Tour at Stress Facto
+ ry
+LOCATION:Stress Factory
+DESCRIPTION:https://newbrunswick.stressfactory.com/shows/365859\nListed by
+  Stress Factory (Bridgeport)
+URL:https://newbrunswick.stressfactory.com/shows/365859
+END:VEVENT
+BEGIN:VEVENT
 UID:241a5dce62ca19d0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Joe List at Stress Factory
@@ -680,7 +310,7 @@ URL:https://bridgeport.stressfactory.com/shows/366398
 END:VEVENT
 BEGIN:VEVENT
 UID:b52e2d6eb9469f0d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Natalie Cuomo at Stress Factory
@@ -690,11 +320,22 @@ DESCRIPTION:https://valleyforge.stressfactory.com/shows/366278\nListed by
 URL:https://valleyforge.stressfactory.com/shows/366278
 END:VEVENT
 BEGIN:VEVENT
-UID:daca6ad565d415b9@nh-live-music
-DTSTAMP:20261203T175251Z
+UID:ba734407c692c516@nh-live-music
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T003000Z
 DTEND:20261212T033000Z
-SUMMARY:Less Than Jake at Toad's Place
+SUMMARY:Yale Cellos - Fall at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:With YSM Ensembles\nhttps://music-tickets.yale.edu/987/27458\n
+ Listed by Yale School of Music
+URL:https://music-tickets.yale.edu/987/27458
+END:VEVENT
+BEGIN:VEVENT
+UID:daca6ad565d415b9@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261212T003000Z
+DTEND:20261212T033000Z
+SUMMARY:LESS THAN JAKE at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Spring Heeled Jack USA\, Rebuilder\nhttps://www.etix.com/
  ticket/p/78300772/less-than-jakenortheast-to-nowhere-2026-new-haven-toads
@@ -704,19 +345,20 @@ URL:https://www.etix.com/ticket/p/78300772/less-than-jakenortheast-to-nowh
 END:VEVENT
 BEGIN:VEVENT
 UID:168f1bfbe4a74314@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T010000Z
 DTEND:20261212T040000Z
 SUMMARY:Bike Routes: December Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Good Sleepy\, Machine Baby\nhttps://www.eventbrite.com/e/
- bike-routes-december-tour-tickets-2002837660357\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/bike-routes-december-tour-tickets-2002837
- 660357
+DESCRIPTION:With Good Sleepy\, Machine Baby\nhttps://www.spaceballroom.com
+ /info-page-sg/e/bike-routes-december-tour-2002837660357\nListed by Space 
+ Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/bike-routes-december-tour
+ -2002837660357
 END:VEVENT
 BEGIN:VEVENT
 UID:e044e8907d37966c@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T013000Z
 DTEND:20261212T043000Z
 SUMMARY:Prawntail at Firehouse 12
@@ -727,21 +369,22 @@ URL:https://firehouse12.com/jazz-series/2026/12/11
 END:VEVENT
 BEGIN:VEVENT
 UID:190292c67c305628@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T020000Z
 DTEND:20261212T050000Z
 SUMMARY:Improv Comedy ft. Less Lonely Boys\, HOBI\, Magical Boy Transforma
  tion\, Dinos at Sea Tea Comedy Theater
 LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-ft-less-lonely-boys
- -hobi-magical-boy-transformation-dinos-tickets-2005720923274?aff=ebdsopor
- gprofile\nListed by Sea Tea Comedy Theater (Hartford)
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/impr
+ ov-comedy-ft-less-lonely-boys-hobi-magical-boy-transformation-dinos-ticke
+ ts-2005720923274?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater (
+ Hartford)
 URL:https://www.eventbrite.com/e/improv-comedy-ft-less-lonely-boys-hobi-ma
  gical-boy-transformation-dinos-tickets-2005720923274?aff=ebdsoporgprofile
 END:VEVENT
 BEGIN:VEVENT
 UID:827d85257e105876@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Wolf Pack vs. Rochester Americans (AHL hockey) at PeoplesBank Aren
@@ -754,7 +397,7 @@ URL:https://www.peoplesbankarena.com/events/detail/hartford-wolf-pack-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:401eef1cac4349a0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:David Chevan & John Brighenti at Cheshire Library
@@ -765,7 +408,7 @@ URL:https://jazzhaven.org/event/david-chevan-john-brighenti/
 END:VEVENT
 BEGIN:VEVENT
 UID:51c9db2617b5f7ca@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T210000Z
 DTEND:20261213T000000Z
 SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
@@ -776,7 +419,7 @@ URL:https://jazzhaven.org/event/16697/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4a724270f391f42@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261212T210000Z
 DTEND:20261213T000000Z
 SUMMARY:Jeff Fuller at Cafe Nine at Cafe Nine
@@ -787,7 +430,7 @@ URL:https://jazzhaven.org/event/jeff-fuller-at-cafe-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5b56e6d354f8ae@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T000000Z
 DTEND:20261213T030000Z
 SUMMARY:Blue Lion Trio at Open Door Tea
@@ -797,8 +440,20 @@ DESCRIPTION:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12
 URL:https://hartfordjazzsociety.com/event/blue-lion-trio-4/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
+UID:6d277faf2c117cde@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261213T000000Z
+DTEND:20261213T030000Z
+SUMMARY:Felipe Esparza "Laughter Will Save Us" Comedy Tour at Stress Facto
+ ry
+LOCATION:Stress Factory
+DESCRIPTION:https://newbrunswick.stressfactory.com/shows/365860\nListed by
+  Stress Factory (Bridgeport)
+URL:https://newbrunswick.stressfactory.com/shows/365860
+END:VEVENT
+BEGIN:VEVENT
 UID:a5a97b080a64de09@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T000000Z
 DTEND:20261213T030000Z
 SUMMARY:Joe List at Stress Factory
@@ -809,7 +464,7 @@ URL:https://bridgeport.stressfactory.com/shows/366399
 END:VEVENT
 BEGIN:VEVENT
 UID:1e9d7cf026ea653e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T000000Z
 DTEND:20261213T030000Z
 SUMMARY:Natalie Cuomo at Stress Factory
@@ -820,33 +475,34 @@ URL:https://valleyforge.stressfactory.com/shows/366280
 END:VEVENT
 BEGIN:VEVENT
 UID:e6717ebc0e13826b@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T010000Z
 DTEND:20261213T040000Z
 SUMMARY:ILUKA - The Wings Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/iluka-the-wings-tour-tickets-2000
- 990574674\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/iluka-the-wings-tour-tickets-200099057467
- 4
+DESCRIPTION:With Christline\nhttps://www.spaceballroom.com/info-page-sg/e/
+ iluka-the-wings-tour-2000990574674\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/iluka-the-wings-tour-2000
+ 990574674
 END:VEVENT
 BEGIN:VEVENT
 UID:f4bec4f29fafa6ad@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:Improv Comedy Night feat. Incognito\, Oops! All Cuties\, and Robot
   Love at Sea Tea Comedy Theater
 LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-night-feat-incognit
- o-oops-all-cuties-and-robot-love-tickets-2005721391675?aff=ebdsoporgprofi
- le\nListed by Sea Tea Comedy Theater (Hartford)
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/impr
+ ov-comedy-night-feat-incognito-oops-all-cuties-and-robot-love-tickets-200
+ 5721391675?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater (Hartfo
+ rd)
 URL:https://www.eventbrite.com/e/improv-comedy-night-feat-incognito-oops-a
  ll-cuties-and-robot-love-tickets-2005721391675?aff=ebdsoporgprofile
 END:VEVENT
 BEGIN:VEVENT
 UID:ec3430396d9e2a73@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T170000Z
 DTEND:20261213T200000Z
 SUMMARY:Quattro's Jazz Brunch at Quattro's
@@ -857,7 +513,7 @@ URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:5b242934b19e72fe@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261213T200000Z
 DTEND:20261213T230000Z
 SUMMARY:The Afro-Semitic Experience at Congregation Beth El Keser Israel
@@ -867,19 +523,42 @@ DESCRIPTION:https://jazzhaven.org/event/the-afro-semitic-experience-5/\nLi
 URL:https://jazzhaven.org/event/the-afro-semitic-experience-5/
 END:VEVENT
 BEGIN:VEVENT
+UID:b2267f9ec7192218@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261213T200000Z
+DTEND:20261213T230000Z
+SUMMARY:Boris Berman & Ettore Causa at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/993/27440\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/993/27440
+END:VEVENT
+BEGIN:VEVENT
+UID:26a6ac39ed538266@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261214T000000Z
+DTEND:20261214T030000Z
+SUMMARY:Success Jr.'s 2nd Annual Christmas Comedy Special at Stress Factor
+ y
+LOCATION:Stress Factory
+DESCRIPTION:https://bridgeport.stressfactory.com/shows/386882\nListed by S
+ tress Factory (Bridgeport)
+URL:https://bridgeport.stressfactory.com/shows/386882
+END:VEVENT
+BEGIN:VEVENT
 UID:cd0edbb8b0e7ca0e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261214T010000Z
 DTEND:20261214T040000Z
 SUMMARY:Pig Pen at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/pig-pen-tickets-2004400745587\nLi
- sted by Space Ballroom
-URL:https://www.eventbrite.com/e/pig-pen-tickets-2004400745587
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/pig-pen-200440074
+ 5587\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/pig-pen-2004400745587
 END:VEVENT
 BEGIN:VEVENT
 UID:e2f9e2cb8cb62ebb@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261215T000000Z
 DTEND:20261215T030000Z
 SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW
@@ -889,8 +568,19 @@ DESCRIPTION:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-1
 URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-14/
 END:VEVENT
 BEGIN:VEVENT
+UID:2de48df3c217aeda@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Anthony Washington\, choral conducting at Marquand Chapel
+LOCATION:Marquand Chapel
+DESCRIPTION:https://music-tickets.yale.edu/989/27903\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/989/27903
+END:VEVENT
+BEGIN:VEVENT
 UID:3457cc48cd81282c@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261215T000000Z
 DTEND:20261215T030000Z
 SUMMARY:The Rock Orchestra by Candlelight at Shubert Theatre
@@ -901,18 +591,19 @@ URL:https://www.shubert.com/events/detail/the-rock-orchestra
 END:VEVENT
 BEGIN:VEVENT
 UID:a6699c5f3b94300f@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261215T010000Z
 DTEND:20261215T040000Z
 SUMMARY:Victor Jones Solo at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/victor-jones-solo-tickets-2004917
- 396905\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/victor-jones-solo-tickets-2004917396905
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/victor-jones-solo
+ -2004917396905\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/victor-jones-solo-2004917
+ 396905
 END:VEVENT
 BEGIN:VEVENT
 UID:9af476f662ae5a5f@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261215T020000Z
 DTEND:20261215T050000Z
 SUMMARY:The Saint James Trio at The Owl Shop
@@ -923,18 +614,18 @@ URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:f85eb583e04e6d48@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261216T010000Z
 DTEND:20261216T040000Z
 SUMMARY:Piebald at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Perennial\nhttps://www.eventbrite.com/e/piebald-tickets-2
- 004612819907\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/piebald-tickets-2004612819907
+DESCRIPTION:With Perennial\nhttps://www.spaceballroom.com/info-page-sg/e/p
+ iebald-2004612819907\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/piebald-2004612819907
 END:VEVENT
 BEGIN:VEVENT
 UID:4f8ed460aa1ba390@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261217T020000Z
 DTEND:20261217T050000Z
 SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
@@ -945,20 +636,21 @@ URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a33a76fefd72e04@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
 SUMMARY:Hip Hop for the Homeless at Space Ballroom
 LOCATION:Space Ballroom
 DESCRIPTION:With Showrocka\, Arahmis.wav\, Sketch TC\, Stars of Beyond\, T
- erronTheLight\, Joey Batts\, Mo Niklz\nhttps://www.eventbrite.com/e/hip-h
- op-for-the-homeless-tickets-2004386149931\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/hip-hop-for-the-homeless-tickets-20043861
- 49931
+ erronTheLight\, Joey Batts\, Mo Niklz\nhttps://www.spaceballroom.com/info
+ -page-sg/e/hip-hop-for-the-homeless-2004386149931\nListed by Space Ballro
+ om
+URL:https://www.spaceballroom.com/info-page-sg/e/hip-hop-for-the-homeless-
+ 2004386149931
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3b66319718d548@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261218T221500Z
 DTEND:20261219T011500Z
 SUMMARY:Fridays with Frank Jazz Listening Sessions at Institute Library
@@ -969,32 +661,45 @@ URL:https://jazzhaven.org/event/fridays-with-frank-jazz-listening-sessions
  /2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
+UID:08b8323d208e0548@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:Jazz at Three Sheets at Three Sheets
+LOCATION:Three Sheets
+DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-at-three-sheets-2-2
+ /2026-12-18/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/jazz-at-three-sheets-2-2/2026-12
+ -18/
+END:VEVENT
+BEGIN:VEVENT
 UID:8fdd92638583174b@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:Mercy Whipmas: 2nd Annual Toy Drive at Space Ballroom
 LOCATION:Space Ballroom
 DESCRIPTION:With Palehorse\, Invocation of Nehek\, Black Mask\, Groaning R
- etch\, Humiliate\nhttps://www.eventbrite.com/e/mercy-whipmas-2nd-annual-t
- oy-drive-tickets-2003976114504\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/mercy-whipmas-2nd-annual-toy-drive-ticket
- s-2003976114504
+ etch\, Humiliate\nhttps://www.spaceballroom.com/info-page-sg/e/mercy-whip
+ mas-2nd-annual-toy-drive-2003976114504\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/mercy-whipmas-2nd-annual-
+ toy-drive-2003976114504
 END:VEVENT
 BEGIN:VEVENT
 UID:04c118653ff6e0c8@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T010000Z
 DTEND:20261219T040000Z
-SUMMARY:American Football at College Street Music Hall
+SUMMARY:American Football with She's Green at College Street Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:With She's Green\nhttps://www.eventbrite.com/e/american-footba
- ll-tickets-1990804728534\nListed by College Street Music Hall
-URL:https://www.eventbrite.com/e/american-football-tickets-1990804728534
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/american-foo
+ tball-1990804728534\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/american-football-19
+ 90804728534
 END:VEVENT
 BEGIN:VEVENT
 UID:31099af3886eacd9@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T013000Z
 DTEND:20261219T043000Z
 SUMMARY:Dan Weiss Quartet at Firehouse 12
@@ -1005,34 +710,35 @@ URL:https://firehouse12.com/jazz-series/2026/12/11-z52cz
 END:VEVENT
 BEGIN:VEVENT
 UID:9450661002a1cf73@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T020000Z
 DTEND:20261219T050000Z
 SUMMARY:Improv Comedy ft. Blind Date\, P.T. Lifeguards\, Afterparty\, Camp
  fire Dragons at Sea Tea Comedy Theater
 LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improv-comedy-ft-blind-date-pt-li
- feguards-afterparty-campfire-dragons-tickets-2005722807911?aff=ebdsoporgp
- rofile\nListed by Sea Tea Comedy Theater (Hartford)
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/impr
+ ov-comedy-ft-blind-date-pt-lifeguards-afterparty-campfire-dragons-tickets
+ -2005722807911?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater (Ha
+ rtford)
 URL:https://www.eventbrite.com/e/improv-comedy-ft-blind-date-pt-lifeguards
  -afterparty-campfire-dragons-tickets-2005722807911?aff=ebdsoporgprofile
 END:VEVENT
 BEGIN:VEVENT
 UID:3bf06e864862a7fb@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T023000Z
 DTEND:20261219T053000Z
-SUMMARY:John Valby XXX-Mas Show at Toad's Place
+SUMMARY:JOHN VALBY XXX-MAS SHOW at Toad's Place
 LOCATION:Toad's Place
-DESCRIPTION:$22.50 adv / $25.00 door\nhttps://www.etix.com/ticket/p/914486
- 32/john-valby-xxxmas-show-21-new-haven-toads-place-of-new-haven\nListed b
- y Toad's Place
+DESCRIPTION:$22.50 adv / $25.00 day of\nhttps://www.etix.com/ticket/p/9144
+ 8632/john-valby-xxxmas-show-21-new-haven-toads-place-of-new-haven\nListed
+  by Toad's Place
 URL:https://www.etix.com/ticket/p/91448632/john-valby-xxxmas-show-21-new-h
  aven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:f1fafe7f2a5b70b5@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T210000Z
 DTEND:20261220T000000Z
 SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
@@ -1043,21 +749,21 @@ URL:https://jazzhaven.org/event/16697/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:80bc050ea1524a30@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261219T220000Z
 DTEND:20261220T010000Z
 SUMMARY:Improvised Hallmark Christmas & Lifetime Movies - EARLY SHOW! at S
  ea Tea Comedy Theater
 LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/improvised-hallmark-christmas-lif
- etime-movies-early-show-tickets-2005723050637?aff=ebdsoporgprofile\nListe
- d by Sea Tea Comedy Theater (Hartford)
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/impr
+ ovised-hallmark-christmas-lifetime-movies-early-show-tickets-200572305063
+ 7?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater (Hartford)
 URL:https://www.eventbrite.com/e/improvised-hallmark-christmas-lifetime-mo
  vies-early-show-tickets-2005723050637?aff=ebdsoporgprofile
 END:VEVENT
 BEGIN:VEVENT
 UID:09c109722f93e509@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Adam Hawley Christmas at Lyman Center
@@ -1068,7 +774,7 @@ URL:https://jazzhaven.org/event/adam-hawley-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:881039b0056af7bc@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Richard Sylvester at Open Door Tea at Open Door Tea
@@ -1079,45 +785,47 @@ URL:https://jazzhaven.org/event/richard-sylvester-at-open-door-tea/
 END:VEVENT
 BEGIN:VEVENT
 UID:5b4993170c8dcd32@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T003000Z
 DTEND:20261220T033000Z
-SUMMARY:Obey Your Master - Metallica Tribute at Toad's Place
+SUMMARY:OBEY YOUR MASTER – METALLICA TRIBUTE at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Eyes of Theia\, Untied Shoes\, Hard March\, Act of War\, 
- American Amnesia\, DC Wolves\n$20.00 adv / $25.00 door\nhttps://www.etix.
- com/ticket/p/51796659/obey-your-master-metallica-tribute-new-haven-toads-
- place-of-new-haven\nListed by Toad's Place
+ American Amnesia\, DC Wolves\n$20.00 adv / $25.00 day of\nhttps://www.eti
+ x.com/ticket/p/51796659/obey-your-master-metallica-tribute-new-haven-toad
+ s-place-of-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/51796659/obey-your-master-metallica-trib
  ute-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:ab7a126c862425c9@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Midland - Stages Tour at College Street Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:With Angel White\nhttps://www.eventbrite.com/e/midland-stages-
- tour-tickets-2002245227374\nListed by College Street Music Hall
-URL:https://www.eventbrite.com/e/midland-stages-tour-tickets-2002245227374
+DESCRIPTION:With Angel White\nhttps://collegestreetmusichall.com/info-page
+ -sg/e/midland-stages-tour-2002245227374\nListed by College Street Music H
+ all
+URL:https://collegestreetmusichall.com/info-page-sg/e/midland-stages-tour-
+ 2002245227374
 END:VEVENT
 BEGIN:VEVENT
 UID:2189bff7d465e2d8@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:BLITZKID: Modern Hel Tour 2026 at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Mama Doom\, Gravedancers\nhttps://www.eventbrite.com/e/bl
- itzkid-modern-hel-tour-2026-tickets-1993617933907\nListed by Space Ballro
- om
-URL:https://www.eventbrite.com/e/blitzkid-modern-hel-tour-2026-tickets-199
- 3617933907
+DESCRIPTION:With Mama Doom\, Gravedancers\nhttps://www.spaceballroom.com/i
+ nfo-page-sg/e/blitzkid-modern-hel-tour-2026-1993617933907\nListed by Spac
+ e Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/blitzkid-modern-hel-tour-
+ 2026-1993617933907
 END:VEVENT
 BEGIN:VEVENT
 UID:2717dc68971e2440@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Dr. G’s Jazz Brunch at Quattro’s with Jim Antonucci at Quattro
@@ -1130,7 +838,7 @@ URL:https://jazzhaven.org/event/dr-gs-jazz-brunch-at-quattros-with-jim-ant
 END:VEVENT
 BEGIN:VEVENT
 UID:fc767dcad501bbce@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Quattro's Jazz Brunch at Quattro's
@@ -1141,18 +849,20 @@ URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ef8dc2b2f257d8@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
 SUMMARY:Con Etiquette at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Splitview\, Sinking In\, Bonsai Trees\nhttps://www.eventb
- rite.com/e/con-etiquette-tickets-2005710259378\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/con-etiquette-tickets-2005710259378
+DESCRIPTION:With Splitview\, Sinking In\, Bonsai Trees\nhttps://www.spaceb
+ allroom.com/info-page-sg/e/con-etiquette-2005710259378\nListed by Space B
+ allroom
+URL:https://www.spaceballroom.com/info-page-sg/e/con-etiquette-20057102593
+ 78
 END:VEVENT
 BEGIN:VEVENT
 UID:04caeae917f37b53@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Wolf Pack vs. Providence Bruins (AHL hockey) at PeoplesBank Arena
@@ -1164,7 +874,7 @@ URL:https://www.peoplesbankarena.com/events/detail/hartford-wolf-pack-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:04e1ae5d9f563e24@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261222T000000Z
 DTEND:20261222T030000Z
 SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW
@@ -1174,22 +884,20 @@ DESCRIPTION:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-1
 URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
-UID:772055752bf9d56c@nh-live-music
-DTSTAMP:20261203T175251Z
+UID:eb18e084cf235f87@nh-live-music
+DTSTAMP:20261207T233707Z
 DTSTART:20261222T010000Z
 DTEND:20261222T040000Z
-SUMMARY:Hark! The Harold Angels Sing: A 100% Made-Up Christmas Musical at 
- Sea Tea Comedy Theater
-LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/hark-the-harold-angels-sing-a-100
- -made-up-christmas-musical-tickets-2005725923229?aff=ebdsoporgprofile\nLi
- sted by Sea Tea Comedy Theater (Hartford)
-URL:https://www.eventbrite.com/e/hark-the-harold-angels-sing-a-100-made-up
- -christmas-musical-tickets-2005725923229?aff=ebdsoporgprofile
+SUMMARY:Impossible Music Series at Stella Blues
+LOCATION:Stella Blues
+DESCRIPTION:https://hartfordjazzsociety.com/event/impossible-music-series/
+ 2026-12-21/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/impossible-music-series/2026-12-
+ 21/
 END:VEVENT
 BEGIN:VEVENT
 UID:a144a041b73a3b15@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261222T020000Z
 DTEND:20261222T050000Z
 SUMMARY:The Saint James Trio at The Owl Shop
@@ -1199,8 +907,19 @@ DESCRIPTION:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-21/
 URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
+UID:801b0a7660042f72@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261223T000000Z
+DTEND:20261223T030000Z
+SUMMARY:Jazz at Cafe Nine at Cafe Nine
+LOCATION:Cafe Nine
+DESCRIPTION:https://hartfordjazzsociety.com/event/jazz-at-cafe-nine-3/2026
+ -12-22/\nListed by Hartford Jazz Society
+URL:https://hartfordjazzsociety.com/event/jazz-at-cafe-nine-3/2026-12-22/
+END:VEVENT
+BEGIN:VEVENT
 UID:1e438dd901d9e1b8@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
 SUMMARY:Kat Edmonson: Have Your Merry Christmas With Me at Shubert Theatre
@@ -1211,7 +930,7 @@ URL:https://www.shubert.com/events/detail/kat-edmonson
 END:VEVENT
 BEGIN:VEVENT
 UID:ea89d56946658f74@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261224T020000Z
 DTEND:20261224T050000Z
 SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
@@ -1222,7 +941,7 @@ URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa29f9695240fec@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261225T180000Z
 DTEND:20261225T210000Z
 SUMMARY:Nu Haven Kapelye at Congregation Mishkan Israel
@@ -1233,7 +952,7 @@ URL:https://jazzhaven.org/event/nu-haven-kapelye-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:532d45fdf1a6e747@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261226T210000Z
 DTEND:20261227T000000Z
 SUMMARY:Cafe Nine Jazz Jam at Cafe Nine
@@ -1243,8 +962,22 @@ DESCRIPTION:https://jazzhaven.org/event/16697/2026-12-26/\nListed by Jazz
 URL:https://jazzhaven.org/event/16697/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
+UID:a64fdc42ef316f12@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261226T220000Z
+DTEND:20261227T010000Z
+SUMMARY:Indie Team Night - A Night of Improv Comedy at Sea Tea Comedy Thea
+ ter
+LOCATION:Sea Tea Comedy Theater
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/indi
+ e-team-night-a-night-of-improv-comedy-tickets-2005216866627?aff=ebdsoporg
+ profile\nListed by Sea Tea Comedy Theater (Hartford)
+URL:https://www.eventbrite.com/e/indie-team-night-a-night-of-improv-comedy
+ -tickets-2005216866627?aff=ebdsoporgprofile
+END:VEVENT
+BEGIN:VEVENT
 UID:4b54bf868f9c8118@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261227T170000Z
 DTEND:20261227T200000Z
 SUMMARY:Quattro's Jazz Brunch at Quattro's
@@ -1255,21 +988,22 @@ URL:https://jazzhaven.org/event/quattros-jazz-brunch-6/2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf0ce28c21fe9502@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261227T190000Z
 DTEND:20261227T220000Z
 SUMMARY:The Sea Tea Improv Family Show! Comedy You Can Bring Your Grown-Up
  s To at Sea Tea Comedy Theater
 LOCATION:Sea Tea Comedy Theater
-DESCRIPTION:https://www.eventbrite.com/e/the-sea-tea-improv-family-show-co
- medy-you-can-bring-your-grown-ups-to-tickets-1448289897069?aff=ebdsoporgp
- rofile\nListed by Sea Tea Comedy Theater (Hartford)
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/the-
+ sea-tea-improv-family-show-comedy-you-can-bring-your-grown-ups-to-tickets
+ -1448289897069?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater (Ha
+ rtford)
 URL:https://www.eventbrite.com/e/the-sea-tea-improv-family-show-comedy-you
  -can-bring-your-grown-ups-to-tickets-1448289897069?aff=ebdsoporgprofile
 END:VEVENT
 BEGIN:VEVENT
 UID:d43a5ba565fb5f29@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261229T000000Z
 DTEND:20261229T030000Z
 SUMMARY:Pat Todd’s Tuxedo Junction at Guilford VFW
@@ -1280,7 +1014,7 @@ URL:https://jazzhaven.org/event/pat-todds-tuxedo-junction-7/2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:64226e7bfcf3a156@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261229T020000Z
 DTEND:20261229T050000Z
 SUMMARY:The Saint James Trio at The Owl Shop
@@ -1290,8 +1024,23 @@ DESCRIPTION:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-28/
 URL:https://jazzhaven.org/event/the-saint-james-trio-3/2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
+UID:2475b3b1a0836555@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20261231T010000Z
+DTEND:20261231T040000Z
+SUMMARY:Show Lab: Be Part of the Experiment! - Improv Comedy\, Sketch Come
+ dy & More at Sea Tea Comedy Theater
+LOCATION:Sea Tea Comedy Theater
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/show
+ -lab-be-part-of-the-experiment-improv-comedy-sketch-comedy-more-tickets-2
+ 005724341498?aff=ebdsoporgprofile\nListed by Sea Tea Comedy Theater (Hart
+ ford)
+URL:https://www.eventbrite.com/e/show-lab-be-part-of-the-experiment-improv
+ -comedy-sketch-comedy-more-tickets-2005724341498?aff=ebdsoporgprofile
+END:VEVENT
+BEGIN:VEVENT
 UID:148567cef0558adf@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261231T020000Z
 DTEND:20261231T050000Z
 SUMMARY:Kevin Saint James Band at The Owl Shop at The Owl Shop
@@ -1302,7 +1051,7 @@ URL:https://jazzhaven.org/event/kevin-saint-james-band-2/2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b9f4b69cb869577@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20261231T233000Z
 DTEND:20270101T023000Z
 SUMMARY:New Year's Eve Jazz at Monty's River Grille at Monty’s River Gri
@@ -1314,20 +1063,20 @@ URL:https://jazzhaven.org/event/new-years-eve-jazz-at-montys-river-grille/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6c4a99bab998e92@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270101T023000Z
 DTEND:20270101T053000Z
 SUMMARY:They Might Be Giants - All The Best! at College Street Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:With Jonathan Coulton\nhttps://www.eventbrite.com/e/they-might
- -be-giants-all-the-best-tickets-1999112658777\nListed by College Street M
- usic Hall
-URL:https://www.eventbrite.com/e/they-might-be-giants-all-the-best-tickets
- -1999112658777
+DESCRIPTION:With Jonathan Coulton\nhttps://collegestreetmusichall.com/info
+ -page-sg/e/they-might-be-giants-all-the-best-1999112658777\nListed by Col
+ lege Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/they-might-be-giants
+ -all-the-best-1999112658777
 END:VEVENT
 BEGIN:VEVENT
 UID:377910daa30c6678@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270101T190000Z
 DTEND:20270101T220000Z
 SUMMARY:Yale vs. Ohio State University (Women's hockey) at Ingalls Rink
@@ -1338,7 +1087,7 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d797359c2d68e749@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:Yale vs. Harvard University (Men's hockey) at Ingalls Rink
@@ -1349,7 +1098,7 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:9ae98416b1177e12@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:Yale vs. Ohio State University (Women's hockey) at Ingalls Rink
@@ -1360,7 +1109,7 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:b164d152931e07d0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:Yale vs. Dartmouth College (Men's hockey) at Ingalls Rink
@@ -1371,19 +1120,20 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f890269578faf977@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270103T230000Z
 DTEND:20270104T020000Z
 SUMMARY:Year of The Knife at Space Ballroom
 LOCATION:Space Ballroom
 DESCRIPTION:With Scattered Remnants\, Drown In Blood\, Groaning Retch\, Ju
- stice Blade\, The Otherside\nhttps://www.eventbrite.com/e/year-of-the-kni
- fe-tickets-2003610135852\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/year-of-the-knife-tickets-2003610135852
+ stice Blade\, The Otherside\nhttps://www.spaceballroom.com/info-page-sg/e
+ /year-of-the-knife-2003610135852\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/year-of-the-knife-2003610
+ 135852
 END:VEVENT
 BEGIN:VEVENT
 UID:e840e0f15ced5c6b@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270105T230000Z
 DTEND:20270106T020000Z
 SUMMARY:Yale vs. Northeastern University (Women's hockey) at Ingalls Rink
@@ -1394,7 +1144,7 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:19b2af71fefa66d5@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Wolf Pack vs. Hershey Bears (AHL hockey) at PeoplesBank Arena
@@ -1406,19 +1156,19 @@ URL:https://www.peoplesbankarena.com/events/detail/hartford-wolf-pack-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:d0b41640e9aaeecb@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:OTAY:ONII & HIRS + FED ASH at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/otayonii-hirs-fed-ash-tickets-200
- 5098916836\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/otayonii-hirs-fed-ash-tickets-20050989168
- 36
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/otay-onii-hirs-fe
+ d-ash-2005098916836\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/otay-onii-hirs-fed-ash-20
+ 05098916836
 END:VEVENT
 BEGIN:VEVENT
 UID:405919c0cc090c98@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270108T230000Z
 DTEND:20270109T020000Z
 SUMMARY:Yale vs. St. Lawrence University (Women's hockey) at Ingalls Rink
@@ -1428,35 +1178,49 @@ DESCRIPTION:https://yalebulldogs.com/sports/womens-ice-hockey/schedule\nLi
 URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:efda23333a74bcc0@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270109T000000Z
+DTEND:20270109T030000Z
+SUMMARY:The Deep End: Hartford's Weekly Improv Show at Sea Tea Comedy Thea
+ ter
+LOCATION:Sea Tea Comedy Theater
+DESCRIPTION:Check ticket price on event\nhttps://www.eventbrite.com/e/the-
+ deep-end-hartfords-weekly-improv-show-tickets-2005216240755?aff=ebdsoporg
+ profile\nListed by Sea Tea Comedy Theater (Hartford)
+URL:https://www.eventbrite.com/e/the-deep-end-hartfords-weekly-improv-show
+ -tickets-2005216240755?aff=ebdsoporgprofile
+END:VEVENT
+BEGIN:VEVENT
 UID:b2c01534a81c31e1@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270109T010000Z
 DTEND:20270109T040000Z
 SUMMARY:Deer Tick at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/deer-tick-tickets-2004898380025\n
- Listed by Space Ballroom
-URL:https://www.eventbrite.com/e/deer-tick-tickets-2004898380025
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/deer-tick-2004898
+ 380025\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/deer-tick-2004898380025
 END:VEVENT
 BEGIN:VEVENT
 UID:a1c00361cd9c6b06@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270109T010000Z
 DTEND:20270109T040000Z
-SUMMARY:Grunge Rock Show: The Music of Pearl Jam\, Soundgarden\, Audioslav
- e & Chris Cornell at Toad's Place
+SUMMARY:GRUNGE ROCK SHOW: THE MUSIC OF PEARL JAM\, SOUNDGARDEN\, AUDIOSLAV
+ E & CHRIS CORNELL at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Last Exit\, Disciple of the Garden\n$20.00 adv / $25.00 d
- oor\nhttps://www.etix.com/ticket/p/51985620/grunge-rock-tributethe-music-
- of-pearl-jamsoundgardenaudioslave-chris-cornell-new-haven-toads-place-of-
- new-haven\nListed by Toad's Place
+ ay of\nhttps://www.etix.com/ticket/p/51985620/grunge-rock-tributethe-musi
+ c-of-pearl-jamsoundgardenaudioslave-chris-cornell-new-haven-toads-place-o
+ f-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/51985620/grunge-rock-tributethe-music-of
  -pearl-jamsoundgardenaudioslave-chris-cornell-new-haven-toads-place-of-ne
  w-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:898cc584e3e83c25@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270109T200000Z
 DTEND:20270109T230000Z
 SUMMARY:Yale vs. Clarkson University (Women's hockey) at Ingalls Rink
@@ -1467,36 +1231,36 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3ea22496f3956c1c@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270109T214500Z
 DTEND:20270110T004500Z
-SUMMARY:Opus' Blizzard B-Day Bash 2027 at Toad's Place
+SUMMARY:OPUS' BLIZZARD B-DAY BASH 2027 at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Lords of Salem\, Gang Green\, Dead by Wednesday\, Living 
  Wreckage\, Eastblood\, Ghosts of Iron City\, Apostasy\, Sadplant\, Radium
  \, Tranquilized\, The Sons of Montana\, The Black Richards\, Local Hero\,
-  Solution\, Adam's Rib\n$14.00 adv / $17.00 door\nhttps://www.etix.com/ti
- cket/p/87381110/opusblizzard-bday-bash-2027-new-haven-toads-place-of-new-
- haven\nListed by Toad's Place
+  Solution\, Adam's Rib\n$14.00 adv / $17.00 day of\nhttps://www.etix.com/
+ ticket/p/87381110/opusblizzard-bday-bash-2027-new-haven-toads-place-of-ne
+ w-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/87381110/opusblizzard-bday-bash-2027-new
  -haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:3b2b8f32fcc29059@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270110T003000Z
 DTEND:20270110T033000Z
 SUMMARY:Goodnight Moonshine Quartet feat. Ryan Sands at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Josiah and the Venter Family\nhttps://www.eventbrite.com/
- e/goodnight-moonshine-quartet-feat-ryan-sands-tickets-2003358287567\nList
- ed by Space Ballroom
-URL:https://www.eventbrite.com/e/goodnight-moonshine-quartet-feat-ryan-san
- ds-tickets-2003358287567
+DESCRIPTION:With Josiah and the Venter Family\nhttps://www.spaceballroom.c
+ om/info-page-sg/e/goodnight-moonshine-quartet-feat-ryan-sands-20033582875
+ 67\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/goodnight-moonshine-quart
+ et-feat-ryan-sands-2003358287567
 END:VEVENT
 BEGIN:VEVENT
 UID:f18c67144a6635ae@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270112T170000Z
 DTEND:20270112T200000Z
 SUMMARY:Yale vs. Tufts University (Men's squash) at Brady Squash Center
@@ -1507,7 +1271,7 @@ URL:https://yalebulldogs.com/sports/mens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:cf44c853166dc4dd@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270112T170000Z
 DTEND:20270112T200000Z
 SUMMARY:Yale vs. Tufts University (Women's squash) at Brady Squash Center
@@ -1518,7 +1282,7 @@ URL:https://yalebulldogs.com/sports/womens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:dfe2ac4b7f36811e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Dan Altano Stand Up Comedy at Shubert Theatre
@@ -1529,21 +1293,21 @@ URL:https://www.shubert.com/events/detail/dan-altano-stand-up-comedy
 END:VEVENT
 BEGIN:VEVENT
 UID:fa38e272df4db4e7@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:Deadtronica (feat. Aron Magner of the Disco Biscuits & Cloudchord)
   at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Tim Palmieri\nhttps://www.eventbrite.com/e/deadtronica-fe
- at-aron-magner-of-the-disco-biscuits-cloudchord-tickets-2005098286952\nLi
- sted by Space Ballroom
-URL:https://www.eventbrite.com/e/deadtronica-feat-aron-magner-of-the-disco
- -biscuits-cloudchord-tickets-2005098286952
+DESCRIPTION:With Tim Palmieri\nhttps://www.spaceballroom.com/info-page-sg/
+ e/deadtronica-feat-aron-magner-of-the-disco-biscuits-cloudchord-200509828
+ 6952\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/deadtronica-feat-aron-mag
+ ner-of-the-disco-biscuits-cloudchord-2005098286952
 END:VEVENT
 BEGIN:VEVENT
 UID:e4fa383e213d7227@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270116T000000Z
 DTEND:20270116T030000Z
 SUMMARY:Yale vs. Rensselaer Polytechnic Institute (Men's hockey) at Ingall
@@ -1555,18 +1319,19 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:bc15b8a4353de0e6@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270116T010000Z
 DTEND:20270116T040000Z
 SUMMARY:Heavy Traffic Band at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/heavy-traffic-band-tickets-200530
- 2139681\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/heavy-traffic-band-tickets-2005302139681
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/heavy-traffic-ban
+ d-2005302139681\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/heavy-traffic-band-200530
+ 2139681
 END:VEVENT
 BEGIN:VEVENT
 UID:20534d9d3f58aa34@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270116T170000Z
 DTEND:20270116T200000Z
 SUMMARY:Yale vs. Cornell University (Men's squash) at Brady Squash Center
@@ -1577,7 +1342,7 @@ URL:https://yalebulldogs.com/sports/mens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:684962a0703955cc@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270116T170000Z
 DTEND:20270116T200000Z
 SUMMARY:Yale vs. Cornell University (Women's squash) at Brady Squash Cente
@@ -1588,8 +1353,19 @@ DESCRIPTION:https://yalebulldogs.com/sports/womens-squash/schedule\nListed
 URL:https://yalebulldogs.com/sports/womens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:240e9a4d7a9dd897@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270116T180000Z
+DTEND:20270116T210000Z
+SUMMARY:Yale vs. Brown (Women's tennis) at Cullman-Heyman Tennis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/womens-tennis/schedule\nListed
+  by Yale women's tennis
+URL:https://yalebulldogs.com/sports/womens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:82ed47ea0f774baa@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Yale vs. Union College (Men's hockey) at Ingalls Rink
@@ -1600,7 +1376,7 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:3e7f7ca32a782c63@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Queen - A Royal Tribute at Shubert Theatre
@@ -1610,33 +1386,44 @@ DESCRIPTION:With Yvan\nhttps://www.shubert.com/events/detail/queen-a-royal
 URL:https://www.shubert.com/events/detail/queen-a-royal-tribute
 END:VEVENT
 BEGIN:VEVENT
+UID:5e74c69e49621b29@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270117T000000Z
+DTEND:20270117T030000Z
+SUMMARY:GREYLOWW at Stress Factory
+LOCATION:Stress Factory
+DESCRIPTION:https://valleyforge.stressfactory.com/shows/393243\nListed by 
+ Stress Factory (Bridgeport)
+URL:https://valleyforge.stressfactory.com/shows/393243
+END:VEVENT
+BEGIN:VEVENT
 UID:ea4e3df4682a2fcd@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:Claudio Sanchez: The Very First Shows at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/claudio-sanchez-the-very-first-sh
- ows-tickets-2004959589103\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/claudio-sanchez-the-very-first-shows-tick
- ets-2004959589103
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/claudio-sanchez-t
+ he-very-first-shows-2004959589103\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/claudio-sanchez-the-very-
+ first-shows-2004959589103
 END:VEVENT
 BEGIN:VEVENT
 UID:e68a02556e45a0bd@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270117T013000Z
 DTEND:20270117T043000Z
-SUMMARY:World on Fire - A Tribute to Stick Figure at Toad's Place
+SUMMARY:WORLD ON FIRE – A TRIBUTE TO STICK FIGURE at Toad's Place
 LOCATION:Toad's Place
-DESCRIPTION:With ghost tones\n$30.00 adv / $35.00 door\nhttps://www.etix.c
- om/ticket/p/84122747/world-on-fire-tribute-to-stick-figure-new-haven-toad
- s-place-of-new-haven\nListed by Toad's Place
+DESCRIPTION:With Ghost Tones\n$30.00 adv / $35.00 day of\nhttps://www.etix
+ .com/ticket/p/84122747/world-on-fire-tribute-to-stick-figure-new-haven-to
+ ads-place-of-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/84122747/world-on-fire-tribute-to-stick-
  figure-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:bdbafcd1c6bff14d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270117T170000Z
 DTEND:20270117T200000Z
 SUMMARY:Yale vs. Columbia University (Men's squash) at Brady Squash Center
@@ -1647,7 +1434,7 @@ URL:https://yalebulldogs.com/sports/mens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:43e77bbd6b604724@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270117T170000Z
 DTEND:20270117T200000Z
 SUMMARY:Yale vs. Columbia University (Women's squash) at Brady Squash Cent
@@ -1659,21 +1446,21 @@ URL:https://yalebulldogs.com/sports/womens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:db7e0d445d28d27d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270118T003000Z
 DTEND:20270118T033000Z
 SUMMARY:Grace Potter & The Trespassers: The Trespasser Tour at College Str
  eet Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:https://www.eventbrite.com/e/grace-potter-the-trespassers-the-
- trespasser-tour-tickets-2004436630921\nListed by College Street Music Hal
- l
-URL:https://www.eventbrite.com/e/grace-potter-the-trespassers-the-trespass
- er-tour-tickets-2004436630921
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/grace-potter
+ -the-trespassers-the-trespasser-tour-2004436630921\nListed by College Str
+ eet Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/grace-potter-the-tre
+ spassers-the-trespasser-tour-2004436630921
 END:VEVENT
 BEGIN:VEVENT
 UID:36e5add5a67a4668@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Yale vs. Princeton University (Men's hockey) at Ingalls Rink
@@ -1683,33 +1470,68 @@ DESCRIPTION:https://yalebulldogs.com/sports/mens-ice-hockey/schedule\nList
 URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:f637f8fbad4e7a27@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270123T003000Z
+DTEND:20270123T033000Z
+SUMMARY:Steve Nelson Quartet at Morse Recital Hall
+LOCATION:Morse Recital Hall
+DESCRIPTION:https://music-tickets.yale.edu/980/27371\nListed by Yale Schoo
+ l of Music
+URL:https://music-tickets.yale.edu/980/27371
+END:VEVENT
+BEGIN:VEVENT
 UID:ab24269f203c317a@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Joker's Republic at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With The Agonizers\, Zombii\, The Simulators\nhttps://www.even
- tbrite.com/e/jokers-republic-tickets-2003923009666\nListed by Space Ballr
- oom
-URL:https://www.eventbrite.com/e/jokers-republic-tickets-2003923009666
+DESCRIPTION:With The Agonizers\, Zombii\, The Simulators\nhttps://www.spac
+ eballroom.com/info-page-sg/e/joker-s-republic-2003923009666\nListed by Sp
+ ace Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/joker-s-republic-20039230
+ 09666
 END:VEVENT
 BEGIN:VEVENT
 UID:cf2f256671553a41@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270123T013000Z
 DTEND:20270123T043000Z
-SUMMARY:Rainer Maria & First Day Back at Toad's Place
+SUMMARY:RAINER MARIA & FIRST DAY BACK at Toad's Place
 LOCATION:Toad's Place
-DESCRIPTION:$26.00 adv / $30.00 door\nhttps://www.etix.com/ticket/p/407739
- 81/rainer-maria-first-day-back-new-haven-toads-place-of-new-haven\nListed
-  by Toad's Place
+DESCRIPTION:$26.00 adv / $30.00 day of\nhttps://www.etix.com/ticket/p/4077
+ 3981/rainer-maria-first-day-back-new-haven-toads-place-of-new-haven\nList
+ ed by Toad's Place
 URL:https://www.etix.com/ticket/p/40773981/rainer-maria-first-day-back-new
  -haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
+UID:549c8a4b4327dd75@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270123T150000Z
+DTEND:20270123T180000Z
+SUMMARY:Yale vs. University at Buffalo (Men's tennis) at Cullman-Heyman Te
+ nnis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:07eca41fc492c57a@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
+SUMMARY:Yale vs. Bryant (Men's tennis) at Cullman-Heyman Tennis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:6bde462c823a20da@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:Yale vs. Brown University (Women's hockey) at Ingalls Rink
@@ -1720,19 +1542,20 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:c5660d22f60e1ba5@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270123T234500Z
 DTEND:20270124T024500Z
 SUMMARY:Sacred Oath / Liege Lord at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Entierro\, The Unknown\nhttps://www.eventbrite.com/e/sacr
- ed-oath-liege-lord-tickets-2003933070759\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/sacred-oath-liege-lord-tickets-2003933070
- 759
+DESCRIPTION:With Entierro\, The Unknown\nhttps://www.spaceballroom.com/inf
+ o-page-sg/e/sacred-oath-liege-lord-2003933070759\nListed by Space Ballroo
+ m
+URL:https://www.spaceballroom.com/info-page-sg/e/sacred-oath-liege-lord-20
+ 03933070759
 END:VEVENT
 BEGIN:VEVENT
 UID:8b32248343d48f2f@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Yale vs. Quinnipiac University (Men's hockey) at Ingalls Rink
@@ -1743,19 +1566,19 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ed9870c4d16257e1@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270127T010000Z
 DTEND:20270127T040000Z
 SUMMARY:TMOTV - The Music of Tom Verlaine at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/tmotv-the-music-of-tom-verlaine-t
- ickets-2003210761312\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/tmotv-the-music-of-tom-verlaine-tickets-2
- 003210761312
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/tmotv-the-music-o
+ f-tom-verlaine-2003210761312\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/tmotv-the-music-of-tom-ve
+ rlaine-2003210761312
 END:VEVENT
 BEGIN:VEVENT
 UID:f8672a2eaef6b773@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270129T230000Z
 DTEND:20270130T020000Z
 SUMMARY:Yale vs. Princeton University (Women's hockey) at Ingalls Rink
@@ -1766,19 +1589,31 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:5bdf49e6a101b76f@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270130T010000Z
 DTEND:20270130T040000Z
 SUMMARY:Candy-O\, the Premier Tribute to The Cars at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/candy-o-the-premier-tribute-to-th
- e-cars-tickets-2003615713535\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/candy-o-the-premier-tribute-to-the-cars-t
- ickets-2003615713535
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/candy-o-the-premi
+ er-tribute-to-the-cars-2003615713535\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/candy-o-the-premier-tribu
+ te-to-the-cars-2003615713535
+END:VEVENT
+BEGIN:VEVENT
+UID:78851cc679d846df@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270130T160000Z
+DTEND:20270130T190000Z
+SUMMARY:Yale vs. Quinnipiac (Women's tennis) at Cullman-Heyman Tennis Cent
+ er
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/womens-tennis/schedule\nListed
+  by Yale women's tennis
+URL:https://yalebulldogs.com/sports/womens-tennis/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a3571f7c9cd3fe23@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270130T200000Z
 DTEND:20270130T230000Z
 SUMMARY:Yale vs. Quinnipiac University (Women's hockey) at Ingalls Rink
@@ -1789,11 +1624,10 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:c0f0a36bd321897e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270131T000000Z
 DTEND:20270131T030000Z
-SUMMARY:The Greatest Love of All: A Tribute to Whitney Houston at Shubert 
- Theatre
+SUMMARY:The Greatest Love of All at Shubert Theatre
 LOCATION:Shubert Theatre
 DESCRIPTION:https://www.shubert.com/events/detail/the-greatest-love-of-all
  \nListed by Shubert Theatre
@@ -1801,31 +1635,55 @@ URL:https://www.shubert.com/events/detail/the-greatest-love-of-all
 END:VEVENT
 BEGIN:VEVENT
 UID:d5b12f4b49575215@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270131T010000Z
 DTEND:20270131T040000Z
 SUMMARY:Boys Go To Jupiter: The Floors and Walls Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Thesaurus Rex\nhttps://www.eventbrite.com/e/boys-go-to-ju
- piter-the-floors-and-walls-tour-tickets-2002741693317\nListed by Space Ba
- llroom
-URL:https://www.eventbrite.com/e/boys-go-to-jupiter-the-floors-and-walls-t
- our-tickets-2002741693317
+DESCRIPTION:With Thesaurus Rex\nhttps://www.spaceballroom.com/info-page-sg
+ /e/boys-go-to-jupiter-the-floors-and-walls-tour-2002741693317\nListed by 
+ Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/boys-go-to-jupiter-the-fl
+ oors-and-walls-tour-2002741693317
+END:VEVENT
+BEGIN:VEVENT
+UID:81ad87916b3cc5cb@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270131T150000Z
+DTEND:20270131T180000Z
+SUMMARY:Yale vs. Penn State (Women's tennis) at Cullman-Heyman Tennis Cent
+ er
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/womens-tennis/schedule\nListed
+  by Yale women's tennis
+URL:https://yalebulldogs.com/sports/womens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:0890ac75ac1e67c2@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270131T170000Z
+DTEND:20270131T200000Z
+SUMMARY:Yale vs. Old Dominion (Men's tennis) at Cullman-Heyman Tennis Cent
+ er
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:33362f5b4c2e5661@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270202T003000Z
 DTEND:20270202T033000Z
 SUMMARY:concealer. at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With withpaperwings\, Gun to God's Head\nhttps://www.eventbrit
- e.com/e/concealer-tickets-2004958321311\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/concealer-tickets-2004958321311
+DESCRIPTION:With withpaperwings\, Gun to God's Head\nhttps://www.spaceball
+ room.com/info-page-sg/e/concealer-2004958321311\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/concealer-2004958321311
 END:VEVENT
 BEGIN:VEVENT
 UID:272ecc1ffe8849e1@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270205T000000Z
 DTEND:20270205T030000Z
 SUMMARY:Sincerely\, Sondheim at Shubert Theatre
@@ -1836,90 +1694,82 @@ URL:https://www.shubert.com/events/detail/sincerely-sondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:ded76a221f6d46f6@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270205T010000Z
 DTEND:20270205T040000Z
 SUMMARY:Crooked Fingers: Swet Deth\, Dignity and Shame Tour at Space Ballr
  oom
 LOCATION:Space Ballroom
-DESCRIPTION:With Julia Barfield\nhttps://www.eventbrite.com/e/crooked-fing
- ers-swet-deth-dignity-and-shame-tour-tickets-2003716959364\nListed by Spa
- ce Ballroom
-URL:https://www.eventbrite.com/e/crooked-fingers-swet-deth-dignity-and-sha
- me-tour-tickets-2003716959364
+DESCRIPTION:With Julia Barfield\nhttps://www.spaceballroom.com/info-page-s
+ g/e/crooked-fingers-swet-deth-dignity-and-shame-tour-2003716959364\nListe
+ d by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/crooked-fingers-swet-deth
+ -dignity-and-shame-tour-2003716959364
 END:VEVENT
 BEGIN:VEVENT
 UID:d835918f1e8391d4@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270206T010000Z
 DTEND:20270206T040000Z
 SUMMARY:Yacht Lobsters at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/yacht-lobsters-tickets-2003071241
- 003\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/yacht-lobsters-tickets-2003071241003
-END:VEVENT
-BEGIN:VEVENT
-UID:1abfdb658367b728@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20270207T000000Z
-DTEND:20270207T030000Z
-SUMMARY:The Bronx Wanderers at Shubert Theatre
-LOCATION:Shubert Theatre
-DESCRIPTION:https://www.shubert.com/events/detail/the-bronx-wanderers\nLis
- ted by Shubert Theatre
-URL:https://www.shubert.com/events/detail/the-bronx-wanderers
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/yacht-lobsters-20
+ 03071241003\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/yacht-lobsters-2003071241
+ 003
 END:VEVENT
 BEGIN:VEVENT
 UID:d0704204b232e4a5@nh-live-music
-DTSTAMP:20261203T175251Z
-DTSTART:20270207T010000Z
-DTEND:20270207T040000Z
+DTSTAMP:20261207T233707Z
+DTSTART:20270207T003000Z
+DTEND:20270207T033000Z
 SUMMARY:The Lemonheads: The Love Chant Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Dagwood\nhttps://www.eventbrite.com/e/the-lemonheads-the-
- love-chant-tour-tickets-2000776859446\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/the-lemonheads-the-love-chant-tour-ticket
- s-2000776859446
+DESCRIPTION:With Dagwood\, Brook Pridemore\nhttps://www.spaceballroom.com/
+ info-page-sg/e/the-lemonheads-the-love-chant-tour-2000776859446\nListed b
+ y Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/the-lemonheads-the-love-c
+ hant-tour-2000776859446
 END:VEVENT
 BEGIN:VEVENT
 UID:eac53e35ed933bca@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270208T000000Z
 DTEND:20270208T030000Z
 SUMMARY:Diamante: Supernova Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Davvn\, Dystopica\nhttps://www.eventbrite.com/e/diamante-
- supernova-tour-tickets-2004993366131\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/diamante-supernova-tour-tickets-200499336
- 6131
+DESCRIPTION:With Davvn\, Dystopica\nhttps://www.spaceballroom.com/info-pag
+ e-sg/e/diamante-supernova-tour-2004993366131\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/diamante-supernova-tour-2
+ 004993366131
 END:VEVENT
 BEGIN:VEVENT
 UID:90d55151e6c5a3a4@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270210T010000Z
 DTEND:20270210T040000Z
 SUMMARY:Cloud Nothings at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Weird Nightmare\nhttps://www.eventbrite.com/e/cloud-nothi
- ngs-tickets-2004027518254\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/cloud-nothings-tickets-2004027518254
+DESCRIPTION:With Weird Nightmare\nhttps://www.spaceballroom.com/info-page-
+ sg/e/cloud-nothings-2004027518254\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/cloud-nothings-2004027518
+ 254
 END:VEVENT
 BEGIN:VEVENT
 UID:13b685c23e0b4525@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270212T010000Z
 DTEND:20270212T040000Z
 SUMMARY:Jake Minch - Getting Big Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Alix Page\nhttps://www.eventbrite.com/e/jake-minch-gettin
- g-big-tour-tickets-2004045645473\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/jake-minch-getting-big-tour-tickets-20040
- 45645473
+DESCRIPTION:With Alix Page\nhttps://www.spaceballroom.com/info-page-sg/e/j
+ ake-minch-getting-big-tour-2004045645473\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/jake-minch-getting-big-to
+ ur-2004045645473
 END:VEVENT
 BEGIN:VEVENT
 UID:3b2612466272282a@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270212T230000Z
 DTEND:20270213T020000Z
 SUMMARY:Yale vs. Cornell University (Women's hockey) at Ingalls Rink
@@ -1930,20 +1780,33 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:bf89243ed7a144e4@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270213T010000Z
 DTEND:20270213T040000Z
 SUMMARY:William Shatner and The *uckers at College Street Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:With Ten Ton Mojo\nhttps://www.eventbrite.com/e/william-shatne
- r-and-the-uckers-tickets-2004899832369\nListed by College Street Music Ha
- ll
-URL:https://www.eventbrite.com/e/william-shatner-and-the-uckers-tickets-20
- 04899832369
+DESCRIPTION:With Ten Ton Mojo\nhttps://collegestreetmusichall.com/info-pag
+ e-sg/e/william-shatner-and-the-uckers-2004899832369\nListed by College St
+ reet Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/william-shatner-and-
+ the-uckers-2004899832369
+END:VEVENT
+BEGIN:VEVENT
+UID:e9befb822a346bea@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270213T013000Z
+DTEND:20270213T043000Z
+SUMMARY:JAYSKI AND THE DAWN feat. JAY LANE at Toad's Place
+LOCATION:Toad's Place
+DESCRIPTION:$30.00 adv / $35.00 day of\nhttps://www.etix.com/ticket/p/5663
+ 0088/jayski-and-the-dawn-featjay-lane-new-haven-toads-place-of-new-haven\
+ nListed by Toad's Place
+URL:https://www.etix.com/ticket/p/56630088/jayski-and-the-dawn-featjay-lan
+ e-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:8c134e2548676b7e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270213T200000Z
 DTEND:20270213T230000Z
 SUMMARY:Yale vs. Colgate University (Women's hockey) at Ingalls Rink
@@ -1954,7 +1817,7 @@ URL:https://yalebulldogs.com/sports/womens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:bb41a62ce5c73be0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270214T180000Z
 DTEND:20270214T210000Z
 SUMMARY:Yale vs. Harvard University (Men's squash) at Brady Squash Center
@@ -1965,7 +1828,7 @@ URL:https://yalebulldogs.com/sports/mens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:da6ec578b8389b2e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270214T180000Z
 DTEND:20270214T210000Z
 SUMMARY:Yale vs. Harvard University (Women's squash) at Brady Squash Cente
@@ -1977,7 +1840,7 @@ URL:https://yalebulldogs.com/sports/womens-squash/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:885f515e0b2e3ac5@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270217T000000Z
 DTEND:20270217T030000Z
 SUMMARY:CelloGayageum at Shubert Theatre
@@ -1988,45 +1851,46 @@ URL:https://www.shubert.com/events/detail/cellogayageum
 END:VEVENT
 BEGIN:VEVENT
 UID:052224300f481d1d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270217T000000Z
 DTEND:20270217T030000Z
 SUMMARY:Adelitas Way: Home School Valedictorian at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Magdalene Rose\, Scarhaven\, Gina Fritz\nhttps://www.even
- tbrite.com/e/adelitas-way-home-school-valedictorian-tickets-2000977594851
- \nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/adelitas-way-home-school-valedictorian-ti
- ckets-2000977594851
+DESCRIPTION:With Magdalene Rose\, Scarhaven\, Gina Fritz\nhttps://www.spac
+ eballroom.com/info-page-sg/e/adelitas-way-home-school-valedictorian-20009
+ 77594851\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/adelitas-way-home-school-
+ valedictorian-2000977594851
 END:VEVENT
 BEGIN:VEVENT
 UID:ee6eb3d56d595527@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270219T003000Z
 DTEND:20270219T033000Z
-SUMMARY:BABYFXCE E - XPERIENCE Tour at Toad's Place
+SUMMARY:Live Nation Presents: BABYFXCE E = XPERIENCE TOUR = at Toad's Plac
+ e
 LOCATION:Toad's Place
-DESCRIPTION:$27.50 adv / $32.50 door\nhttps://www.etix.com/ticket/p/432437
- 92/babyfxce-e-the-xperience-tour-new-haven-toads-place-of-new-haven\nList
- ed by Toad's Place
+DESCRIPTION:$27.50 adv / $32.50 day of\nhttps://www.etix.com/ticket/p/4324
+ 3792/babyfxce-e-the-xperience-tour-new-haven-toads-place-of-new-haven\nLi
+ sted by Toad's Place
 URL:https://www.etix.com/ticket/p/43243792/babyfxce-e-the-xperience-tour-n
  ew-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:66b86a0d08819aad@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270219T010000Z
 DTEND:20270219T040000Z
 SUMMARY:The Body & Cel Genesis at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/the-body-cel-genesis-tickets-2004
- 435451393\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/the-body-cel-genesis-tickets-200443545139
- 3
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/the-body-cel-gene
+ sis-2004435451393\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/the-body-cel-genesis-2004
+ 435451393
 END:VEVENT
 BEGIN:VEVENT
 UID:501e71969a727d78@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270220T000000Z
 DTEND:20270220T030000Z
 SUMMARY:Yale vs. Clarkson University (Men's hockey) at Ingalls Rink
@@ -2037,20 +1901,42 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:489201917915e38e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270220T010000Z
 DTEND:20270220T040000Z
 SUMMARY:Sammy Rae & The Friends - the GET DOWN! at College Street Music Ha
  ll
 LOCATION:College Street Music Hall
-DESCRIPTION:https://www.eventbrite.com/e/sammy-rae-the-friends-the-get-dow
- n-tickets-2001643087357\nListed by College Street Music Hall
-URL:https://www.eventbrite.com/e/sammy-rae-the-friends-the-get-down-ticket
- s-2001643087357
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/sammy-rae-th
+ e-friends-the-get-down-2001643087357\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/sammy-rae-the-friend
+ s-the-get-down-2001643087357
+END:VEVENT
+BEGIN:VEVENT
+UID:0ef805b060f553b5@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270220T010000Z
+DTEND:20270220T040000Z
+SUMMARY:Knoll at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/knoll-20057130607
+ 57\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/knoll-2005713060757
+END:VEVENT
+BEGIN:VEVENT
+UID:be67bbe768ccd2e7@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270220T190000Z
+DTEND:20270220T220000Z
+SUMMARY:Yale vs. Rutgers (Women's tennis) at Cullman-Heyman Tennis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/womens-tennis/schedule\nListed
+  by Yale women's tennis
+URL:https://yalebulldogs.com/sports/womens-tennis/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ee836edb5abed0e0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270220T220000Z
 DTEND:20270221T010000Z
 SUMMARY:Yale vs. St. Lawrence University (Men's hockey) at Ingalls Rink
@@ -2061,20 +1947,20 @@ URL:https://yalebulldogs.com/sports/mens-ice-hockey/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:2f538918ea87a054@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270221T003000Z
 DTEND:20270221T033000Z
-SUMMARY:As I Lay Dying at Toad's Place
+SUMMARY:Live Nation Presents: AS I LAY DYING at Toad's Place
 LOCATION:Toad's Place
-DESCRIPTION:With Immortal Disfigurement\n$30.00 adv / $35.00 door\nhttps:/
- /www.etix.com/ticket/p/96934398/as-i-lay-dying-new-haven-toads-place-of-n
- ew-haven\nListed by Toad's Place
+DESCRIPTION:With Immortal Disfigurement\n$30.00 adv / $35.00 day of\nhttps
+ ://www.etix.com/ticket/p/96934398/as-i-lay-dying-new-haven-toads-place-of
+ -new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/96934398/as-i-lay-dying-new-haven-toads-
  place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:4c1bda07373f2886@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Così fan tutte at Shubert Theatre
@@ -2085,154 +1971,182 @@ URL:https://www.shubert.com/events/detail/cosi-fan-tutte
 END:VEVENT
 BEGIN:VEVENT
 UID:e0ff5101b1d2122e@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270224T010000Z
 DTEND:20270224T040000Z
 SUMMARY:THAO (Full Band): "Show Me" Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/thao-full-band-show-me-tour-ticke
- ts-2001649193621\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/thao-full-band-show-me-tour-tickets-20016
- 49193621
+DESCRIPTION:With V.V. Lightbody\nhttps://www.spaceballroom.com/info-page-s
+ g/e/thao-full-band-show-me-tour-2001649193621\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/thao-full-band-show-me-to
+ ur-2001649193621
 END:VEVENT
 BEGIN:VEVENT
 UID:720fb2000e73d636@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270224T234500Z
 DTEND:20270225T024500Z
 SUMMARY:Nervosa at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Castrator\, Embryonic Autopsy\nhttps://www.eventbrite.com
- /e/nervosa-tickets-1994681574284\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/nervosa-tickets-1994681574284
+DESCRIPTION:With Castrator\, Embryonic Autopsy\nhttps://www.spaceballroom.
+ com/info-page-sg/e/nervosa-1994681574284\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/nervosa-1994681574284
 END:VEVENT
 BEGIN:VEVENT
 UID:cf41173c98d4123f@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270225T010000Z
 DTEND:20270225T040000Z
-SUMMARY:Vacations - Pursuit of Anything Tour at Toad's Place
+SUMMARY:Live Nation Presents: VACATIONS – PURSUIT OF ANYTHING TOUR at To
+ ad's Place
 LOCATION:Toad's Place
-DESCRIPTION:With Twen\n$35.00 adv / $40.00 door\nhttps://www.etix.com/tick
- et/p/91096789/vacations-pursuit-of-anything-tour-new-haven-toads-place-of
- -new-haven\nListed by Toad's Place
+DESCRIPTION:With Twen\n$35.00 adv / $40.00 day of\nhttps://www.etix.com/ti
+ cket/p/91096789/vacations-pursuit-of-anything-tour-new-haven-toads-place-
+ of-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/91096789/vacations-pursuit-of-anything-t
  our-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ecb9595a0e0b52@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270227T010000Z
 DTEND:20270227T040000Z
 SUMMARY:Yoke Lore - Kisses + Fists Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/yoke-lore-kisses-fists-tour-ticke
- ts-2005305118591\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/yoke-lore-kisses-fists-tour-tickets-20053
- 05118591
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/yoke-lore-kisses-
+ fists-tour-2005305118591\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/yoke-lore-kisses-fists-to
+ ur-2005305118591
+END:VEVENT
+BEGIN:VEVENT
+UID:92cae6e3ee79f8ba@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270227T150000Z
+DTEND:20270227T180000Z
+SUMMARY:Yale vs. Delaware (Men's tennis) at Cullman-Heyman Tennis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:4d910af30ef37329@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270227T200000Z
+DTEND:20270227T230000Z
+SUMMARY:Yale vs. Fairfield (Men's tennis) at Cullman-Heyman Tennis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d15781441ddad9b2@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270301T010000Z
 DTEND:20270301T040000Z
 SUMMARY:Brian Regan at College Street Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:https://www.eventbrite.com/e/brian-regan-tickets-2000657087204
- \nListed by College Street Music Hall
-URL:https://www.eventbrite.com/e/brian-regan-tickets-2000657087204
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/brian-regan-
+ 2000657087204\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/brian-regan-20006570
+ 87204
 END:VEVENT
 BEGIN:VEVENT
 UID:15c4e6729d6e0b09@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270306T000000Z
 DTEND:20270306T030000Z
 SUMMARY:Meshuggah – The Forty-Year Anomaly Tour at College Street Music 
  Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:With Testament\, Blood Incantation\nhttps://www.eventbrite.com
- /e/meshuggah-the-forty-year-anomaly-tour-tickets-2003895181431\nListed by
-  College Street Music Hall
-URL:https://www.eventbrite.com/e/meshuggah-the-forty-year-anomaly-tour-tic
- kets-2003895181431
+DESCRIPTION:With Testament\, Blood Incantation\nhttps://collegestreetmusic
+ hall.com/info-page-sg/e/meshuggah-the-forty-year-anomaly-tour-20038951814
+ 31\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/meshuggah-the-forty-
+ year-anomaly-tour-2003895181431
 END:VEVENT
 BEGIN:VEVENT
 UID:7bc2163872893aff@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270306T010000Z
 DTEND:20270306T040000Z
 SUMMARY:Richy Mitch & The Coal Miners at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/richy-mitch-the-coal-miners-ticke
- ts-2004786345928\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/richy-mitch-the-coal-miners-tickets-20047
- 86345928
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/richy-mitch-the-c
+ oal-miners-2004786345928\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/richy-mitch-the-coal-mine
+ rs-2004786345928
 END:VEVENT
 BEGIN:VEVENT
 UID:be8e8326c63e8377@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270307T010000Z
 DTEND:20270307T040000Z
 SUMMARY:The Amish Outlaws at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With One Bad Oyster\nhttps://www.eventbrite.com/e/the-amish-ou
- tlaws-tickets-2003997969874\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/the-amish-outlaws-tickets-2003997969874
+DESCRIPTION:With One Bad Oyster\nhttps://www.spaceballroom.com/info-page-s
+ g/e/the-amish-outlaws-2003997969874\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/the-amish-outlaws-2003997
+ 969874
 END:VEVENT
 BEGIN:VEVENT
 UID:0db71fb1743d4623@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270309T233000Z
 DTEND:20270310T023000Z
-SUMMARY:The Funeral Portrait - A Hex on the Nation 2027 at Toad's Place
+SUMMARY:Live Nation Presents: THE FUNERAL PORTRAIT – A HEX ON THE NATION
+  2027 at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Archers\, Creeper\, If Not For Me\, FKA Rayne\n$32.50 adv
-  / $35.50 door\nhttps://www.etix.com/ticket/p/67680794/the-funeral-portra
- it-a-hex-on-the-nation-new-haven-toads-place-of-new-haven\nListed by Toad
- 's Place
+  / $35.50 day of\nhttps://www.etix.com/ticket/p/67680794/the-funeral-port
+ rait-a-hex-on-the-nation-new-haven-toads-place-of-new-haven\nListed by To
+ ad's Place
 URL:https://www.etix.com/ticket/p/67680794/the-funeral-portrait-a-hex-on-t
  he-nation-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:ae601446746e5c9d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270311T010000Z
 DTEND:20270311T040000Z
-SUMMARY:Alaska Thunderf*ck - The Revolution Tour at Toad's Place
+SUMMARY:Live Nation Presents: ALASKA THUNDERF*CK – THE REVOLUTION TOUR a
+ t Toad's Place
 LOCATION:Toad's Place
-DESCRIPTION:$35.00 adv / $40.00 door\nhttps://www.etix.com/ticket/p/526218
- 95/alaska-thunderfckthe-revelution-tour-new-haven-toads-place-of-new-have
- n\nListed by Toad's Place
+DESCRIPTION:With Alaska Thunderfuck\n$35.00 adv / $40.00 day of\nhttps://w
+ ww.etix.com/ticket/p/52621895/alaska-thunderfckthe-revelution-tour-new-ha
+ ven-toads-place-of-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/52621895/alaska-thunderfckthe-revelution
  -tour-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:5be99fa1d5d3a40d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270313T000000Z
 DTEND:20270313T030000Z
-SUMMARY:From Ashes to New - Reflections Tour 2027 at Toad's Place
+SUMMARY:Live Nation Presents: FROM ASHES TO NEW – REFLECTIONS TOUR 2027 
+ at Toad's Place
 LOCATION:Toad's Place
 DESCRIPTION:With Nevertel\, Dark Divine\, Hollow Pact\n$36.00 adv / $41.00
-  door\nhttps://www.etix.com/ticket/p/36878431/from-ashes-to-new-reflectio
- ns-tour-2027-new-haven-toads-place-of-new-haven\nListed by Toad's Place
+  day of\nhttps://www.etix.com/ticket/p/36878431/from-ashes-to-new-reflect
+ ions-tour-2027-new-haven-toads-place-of-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/36878431/from-ashes-to-new-reflections-t
  our-2027-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:81539bdf9ef0bf2c@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270313T010000Z
 DTEND:20270313T040000Z
 SUMMARY:Way Dynamic at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Star Moles\nhttps://www.eventbrite.com/e/way-dynamic-tick
- ets-1990139830807\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/way-dynamic-tickets-1990139830807
+DESCRIPTION:With Star Moles\nhttps://www.spaceballroom.com/info-page-sg/e/
+ way-dynamic-1990139830807\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/way-dynamic-1990139830807
 END:VEVENT
 BEGIN:VEVENT
 UID:47f1c63efe342751@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270314T003000Z
 DTEND:20270314T033000Z
 SUMMARY:Ana María Rosado Concert at Milford Arts Council
@@ -2243,91 +2157,105 @@ URL:https://newenglandguitar.org/guest-artist-series
 END:VEVENT
 BEGIN:VEVENT
 UID:75db7ccc069ce1f7@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270315T000000Z
 DTEND:20270315T030000Z
 SUMMARY:WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED…the tour at Spac
  e Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With SPACED\nhttps://www.eventbrite.com/e/winona-fighter-is-br
- utal-extremely-underratedthe-tour-tickets-2003092614933\nListed by Space 
- Ballroom
-URL:https://www.eventbrite.com/e/winona-fighter-is-brutal-extremely-underr
- atedthe-tour-tickets-2003092614933
+DESCRIPTION:With SPACED\nhttps://www.spaceballroom.com/info-page-sg/e/wino
+ na-fighter-is-brutal-extremely-underrated-the-tour-2003092614933\nListed 
+ by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/winona-fighter-is-brutal-
+ extremely-underrated-the-tour-2003092614933
 END:VEVENT
 BEGIN:VEVENT
 UID:47c6a33e1cfbdef0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270316T230000Z
 DTEND:20270317T020000Z
 SUMMARY:Capstan at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Fire From The Gods\, Midwinter\nhttps://www.eventbrite.co
- m/e/capstan-tickets-2004611437773\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/capstan-tickets-2004611437773
+DESCRIPTION:With Fire From The Gods\, Midwinter\nhttps://www.spaceballroom
+ .com/info-page-sg/e/capstan-2004611437773\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/capstan-2004611437773
 END:VEVENT
 BEGIN:VEVENT
 UID:386ec851b1401872@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270318T000000Z
 DTEND:20270318T030000Z
 SUMMARY:Valencia Grace at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/valencia-grace-tickets-1993474139
- 815\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/valencia-grace-tickets-1993474139815
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/valencia-grace-19
+ 93474139815\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/valencia-grace-1993474139
+ 815
 END:VEVENT
 BEGIN:VEVENT
 UID:1737b89e2452a99d@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270318T233000Z
 DTEND:20270319T023000Z
-SUMMARY:Corey Kent - Heartland Rock and Roll Tour at Toad's Place
+SUMMARY:WWYZ Presents: COREY KENT – HEARTLAND ROCK AND ROLL TOUR at Toad
+ 's Place
 LOCATION:Toad's Place
-DESCRIPTION:With Jacob Hackworth\n$25.00 adv / $30.00 door\nhttps://www.et
- ix.com/ticket/p/54241933/corey-kentheartland-rock-and-roll-tour-new-haven
- -toads-place-of-new-haven\nListed by Toad's Place
+DESCRIPTION:With Jacob Hackworth\n$25.00 adv / $30.00 day of\nhttps://www.
+ etix.com/ticket/p/54241933/corey-kentheartland-rock-and-roll-tour-new-hav
+ en-toads-place-of-new-haven\nListed by Toad's Place
 URL:https://www.etix.com/ticket/p/54241933/corey-kentheartland-rock-and-ro
  ll-tour-new-haven-toads-place-of-new-haven
 END:VEVENT
 BEGIN:VEVENT
 UID:1f23ebef10efb150@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270319T000000Z
 DTEND:20270319T030000Z
 SUMMARY:Amira Elfeky: It Was Only A Dream Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With My Upside Down\, Meghan Curtin\nhttps://www.eventbrite.co
- m/e/amira-elfeky-it-was-only-a-dream-tour-tickets-2004780715086\nListed b
- y Space Ballroom
-URL:https://www.eventbrite.com/e/amira-elfeky-it-was-only-a-dream-tour-tic
- kets-2004780715086
+DESCRIPTION:With My Upside Down\, Meghan Curtin\nhttps://www.spaceballroom
+ .com/info-page-sg/e/amira-elfeky-it-was-only-a-dream-tour-2004780715086\n
+ Listed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/amira-elfeky-it-was-only-
+ a-dream-tour-2004780715086
 END:VEVENT
 BEGIN:VEVENT
 UID:998cccaeabd71520@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270319T233000Z
 DTEND:20270320T023000Z
 SUMMARY:Narrow Head at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:With Soul Blind\, Knumears\, Seko\nhttps://www.eventbrite.com/
- e/narrow-head-tickets-2004777748212\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/narrow-head-tickets-2004777748212
+DESCRIPTION:With Soul Blind\, Knumears\, Seko\nhttps://www.spaceballroom.c
+ om/info-page-sg/e/narrow-head-2004777748212\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/narrow-head-2004777748212
+END:VEVENT
+BEGIN:VEVENT
+UID:b621e5c5656d86aa@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270320T140000Z
+DTEND:20270320T170000Z
+SUMMARY:Yale vs. Rice (Women's tennis) at Cullman-Heyman Tennis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/womens-tennis/schedule\nListed
+  by Yale women's tennis
+URL:https://yalebulldogs.com/sports/womens-tennis/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:104331e534e3c0b0@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270325T000000Z
 DTEND:20270325T030000Z
 SUMMARY:Declan J. Donovan at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/declan-j-donovan-tickets-20047769
- 76905\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/declan-j-donovan-tickets-2004776976905
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/declan-j-donovan-
+ 2004776976905\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/declan-j-donovan-20047769
+ 76905
 END:VEVENT
 BEGIN:VEVENT
 UID:4d83a21168f21a78@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270325T230000Z
 DTEND:20270326T020000Z
 SUMMARY:Todd Rundgren at Shubert Theatre
@@ -2337,26 +2265,137 @@ DESCRIPTION:https://www.shubert.com/events/detail/todd-rundgren\nListed by
 URL:https://www.shubert.com/events/detail/todd-rundgren
 END:VEVENT
 BEGIN:VEVENT
+UID:1a255e2871c7b9a2@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270327T180000Z
+DTEND:20270327T210000Z
+SUMMARY:Yale vs. Boston University (Women's tennis) at Cullman-Heyman Tenn
+ is Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/womens-tennis/schedule\nListed
+  by Yale women's tennis
+URL:https://yalebulldogs.com/sports/womens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:fae67bc52baa3510@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270328T000000Z
 DTEND:20270328T030000Z
 SUMMARY:Jake Swamp and the Pine: Wish You Well Tour at Space Ballroom
 LOCATION:Space Ballroom
-DESCRIPTION:https://www.eventbrite.com/e/jake-swamp-and-the-pine-wish-you-
- well-tour-tickets-2005707099928\nListed by Space Ballroom
-URL:https://www.eventbrite.com/e/jake-swamp-and-the-pine-wish-you-well-tou
- r-tickets-2005707099928
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/jake-swamp-and-th
+ e-pine-wish-you-well-tour-2005707099928\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/jake-swamp-and-the-pine-w
+ ish-you-well-tour-2005707099928
+END:VEVENT
+BEGIN:VEVENT
+UID:db12f79040665e5b@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Yale vs. Quinnipiac University (Men's tennis) at Cullman-Heyman Te
+ nnis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:bf7066b955db1e1b@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Yale vs. University of Memphis (Men's tennis) at Cullman-Heyman Te
+ nnis Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:2f826dda3e1ac178@nh-live-music
-DTSTAMP:20261203T175251Z
+DTSTAMP:20261207T233707Z
 DTSTART:20270403T000000Z
 DTEND:20270403T030000Z
 SUMMARY:CHVRCHES: LIVE 2027 at College Street Music Hall
 LOCATION:College Street Music Hall
-DESCRIPTION:https://www.eventbrite.com/e/chvrches-live-2027-tickets-200481
- 4785993\nListed by College Street Music Hall
-URL:https://www.eventbrite.com/e/chvrches-live-2027-tickets-2004814785993
+DESCRIPTION:https://collegestreetmusichall.com/info-page-sg/e/chvrches-liv
+ e-2027-2004814785993\nListed by College Street Music Hall
+URL:https://collegestreetmusichall.com/info-page-sg/e/chvrches-live-2027-2
+ 004814785993
+END:VEVENT
+BEGIN:VEVENT
+UID:9ec5572b33866fa2@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270403T170000Z
+DTEND:20270403T200000Z
+SUMMARY:Yale vs. Brown University (Men's tennis) at Cullman-Heyman Tennis 
+ Center
+LOCATION:Cullman-Heyman Tennis Center
+DESCRIPTION:https://yalebulldogs.com/sports/mens-tennis/schedule\nListed b
+ y Yale men's tennis
+URL:https://yalebulldogs.com/sports/mens-tennis/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:79dba8d3ddf6769a@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270403T230000Z
+DTEND:20270404T020000Z
+SUMMARY:ARRIVAL From Sweden - THE MUSIC OF ABBA at Shubert Theatre
+LOCATION:Shubert Theatre
+DESCRIPTION:https://www.shubert.com/events/detail/arrival-from-sweden-the-
+ music-of-abba\nListed by Shubert Theatre
+URL:https://www.shubert.com/events/detail/arrival-from-sweden-the-music-of
+ -abba
+END:VEVENT
+BEGIN:VEVENT
+UID:5a01d1a511c10554@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270404T000000Z
+DTEND:20270404T030000Z
+SUMMARY:Live Nation Presents: NOGA EREZ – DUCK SEASON TOUR at Toad's Pla
+ ce
+LOCATION:Toad's Place
+DESCRIPTION:$39.50 adv / $44.50 day of\nhttps://www.etix.com/ticket/p/5527
+ 2017/noga-erez-duck-season-tour-2027-new-haven-toads-place-of-new-haven\n
+ Listed by Toad's Place
+URL:https://www.etix.com/ticket/p/55272017/noga-erez-duck-season-tour-2027
+ -new-haven-toads-place-of-new-haven
+END:VEVENT
+BEGIN:VEVENT
+UID:bd0277bb8c221ad7@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270405T000000Z
+DTEND:20270405T030000Z
+SUMMARY:The Slackers: All New England Tour at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/the-slackers-all-
+ new-england-tour-2005650976060\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/the-slackers-all-new-engl
+ and-tour-2005650976060
+END:VEVENT
+BEGIN:VEVENT
+UID:57e7cf3a1822e579@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270406T231000Z
+DTEND:20270407T021000Z
+SUMMARY:Yard Goats vs. Portland Sea Dogs (Double-A baseball) at Dunkin' Pa
+ rk
+LOCATION:Dunkin' Park
+DESCRIPTION:https://www.milb.com/hartford/tickets\nListed by Hartford Yard
+  Goats
+URL:https://www.milb.com/hartford/tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5ad20bff63d949a4@nh-live-music
+DTSTAMP:20261207T233707Z
+DTSTART:20270407T000000Z
+DTEND:20270407T030000Z
+SUMMARY:The White Buffalo at Space Ballroom
+LOCATION:Space Ballroom
+DESCRIPTION:https://www.spaceballroom.com/info-page-sg/e/the-white-buffalo
+ -2004434760326\nListed by Space Ballroom
+URL:https://www.spaceballroom.com/info-page-sg/e/the-white-buffalo-2004434
+ 760326
 END:VEVENT
 END:VCALENDAR
